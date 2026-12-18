@@ -1,16 +1,18 @@
 {
-    "version": "1.1.6",
+    "version": "1.4.1",
     "description": "Build tool aiming for Java and Scala.",
     "homepage": "https://mill-build.org",
     "license": "MIT",
     "suggest": {
         "JDK": "java/openjdk"
     },
-    "url": "https://repo1.maven.org/maven2/com/lihaoyi/mill-dist/1.1.6/mill-dist-1.1.6-mill.bat#/mill.bat",
-    "hash": "1b732f7e842b751bdf6f2020086388538c8bed500da07649d54dd41ab19da010",
+    "url": "https://repo1.maven.org/maven2/com/lihaoyi/mill-dist/1.4.1/mill-dist-1.4.1-mill.bat#/mill.bat",
+    "hash": "b4bd0236d10bf8ebb5987ba026b80d1bb04501bbd2e0a93b44cfe9c566b1a298",
     "bin": "mill.bat",
     "checkver": {
-        "github": "https://github.com/com-lihaoyi/mill"
+        "github": "https://api.github.com/repos/com-lihaoyi/mill/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "^(\\d+(?:\\.\\d+)+(?:-M\\d+)?)$"
     },
     "autoupdate": {
         "url": "https://repo1.maven.org/maven2/com/lihaoyi/mill-dist/$version/mill-dist-$version-mill.bat#/mill.bat"

@@ -1,20 +1,22 @@
 {
-    "version": "1.25.14",
+    "version": "1.25.18",
     "description": "Bulk port forwarding Kubernetes services for local development",
-    "homepage": "https://github.com/txn2/kubefwd",
+    "homepage": "https://kubefwd.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/txn2/kubefwd/releases/download/v1.25.14/kubefwd_Windows_x86_64.zip",
-            "hash": "8d0e17cacd0713c25f9a2a1f08ee0f7a5c46a9246c8e706b80325f4c1afafc6b"
+            "url": "https://github.com/txn2/kubefwd/releases/download/v1.25.18/kubefwd_Windows_x86_64.zip",
+            "hash": "fa156f4d46c8a4672b2ad862b89d40e02afa4c0d08e3cc193524fb9b05aefe60"
         },
         "32bit": {
-            "url": "https://github.com/txn2/kubefwd/releases/download/v1.25.14/kubefwd_Windows_i386.zip",
-            "hash": "718c9c1e4fa0ac6bc32aa7a346f1fb401df08e62149bde9ca539ecb177754627"
+            "url": "https://github.com/txn2/kubefwd/releases/download/v1.25.18/kubefwd_Windows_i386.zip",
+            "hash": "e1c44f51a92874b3b57e5da397c156425c9b1ce93971780a92a4425eac7333db"
         }
     },
     "bin": "kubefwd.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/txn2/kubefwd"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

@@ -1,16 +1,16 @@
 {
-    "version": "0.34.1",
+    "version": "0.39.1",
     "description": "Docker CLI plugin for extended build capabilities with BuildKit",
-    "homepage": "https://github.com/docker/buildx",
+    "homepage": "https://docs.docker.com/build/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/docker/buildx/releases/download/v0.34.1/buildx-v0.34.1.windows-amd64.exe#/docker-buildx.exe",
-            "hash": "41e1b3fff6541d5f5febb18ff4c9108bec30afd7bf9133b82783735c2078eac1"
+            "url": "https://github.com/docker/buildx/releases/download/v0.39.1/buildx-v0.39.1.windows-amd64.exe#/docker-buildx.exe",
+            "hash": "4a665d2c71f6f87a42313cb8847b8e834e2dfb1626a1b57fcdbaacf41a6c8387"
         },
         "arm64": {
-            "url": "https://github.com/docker/buildx/releases/download/v0.34.1/buildx-v0.34.1.windows-arm64.exe#/docker-buildx.exe",
-            "hash": "413e9cc2008e78e377c0f70b67f9f3da4708fec6c8baafbad51d0df4a65b4c11"
+            "url": "https://github.com/docker/buildx/releases/download/v0.39.1/buildx-v0.39.1.windows-arm64.exe#/docker-buildx.exe",
+            "hash": "2edf4093a6eefc56c140a00b781c332e0654591e5952d7f13a8dd8353a9a57e1"
         }
     },
     "bin": "docker-buildx.exe",
@@ -44,7 +44,7 @@
             }
         },
         "hash": {
-            "url": "https://github.com/docker/buildx/releases/download/v$version/checksums.txt"
+            "url": "$baseurl/checksums-signed.txt"
         }
     }
 }

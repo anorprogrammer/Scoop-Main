@@ -1,12 +1,12 @@
 {
-    "version": "14.5.0",
+    "version": "14.7.0",
     "description": "A unified toolchain to create, integrate, and manage the AWS cloud services for your app.",
     "homepage": "https://docs.amplify.aws/cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aws-amplify/amplify-cli/releases/download/v14.5.0/amplify-pkg-win.exe.tgz",
-            "hash": "6c4cc5307c680ff1faca5adddb2d2305d6855f2067c80adf92169e09573989b7"
+            "url": "https://github.com/aws-amplify/amplify-cli/releases/download/v14.7.0/amplify-pkg-win.exe.tgz",
+            "hash": "8bbb848baec8c82f6de31e24733851c1d951a689c16c9935ba539d42e5511878"
         }
     },
     "pre_install": "Rename-Item \"$dir\\amplify-pkg-win.exe\" 'amplify.exe'",

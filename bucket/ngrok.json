@@ -1,5 +1,5 @@
 {
-    "version": "3.39.4",
+    "version": "3.39.16",
     "description": "ngrok is your app's front door. ngrok is a globally distributed reverse proxy that secures, protects and accelerates your applications and network services, no matter where you run them. ngrok supports delivering HTTP, TLS or TCP-based applications.",
     "homepage": "https://ngrok.com/",
     "license": {
@@ -9,18 +9,22 @@
     "notes": "ngrok v2 is no longer supported.",
     "architecture": {
         "64bit": {
-            "url": "https://bin.ngrok.com/a/gK2xcZtiEuC/ngrok-v3-3.39.4-windows-amd64.zip",
-            "hash": "9028276a33809a94fcf46a35733a21f013a6cc3b4a155ee849563af65dc118f2"
+            "url": "https://bin.ngrok.com/a/5k3NJ8XX4kD/ngrok-v3-3.39.16-windows-amd64.zip",
+            "hash": "7e052306819823e3412099d5250ac43f07c2caf5059b7416c9884528f6468834"
         },
         "32bit": {
-            "url": "https://bin.ngrok.com/a/dfrxqFcsqtj/ngrok-v3-3.39.4-windows-386.zip",
-            "hash": "cc7ceaee491909b17cedf417128ee5237fb3e913a216346a7bac4b80aa9e377a"
+            "url": "https://bin.ngrok.com/a/cJxRdJFWsCF/ngrok-v3-3.39.16-windows-386.zip",
+            "hash": "795f969c0ba188de7da8b09531f046a74fcb5405bf81f5836095fcbc8ae0b0d9"
+        },
+        "arm64": {
+            "url": "https://bin.ngrok.com/a/aLAhns9rYb2/ngrok-v3-3.39.16-windows-arm64.zip",
+            "hash": "9b257e306da6c95ef25f0c69e5dbc9b073a5e037dab8e37e1bf9f67b57b3d4c1"
         }
     },
     "bin": "ngrok.exe",
     "checkver": {
         "url": "https://ngrok.com/download/archive/ngrok/ngrok-v3/stable/ngrok_archive",
-        "regex": "/a/(?<hash64bit>\\w+)/ngrok-v[\\d.]+-([\\d.]+)-windows-amd64.zip(?:.|\\n)+?/a/(?<hash32bit>\\w+)/ngrok-v[\\d.]+-([\\d.]+)-windows-386.zip"
+        "regex": "/a/(?<hash64bit>\\w+)/ngrok-v[\\d.]+-([\\d.]+)-windows-amd64.zip(?:.|\\n)+?/a/(?<hashArm64>\\w+)/ngrok-v[\\d.]+-[\\d.]+-windows-arm64.zip(?:.|\\n)+?/a/(?<hash32bit>\\w+)/ngrok-v[\\d.]+-[\\d.]+-windows-386.zip"
     },
     "autoupdate": {
         "architecture": {
@@ -29,6 +33,9 @@
             },
             "32bit": {
                 "url": "https://bin.ngrok.com/a/$matchHash32bit/ngrok-v$majorVersion-$version-windows-386.zip"
+            },
+            "arm64": {
+                "url": "https://bin.ngrok.com/a/$matchHasharm64/ngrok-v$majorVersion-$version-windows-arm64.zip"
             }
         },
         "hash": {

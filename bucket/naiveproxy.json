@@ -1,23 +1,23 @@
 {
-    "version": "148.0.7778.96-5",
+    "version": "154.0.8037.49-5",
     "description": "A proxy using Chrome's network stack to camouflage traffic with strong censorship resistence and low detectablility.",
     "homepage": "https://github.com/klzgrad/naiveproxy",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/klzgrad/naiveproxy/releases/download/v148.0.7778.96-5/naiveproxy-v148.0.7778.96-5-win-x64.zip",
-            "hash": "54c7918557a7bd694f86ec7942b85d88b3623b21514ac3160c1e9e0e63175e8e",
-            "extract_dir": "naiveproxy-v148.0.7778.96-5-win-x64"
+            "url": "https://github.com/klzgrad/naiveproxy/releases/download/v154.0.8037.49-5/naiveproxy-v154.0.8037.49-5-win-x64.zip",
+            "hash": "36d14c117ed052c8d04d10a30db083423ad4e423c012c2ef2ca7286ec06afbbc",
+            "extract_dir": "naiveproxy-v154.0.8037.49-5-win-x64"
         },
         "32bit": {
-            "url": "https://github.com/klzgrad/naiveproxy/releases/download/v148.0.7778.96-5/naiveproxy-v148.0.7778.96-5-win-x86.zip",
-            "hash": "10cebe2628d9856eec4d056f8dd8b0002ea8cb621bfbbfc94bde497510fd6b9c",
-            "extract_dir": "naiveproxy-v148.0.7778.96-5-win-x86"
+            "url": "https://github.com/klzgrad/naiveproxy/releases/download/v154.0.8037.49-5/naiveproxy-v154.0.8037.49-5-win-x86.zip",
+            "hash": "335d31bd2ffdb905f2ad7974390cddeb9a11ccafee76993facd12cf7b210e3f0",
+            "extract_dir": "naiveproxy-v154.0.8037.49-5-win-x86"
         },
         "arm64": {
-            "url": "https://github.com/klzgrad/naiveproxy/releases/download/v148.0.7778.96-5/naiveproxy-v148.0.7778.96-5-win-arm64.zip",
-            "hash": "c979a234e3b200ba823445ee8b38330e0db588555772b9d5dcd74f1bf2d20ae7",
-            "extract_dir": "naiveproxy-v148.0.7778.96-5-win-arm64"
+            "url": "https://github.com/klzgrad/naiveproxy/releases/download/v154.0.8037.49-5/naiveproxy-v154.0.8037.49-5-win-arm64.zip",
+            "hash": "68a7378ce6414df325f8d9d38fd8792906d63a601ae0b2f1c76d263bd917af5d",
+            "extract_dir": "naiveproxy-v154.0.8037.49-5-win-arm64"
         }
     },
     "bin": "naive.exe",

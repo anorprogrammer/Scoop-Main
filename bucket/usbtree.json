@@ -1,0 +1,27 @@
+{
+    "version": "0.1.4",
+    "description": "A cross-platform TUI for inspecting USB devices.",
+    "homepage": "https://gnomeria.github.io/usbtree",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gnomeria/usbtree/releases/download/v0.1.4/usbtree_0.1.4_windows-amd64.zip",
+            "hash": "3cef707da0b3b47842945b66fafeeab64c8735a3fec3b77352597d01aee6bcdc"
+        }
+    },
+    "bin": "usbtree.exe",
+    "checkver": {
+        "github": "https://github.com/gnomeria/usbtree"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/gnomeria/usbtree/releases/download/v$version/usbtree_$version_windows-amd64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt",
+            "regex": "$sha256\\s+$basename"
+        }
+    }
+}

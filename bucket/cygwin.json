@@ -1,5 +1,5 @@
 {
-    "version": "2.938",
+    "version": "2.941",
     "description": "A large collection of GNU and Open Source tools which provide functionality similar to a Linux distribution on Windows.",
     "homepage": "https://cygwin.com",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://cygwin.com/setup/setup-2.938.x86_64.exe#/cygwin-setup.exe",
-            "hash": "sha512:65bdaefce1dccb4b1abb8761c6f26d39187159f48567b644ceb3c51e617eded9194d5be3173197579b96a29041d08028057d12a9ed5935daa8a4850f0fcf198e"
+            "url": "https://cygwin.com/setup/setup-2.941.x86_64.exe#/cygwin-setup.exe",
+            "hash": "sha512:9bbbd4de497842446af58af875590ace5d8fa3c557cd7e27328569dfa68e58213da1cc1a6fb7102d4f0f01be38e0b92c6fa74f61b6eb7351a0481ca4bd9e8781"
         },
         "32bit": {
-            "url": "https://cygwin.com/setup/setup-2.938.x86.exe#/cygwin-setup.exe",
-            "hash": "sha512:8f99dcb1df1354d4bf2e477a4dd459c944bf44f7f0a10b12e1fe490646f6fad0812318e7625246707c36baf27b807abd5f51a3a958b89c94a16e6bf670c167f1"
+            "url": "https://cygwin.com/setup/setup-2.941.x86.exe#/cygwin-setup.exe",
+            "hash": "sha512:d64a0c99369e6284855bd7747e5d6697b470ac96cfb509480d183c5b1e8dc5a61a5962adf72bd70f4ba94a7e2b03875e7d0d1e8d4247ee4e3f1f43b8d59262a9"
         }
     },
     "installer": {
@@ -77,7 +77,7 @@
             }
         },
         "hash": {
-            "url": "https://cygwin.com/setup/sha512.sum"
+            "url": "$baseurl/sha512.sum"
         }
     }
 }

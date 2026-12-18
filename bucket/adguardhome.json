@@ -1,24 +1,38 @@
 {
-    "version": "0.107.76",
+    "version": "1.0.2",
     "description": "Network-wide ads & trackers blocking DNS server",
     "homepage": "https://adguard.com/en/adguard-home/overview.html",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.76/AdGuardHome_windows_amd64.zip",
-            "hash": "80748442082f07dfdf9c1cdaeeb88e522e99afcdf1aedca3848338ce42c23ee6"
+            "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_windows_amd64.zip",
+            "hash": "3ebb7126f159271870586c591a5506225f9e3aeea933b3b9a21f0a00cf13c04a"
         },
         "32bit": {
-            "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.76/AdGuardHome_windows_386.zip",
-            "hash": "c3ad01d1eef8e1e28168c6e0059e8c94253bb4ce8fbd4601c11918b8b8f3f93c"
+            "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_windows_386.zip",
+            "hash": "6c2525c05c40a588d97144ab82e520b214efc0eb8cc96ea418e36ba0b5586bd4"
         },
         "arm64": {
-            "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.76/AdGuardHome_windows_arm64.zip",
-            "hash": "fed6bf153c2f5162717db8bcd7b40a70553794873ae15a8d054c3a7f7abf27eb"
+            "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_windows_arm64.zip",
+            "hash": "e5d19389b3399818532b2cf3aa3aaea28888594fc563bd564f5ca06d889634c9"
         }
     },
     "extract_dir": "AdGuardHome",
+    "pre_install": [
+        "# Manually copy the configuration file if it exists, otherwise create an empty one causing AdGuard Home to fail to start",
+        "if (Test-Path -LiteralPath \"$persist_dir\\AdGuardHome.yaml\" -PathType Leaf) {",
+        "    Copy-Item -LiteralPath \"$persist_dir\\AdGuardHome.yaml\" -Destination \"$dir\\AdGuardHome.yaml\" -Force",
+        "}"
+    ],
     "bin": "AdGuardHome.exe",
+    "persist": "data",
+    "pre_uninstall": [
+        "# Manually copy the configuration file if it exists, otherwise create an empty one causing AdGuard Home to fail to start",
+        "if (Test-Path -LiteralPath \"$dir\\AdGuardHome.yaml\" -PathType Leaf) {",
+        "    ensure \"$persist_dir\" | Out-Null",
+        "    Copy-Item -LiteralPath \"$dir\\AdGuardHome.yaml\" -Destination \"$persist_dir\\AdGuardHome.yaml\" -Force",
+        "}"
+    ],
     "checkver": {
         "github": "https://github.com/AdguardTeam/AdGuardHome"
     },

@@ -1,5 +1,5 @@
 {
-    "version": "0.2.1",
+    "version": "0.4.2",
     "description": "High-performance Markdown linter, written in Rust.",
     "homepage": "https://github.com/rvben/rumdl",
     "license": "MIT",
@@ -8,14 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rvben/rumdl/releases/download/v0.2.1/rumdl-v0.2.1-x86_64-pc-windows-msvc.zip",
-            "hash": "46aff9658b67c6563b19528c1a6074854f70cd103c9d2f0bf08b1a3021f5d413"
+            "url": "https://github.com/rvben/rumdl/releases/download/v0.4.2/rumdl-v0.4.2-x86_64-pc-windows-msvc.zip",
+            "hash": "c11b9f638c954cdc8701276519f95d8eee8a753cfb243c824e108e14d3a4915c"
         }
     },
     "bin": "rumdl.exe",
-    "checkver": {
-        "github": "https://github.com/rvben/rumdl"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {

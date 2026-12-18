@@ -1,16 +1,16 @@
 {
-    "version": "1.16.5",
+    "version": "1.18.2",
     "description": "A modern, extensible Python project manager.",
     "homepage": "https://hatch.pypa.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pypa/hatch/releases/download/hatch-v1.16.5/hatch-x86_64-pc-windows-msvc.zip",
-            "hash": "b2b69368eb7f4a31f8c15eb108b07015d7edfa78d2dd487ca1e8ad0ba270f72f"
+            "url": "https://github.com/pypa/hatch/releases/download/hatch-v1.18.2/hatch-x86_64-pc-windows-msvc.zip",
+            "hash": "dd675c427238236769d3cf5849558dc92ffdb3a20544f4f5b6fa3ab43b1350a6"
         },
         "32bit": {
-            "url": "https://github.com/pypa/hatch/releases/download/hatch-v1.16.5/hatch-i686-pc-windows-msvc.zip",
-            "hash": "6d6604aa5e0c0b396555edb112fd9ad6635079ecb00c39ebd12cd2ff4532b730"
+            "url": "https://github.com/pypa/hatch/releases/download/hatch-v1.18.2/hatch-i686-pc-windows-msvc.zip",
+            "hash": "eb9c29dc5df9050eed9a12a62bc6d6108d42aeebf45fed3e36e5ccb7e6690bd0"
         }
     },
     "bin": "hatch.exe",

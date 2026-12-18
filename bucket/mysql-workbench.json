@@ -1,36 +1,27 @@
 {
-    "version": "8.0.47",
+    "version": "26.10.0.1",
     "description": "Integrated tools environment for database design, modeling, development, administration, and migration.",
     "homepage": "https://dev.mysql.com/downloads/workbench/",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.mysql.com/Downloads/MySQLGUITools/mysql-workbench-community-8.0.47-winx64.msi",
-            "extract_dir": "PFiles64\\MySQL\\MySQL Workbench 8.0 CE",
-            "hash": "md5:1078f06dcac442fbef82bc5dbd6c2046"
+            "url": "https://cdn.mysql.com//Downloads/MySQLGUITools/mysql-workbench-26.10.0.1-winx64.msi",
+            "hash": "8ddb5b4f7db249cdcd820e8fa373cb6d52b820a996ea490e324d013325c78bde"
         }
     },
-    "bin": [
-        "MySQLWorkbench.exe",
-        "mysql.exe",
-        "mysqldump.exe"
-    ],
+    "extract_dir": "MySQL\\MySQL Workbench",
     "shortcuts": [
         [
-            "MySQLWorkbench.exe",
-            "MySQLWorkbench"
+            "MySQL Workbench.exe",
+            "MySQL Workbench"
         ]
     ],
-    "checkver": "MySQL Workbench ([\\d.]+)",
+    "checkver": "MySQL Workbench (\\d+(?:\\.\\d+)+)",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://cdn.mysql.com/Downloads/MySQLGUITools/mysql-workbench-community-$version-winx64.msi",
-                "extract_dir": "PFiles64\\MySQL\\MySQL Workbench $majorVersion.$minorVersion CE"
+                "url": "https://cdn.mysql.com//Downloads/MySQLGUITools/mysql-workbench-$version-winx64.msi"
             }
-        },
-        "hash": {
-            "url": "$url.md5"
         }
     }
 }

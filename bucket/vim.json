@@ -1,5 +1,5 @@
 {
-    "version": "9.2.0538",
+    "version": "9.2.1536",
     "description": "A highly configurable text editor",
     "homepage": "https://www.vim.org",
     "license": "Vim",
@@ -9,16 +9,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.0538/gvim_9.2.0538_x64_signed.zip",
-            "hash": "4b00fd5d8c49aa50e1930a0ef99ecad439e6578dece30367a79361988c1dc023"
+            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1536/gvim_9.2.1536_x64_signed.zip",
+            "hash": "c1195ef5dc09bae094cbf9848395bfe32dc725a28ae53f2af54f7fb66fb2375c"
         },
         "32bit": {
-            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.0538/gvim_9.2.0538_x86_signed.zip",
-            "hash": "79675bcb2178a629523f808facc33f346a36bad6cc544cd27e2b2c9f76237da7"
+            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1536/gvim_9.2.1536_x86_signed.zip",
+            "hash": "3d9cfee74df75ecb6e16d8bde1d2f6f92a3652af2149466b55cb9ac430b8648e"
         },
         "arm64": {
-            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.0538/gvim_9.2.0538_arm64_signed.zip",
-            "hash": "19be2f6be7a499ea2b7ba8e90b1949cb32f397aeae8d8e8c058e51baeab648f4"
+            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1536/gvim_9.2.1536_arm64_signed.zip",
+            "hash": "07829370d816c21c934e356af131c520ed192e85788388d740704573e97c008c"
         }
     },
     "extract_dir": "vim/vim92",

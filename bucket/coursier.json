@@ -1,10 +1,10 @@
 {
-    "version": "2.1.25-M25",
+    "version": "2.1.27",
     "description": "Pure Scala Artifact Fetching",
-    "homepage": "https://github.com/coursier/coursier",
+    "homepage": "https://get-coursier.io",
     "license": "Apache-2.0",
-    "url": "https://github.com/coursier/coursier/releases/download/v2.1.25-M25/coursier#/coursier.jar",
-    "hash": "6ae4585d59b3a9249aa962a8e25eaef33eeb2f2d84934a8f971109ebe95cb2be",
+    "url": "https://github.com/coursier/coursier/releases/download/v2.1.27/coursier#/coursier.jar",
+    "hash": "3ca246c74dd46225cc9c1e708a06a50529aa0b554cd5bff93324bf5e6fe065a6",
     "bin": "coursier.jar",
     "env_set": {
         "COURSIER_CACHE": "$dir\\cache",

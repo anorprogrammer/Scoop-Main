@@ -1,0 +1,29 @@
+{
+    "version": "1.4.0",
+    "description": "A language-agnostic tool for managing and migrating database schemas using modern DevOps principles.",
+    "homepage": "https://atlasgo.io",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://ariga.io/legal/msa"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://atlasbinaries.com/atlas/atlas-windows-amd64-v1.4.0.exe#/atlas.exe",
+            "hash": "b45055d6dc21f634c8a940a7e6967037d41910d4d7962e3e0551508c79eb18ea"
+        }
+    },
+    "bin": "atlas.exe",
+    "checkver": {
+        "github": "https://github.com/ariga/atlas"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://atlasbinaries.com/atlas/atlas-windows-amd64-v$version.exe#/atlas.exe"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}

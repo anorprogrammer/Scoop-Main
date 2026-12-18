@@ -1,14 +1,14 @@
 {
-    "version": "5.0.0",
+    "version": "5.2.9",
     "description": "Micronaut - A modern, JVM-based (Java, Groovy, Kotlin), full-stack framework for building modular and testable microservice and serverless applications",
     "homepage": "https://micronaut.io",
     "license": "Apache-2.0",
     "suggest": {
         "JDK": "java/openjdk"
     },
-    "url": "https://github.com/micronaut-projects/micronaut-starter/releases/download/v5.0.0/micronaut-cli-5.0.0.zip",
-    "hash": "0a5055672a9a496aab8054e2ded0d71cc2bc875626de2572cba001900b4a909f",
-    "extract_dir": "micronaut-cli-5.0.0",
+    "url": "https://github.com/micronaut-projects/micronaut-starter/releases/download/v5.2.9/micronaut-cli-5.2.9.zip",
+    "hash": "f3a5417425170ec201336ad95f5483b129d1d6799f8419eba133a19cbb694669",
+    "extract_dir": "micronaut-cli-5.2.9",
     "bin": "bin\\mn.bat",
     "env_set": {
         "MICRONAUT_HOME": "$dir"

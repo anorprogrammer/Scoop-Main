@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "description": "Terminal text editor IDE with LSP, git integration, tabs, and multi-cursor editing, in a single zero-config binary.",
+    "homepage": "https://tttedit.dev/",
+    "license": "MIT",
+    "suggest": {
+        "git": "main/git",
+        "ripgrep": "main/ripgrep"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/eugenioenko/ttt/releases/download/v2.0.0/ttt-windows-amd64.exe#/ttt.exe",
+            "hash": "098f6d06bb5b5b968ddaad149ad348c9bf2e9fc73671c7ef4d98daa9163d88f2"
+        }
+    },
+    "bin": "ttt.exe",
+    "checkver": {
+        "github": "https://github.com/eugenioenko/ttt"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/eugenioenko/ttt/releases/download/v$version/ttt-windows-amd64.exe#/ttt.exe"
+            }
+        }
+    }
+}

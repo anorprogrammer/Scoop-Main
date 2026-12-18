@@ -1,16 +1,16 @@
 {
-    "version": "6.5.0",
+    "version": "8.3.1",
     "description": "Wraps all package managers with a unifying CLI",
     "homepage": "https://kdeldycke.github.io/meta-package-manager/",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kdeldycke/meta-package-manager/releases/download/v6.5.0/mpm-6.5.0-windows-x64.exe#/mpm.exe",
-            "hash": "238b7ef665ae80f010f4a3fb671bfd570d819b11d04d85373b2897014d2d3174"
+            "url": "https://github.com/kdeldycke/meta-package-manager/releases/download/v8.3.1/meta-package-manager-8.3.1-windows-x64.exe#/mpm.exe",
+            "hash": "622b5a4a05fe3da7078b380f83edb777467604ec611ac1e4ba75b14183a92eab"
         },
         "arm64": {
-            "url": "https://github.com/kdeldycke/meta-package-manager/releases/download/v6.5.0/mpm-6.5.0-windows-arm64.exe#/mpm.exe",
-            "hash": "fa0039451e619a42437f6c015a9f8d148db78130a34ef2a15a228352385064e0"
+            "url": "https://github.com/kdeldycke/meta-package-manager/releases/download/v8.3.1/meta-package-manager-8.3.1-windows-arm64.exe#/mpm.exe",
+            "hash": "2bb93de6f603177bc3ecce2f77f201a470c8c0cfceea2f6357d7e996891216ee"
         }
     },
     "bin": "mpm.exe",
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/kdeldycke/meta-package-manager/releases/download/v$version/mpm-$version-windows-x64.exe#/mpm.exe"
+                "url": "https://github.com/kdeldycke/meta-package-manager/releases/download/v$version/meta-package-manager-$version-windows-x64.exe#/mpm.exe"
             },
             "arm64": {
-                "url": "https://github.com/kdeldycke/meta-package-manager/releases/download/v$version/mpm-$version-windows-arm64.exe#/mpm.exe"
+                "url": "https://github.com/kdeldycke/meta-package-manager/releases/download/v$version/meta-package-manager-$version-windows-arm64.exe#/mpm.exe"
             }
         }
     }

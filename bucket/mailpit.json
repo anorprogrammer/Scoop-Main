@@ -1,16 +1,16 @@
 {
-    "version": "1.30.0",
+    "version": "1.35.1",
     "description": "An email and SMTP testing tool with API for developers",
     "homepage": "https://mailpit.axllent.org",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/axllent/mailpit/releases/download/v1.30.0/mailpit-windows-amd64.zip",
-            "hash": "f0862cb24ce52735c7d73d6a6ebe6752aea933f9deba6ccbb064ca562ee0ad98"
+            "url": "https://github.com/axllent/mailpit/releases/download/v1.35.1/mailpit-windows-amd64.zip",
+            "hash": "9d2c3cff5066130b4ec441a6d4e8bc53bc291ad9eaaab640ae120f912d708d27"
         },
         "arm64": {
-            "url": "https://github.com/axllent/mailpit/releases/download/v1.30.0/mailpit-windows-arm64.zip",
-            "hash": "76adabcc04b90ed7fbaa8a7f98e091838f5d85348a4a9b34a38c11c6dd7373ac"
+            "url": "https://github.com/axllent/mailpit/releases/download/v1.35.1/mailpit-windows-arm64.zip",
+            "hash": "bceff850783c924a67ca5dbe9ee56efdaf651bc90f6d91d40058a17afaac41cd"
         }
     },
     "bin": "mailpit.exe",

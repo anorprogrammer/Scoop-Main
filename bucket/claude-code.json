@@ -1,5 +1,5 @@
 {
-    "version": "2.1.150",
+    "version": "2.1.352",
     "description": "An agentic coding tool built by Anthropic that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows.",
     "homepage": "https://claude.com/product/claude-code",
     "license": {
@@ -16,12 +16,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.150/win32-x64/claude.exe",
-            "hash": "904de86d9f93b753fb00c7536b36fa47e552a18832471b40ad3193b49a878df8"
+            "url": "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.352/win32-x64/claude.exe",
+            "hash": "4302cbd6697cfa9e0d91c268092968c0b1b0b4e4a3865000d87e0d8c8381a7e7"
         },
         "arm64": {
-            "url": "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.150/win32-arm64/claude.exe",
-            "hash": "d106c63b254b88bf6f359e2d534e71e23ab6056218be1e5d5d7296232780c0f7"
+            "url": "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.352/win32-arm64/claude.exe",
+            "hash": "5ef1ffd5b1f2db85d5e26724dfc2e931635e8c28be4782b21c3279ffe89f5a14"
         }
     },
     "bin": "claude.exe",

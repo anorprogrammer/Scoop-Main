@@ -1,12 +1,16 @@
 {
-    "version": "0.57.1",
+    "version": "0.63.0",
     "description": "Radius is a cloud-native, portable application platform that makes app development easier for teams building cloud-native apps.",
     "homepage": "https://radapp.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/radius-project/radius/releases/download/v0.57.1/rad_windows_amd64.exe#/rad.exe",
-            "hash": "ab510524bcd00758b5b34b2ee1c7fcae58e836a8ac745713ed7607f7cb6dda7f"
+            "url": "https://github.com/radius-project/radius/releases/download/v0.63.0/rad_windows_amd64.exe#/rad.exe",
+            "hash": "3ef0f82c3102c4f151652cda189b6570b7dd190f0f820ca741fd16380e644cd9"
+        },
+        "arm64": {
+            "url": "https://github.com/radius-project/radius/releases/download/v0.63.0/rad_windows_arm64.exe#/rad.exe",
+            "hash": "b51aa84b544fe4f456148d4beffbc843935339be316a10e11a8048e37fdce130"
         }
     },
     "bin": "rad.exe",
@@ -17,6 +21,9 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/radius-project/radius/releases/download/v$version/rad_windows_amd64.exe#/rad.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/radius-project/radius/releases/download/v$version/rad_windows_arm64.exe#/rad.exe"
             }
         },
         "hash": {

@@ -1,16 +1,16 @@
 {
-    "version": "1.18.0",
+    "version": "1.21.0",
     "description": "A command line tool to switch between different versions of terraform",
     "homepage": "https://tfswitch.warrensbox.com",
     "license": "MIT",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/warrensbox/terraform-switcher/releases/download/v1.18.0/terraform-switcher_v1.18.0_windows_386.zip",
-            "hash": "0e4078970dd377f4478b753c4bf356c9411431b3ac85313b9428279ff2c7ae05"
+            "url": "https://github.com/warrensbox/terraform-switcher/releases/download/v1.21.0/terraform-switcher_v1.21.0_windows_386.zip",
+            "hash": "4537c7bcca646fd19bc92ced079a70f8bb74e61f3492b91791916cfab8ceff08"
         },
         "64bit": {
-            "url": "https://github.com/warrensbox/terraform-switcher/releases/download/v1.18.0/terraform-switcher_v1.18.0_windows_amd64.zip",
-            "hash": "a909a4b112f8ff2e018cdbf5d21be3ed94b63602ea89bdfa5bc4fd29e94ce2de"
+            "url": "https://github.com/warrensbox/terraform-switcher/releases/download/v1.21.0/terraform-switcher_v1.21.0_windows_amd64.zip",
+            "hash": "a56545ab5dfc665364df92e26a19342d01c460e0e490be6cf8952964c857f4f6"
         }
     },
     "bin": "tfswitch.exe",

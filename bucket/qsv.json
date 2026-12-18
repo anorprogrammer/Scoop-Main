@@ -1,13 +1,17 @@
 {
-    "version": "20.1.0",
+    "version": "30.0.0",
     "description": "A command line CSV data-wrangling toolkit",
     "homepage": "https://qsv.dathere.com",
     "license": "Unlicense|MIT",
     "notes": "Only the full featured \"qsv\" build is included",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dathere/qsv/releases/download/20.1.0/qsv-20.1.0-x86_64-pc-windows-msvc.zip",
-            "hash": "21757b1e6cc3400e87fa39df9c6a0118b191cb768e8e70faad31ea1d3e351fa7"
+            "url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-x86_64-pc-windows-msvc.zip",
+            "hash": "874691f0704817ecc9f90ef6966a6a4e700a82ce1087e0bb583edfb9a616e187"
+        },
+        "arm64": {
+            "url": "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-pc-windows-msvc.zip",
+            "hash": "2364c60dc469c99c5043961204f4e7a898d4f9c5d102fe444d567fcb270ea314"
         }
     },
     "pre_install": "Get-ChildItem -Path \"$dir\" -Exclude README,qsv.exe | Remove-Item -Force",
@@ -19,6 +23,9 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/dathere/qsv/releases/download/$version/qsv-$version-x86_64-pc-windows-msvc.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/dathere/qsv/releases/download/$version/qsv-$version-aarch64-pc-windows-msvc.zip"
             }
         }
     }

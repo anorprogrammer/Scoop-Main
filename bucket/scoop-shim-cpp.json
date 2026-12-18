@@ -1,0 +1,37 @@
+{
+    "version": "0.6.1",
+    "description": "A Scoop helper program for shimming executables (C++)",
+    "homepage": "https://github.com/ScoopInstaller/Shim/",
+    "license": "Unlicense|MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v0.6.1/shim-x64.zip",
+            "hash": "4e9e8c1bca6be2bf948ac197f32f2b321e197c2f729df32deca5716a4b1519cc"
+        },
+        "32bit": {
+            "url": "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v0.6.1/shim-x86.zip",
+            "hash": "bdab08ecbc9e095b9796600983c4638874ac46204c57cea15dad5b5931188fe7"
+        },
+        "arm64": {
+            "url": "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v0.6.1/shim-arm64.zip",
+            "hash": "9acf861e1c0a3155334a4981ce62956185fbcf24ddb80122cb0d8c53cd4b4555"
+        }
+    },
+    "checkver": {
+        "url": "https://raw.githubusercontent.com/ScoopInstaller/Shim/refs/heads/main/cpp/version",
+        "regex": "([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v$version/shim-x64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v$version/shim-x86.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/ScoopInstaller/Shim/releases/download/cpp/v$version/shim-arm64.zip"
+            }
+        }
+    }
+}

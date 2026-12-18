@@ -1,16 +1,20 @@
 {
-    "version": "3.83.0",
+    "version": "3.96.3",
     "description": "Command line interface for Oracle Cloud Infrastructure",
-    "homepage": "https://github.com/oracle/oci-cli",
+    "homepage": "https://cloud.oracle.com/cloud-infrastructure",
     "license": "UPL-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oracle/oci-cli/releases/download/v3.83.0/oci-cli-3.83.0-Windows-Server-Installer.msi",
-            "hash": "7569b3d76088deb7e2c0fbf357b072fc1fde07575c39cee7cbce8bc376a76761"
+            "url": "https://github.com/oracle/oci-cli/releases/download/v3.96.3/oci-cli-3.96.3-Windows-Server-Installer.msi",
+            "hash": "e361ce8ba547e647bbc675a4ed9f1b2d5b129876fd9435c5adbd851ac7b6ff27"
         }
     },
     "bin": "oci.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://api.github.com/repos/oracle/oci-cli/releases",
+        "jsonpath": "$[?(@.prerelease == false)].assets[?(@.name =~ /^oci-cli-[\\d.]+-Windows-Server-Installer\\.msi$/)].browser_download_url",
+        "regex": "download/v([\\d.]+)/"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

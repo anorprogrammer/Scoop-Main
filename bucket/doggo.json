@@ -1,18 +1,20 @@
 {
-    "version": "1.1.7",
+    "version": "1.5.0",
     "description": "Command-line DNS Client for Humans",
     "homepage": "https://doggo.mrkaran.dev/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mr-karan/doggo/releases/download/v1.1.7/doggo_1.1.7_Windows_x86_64.zip",
-            "hash": "f26b855ad241db1c3c1f86bb80206aefe433ace71fa391b87ed75e293dbe03f8",
-            "extract_dir": "doggo_1.1.7_Windows_x86_64"
+            "url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-x86_64.zip",
+            "hash": "be0131bf37382c3bd2ee66f27d4ae58d70906e8d3724f1bd4533676403e53307"
         },
         "32bit": {
-            "url": "https://github.com/mr-karan/doggo/releases/download/v1.1.7/doggo_1.1.7_Windows_i386.zip",
-            "hash": "24eaa46c9e34e4c64eb70fcb573fb9676c0e93657be6ce775e3cd5edbb028481",
-            "extract_dir": "doggo_1.1.7_Windows_i386"
+            "url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-i386.zip",
+            "hash": "0364a8d6a1a545f88e4e0ef5ad9eae5076f5e895d26acf846a01bb4384f8cddb"
+        },
+        "arm64": {
+            "url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-aarch64.zip",
+            "hash": "5f5fad0e3f158da5effe8dd8920faf5424cab69c46d4a586a00e4732baf34e62"
         }
     },
     "bin": "doggo.exe",
@@ -22,12 +24,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/mr-karan/doggo/releases/download/v$version/doggo_$version_Windows_x86_64.zip",
-                "extract_dir": "doggo_$version_Windows_x86_64"
+                "url": "https://github.com/mr-karan/doggo/releases/download/v$version/doggo-windows-x86_64.zip"
             },
             "32bit": {
-                "url": "https://github.com/mr-karan/doggo/releases/download/v$version/doggo_$version_Windows_i386.zip",
-                "extract_dir": "doggo_$version_Windows_i386"
+                "url": "https://github.com/mr-karan/doggo/releases/download/v$version/doggo-windows-i386.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/mr-karan/doggo/releases/download/v$version/doggo-windows-aarch64.zip"
             }
         },
         "hash": {

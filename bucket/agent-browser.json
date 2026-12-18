@@ -1,14 +1,27 @@
 {
-    "version": "0.27.0",
+    "version": "0.45.1",
     "description": "Browser automation CLI for AI agents.",
     "homepage": "https://agent-browser.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vercel-labs/agent-browser/releases/download/v0.27.0/agent-browser-win32-x64.exe#/agent-browser.exe",
-            "hash": "cbd20c16d1909d63d9e4b8f14959bf20df2134ebf86a5e87efe6eb0f2a1577be"
+            "url": [
+                "https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-win32-x64.exe#/agent-browser.exe",
+                "https://github.com/vercel-labs/agent-browser/archive/refs/tags/v0.45.1.zip#/src.zip_"
+            ],
+            "hash": [
+                "a90d64f8b010b0fcba570b4835ccbf8e5b6ca3b0ac9bc325ecb03fa96b19fa29",
+                "c7731db72298d68bee6dc23f6a98868f7fc7479a073278b8e9a6f69d4499da85"
+            ]
         }
     },
+    "post_install": [
+        "# 'agent-browser skills' looks for skills/ and skill-data/ next to the executable,",
+        "# the release executable does not embed them, so keep them from the source archive.",
+        "# The archive contains symlinks, so the default extraction fails. Use a script to extract it manually.",
+        "Expand-7ZipArchive -Path \"$dir\\src.zip_\" -ExtractDir \"agent-browser-$version\\skills\" -DestinationPath \"$dir\\skills\"",
+        "Expand-7ZipArchive -Path \"$dir\\src.zip_\" -ExtractDir \"agent-browser-$version\\skill-data\" -DestinationPath \"$dir\\skill-data\" -Removal"
+    ],
     "bin": "agent-browser.exe",
     "checkver": {
         "github": "https://github.com/vercel-labs/agent-browser"
@@ -16,7 +29,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/vercel-labs/agent-browser/releases/download/v$version/agent-browser-win32-x64.exe#/agent-browser.exe"
+                "url": [
+                    "https://github.com/vercel-labs/agent-browser/releases/download/v$version/agent-browser-win32-x64.exe#/agent-browser.exe",
+                    "https://github.com/vercel-labs/agent-browser/archive/refs/tags/v$version.zip#/src.zip_"
+                ]
             }
         }
     }

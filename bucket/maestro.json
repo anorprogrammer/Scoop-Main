@@ -1,13 +1,13 @@
 {
-    "version": "2.6.0",
+    "version": "2.14.0",
     "description": "An open-source framework that makes UI and end-to-end testing for Android, iOS, and web apps simple and fast.",
     "homepage": "https://maestro.dev",
     "license": "Apache-2.0",
     "suggest": {
         "Java": "java/openjdk"
     },
-    "url": "https://github.com/mobile-dev-inc/Maestro/releases/download/cli-2.6.0/maestro.zip",
-    "hash": "80185105a5d7e227e3b3fbcf225f45b312508ea676a9fc8e1b1aa1cac8b9ff6e",
+    "url": "https://github.com/mobile-dev-inc/Maestro/releases/download/cli-2.14.0/maestro.zip",
+    "hash": "8ec4d45b57d8fe1cabac5063fba93fe8badd1b0768a01918be2c192b28b96500",
     "extract_dir": "maestro",
     "env_set": {
         "MAESTRO_HOME": "$dir"

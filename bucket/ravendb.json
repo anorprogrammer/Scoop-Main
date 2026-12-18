@@ -1,5 +1,5 @@
 {
-    "version": "7.1.1",
+    "version": "7.2.11",
     "description": "NoSQL database built on .NET Core",
     "homepage": "https://ravendb.net",
     "license": {
@@ -11,12 +11,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://daily-builds.s3.amazonaws.com/RavenDB-7.1.1-windows-x64.zip",
-            "hash": "eb01f53fac8c6a2279bb463c61076b492e9e485b7f5a03ef265fde51c7516411"
+            "url": "https://daily-builds.s3.amazonaws.com/RavenDB-7.2.11-windows-x64.zip",
+            "hash": "8de2eeca4edf21d641109b23198d7ed0482de976cbd9ab85e38bc14c560ed7ad"
         },
         "32bit": {
-            "url": "https://daily-builds.s3.amazonaws.com/RavenDB-7.1.1-windows-x86.zip",
-            "hash": "9cc0f734b329d69620e8a7ad1fbfc4c5380309e6e7ffd7fb35125b3da20029ce"
+            "url": "https://daily-builds.s3.amazonaws.com/RavenDB-7.2.11-windows-x86.zip",
+            "hash": "8c9bd8e35d4f259b4f5d9412f53ad1577dc6d51a513b42c57877799791f1c7e5"
         }
     },
     "installer": {
@@ -45,8 +45,7 @@
     ],
     "persist": "Server\\settings.json",
     "checkver": {
-        "url": "https://ravendb.net/whats-new",
-        "regex": "([\\d.]+)\\s*\\(\\d+"
+        "github": "https://github.com/ravendb/ravendb"
     },
     "autoupdate": {
         "architecture": {

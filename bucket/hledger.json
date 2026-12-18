@@ -1,12 +1,12 @@
 {
-    "version": "1.52.1",
+    "version": "2.0",
     "description": "Lightweight, portable and dependable accounting tools",
     "homepage": "https://hledger.org",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/simonmichael/hledger/releases/download/1.52.1/hledger-windows-x64.zip",
-            "hash": "a330a86ff8f99cde603d6f3bf6fdd0db4e02892366a7077a9211a0cfa9faed0e"
+            "url": "https://github.com/hledgerorg/hledger/releases/download/2.0/hledger-windows-x64.zip",
+            "hash": "6f75d41cc6ac560cb4661906d8af12f0c431ab30a122fb66bb482d369f0b4008"
         }
     },
     "bin": [
@@ -15,12 +15,12 @@
         "hledger-ui.exe"
     ],
     "checkver": {
-        "github": "https://github.com/simonmichael/hledger"
+        "github": "https://github.com/hledgerorg/hledger"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/simonmichael/hledger/releases/download/$version/hledger-windows-x64.zip"
+                "url": "https://github.com/hledgerorg/hledger/releases/download/$version/hledger-windows-x64.zip"
             }
         }
     }

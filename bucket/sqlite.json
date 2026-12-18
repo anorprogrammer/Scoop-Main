@@ -1,5 +1,5 @@
 {
-    "version": "3.53.1",
+    "version": "3.55.0",
     "description": "A small, fast, self-contained, high-reliability and full-featured SQL database engine",
     "homepage": "https://www.sqlite.org/",
     "license": {
@@ -8,18 +8,17 @@
     },
     "architecture": {
         "arm64": {
-            "url": "https://www.sqlite.org/2026/sqlite-tools-win-arm64-3530100.zip",
-            "hash": "77e0e6a323d17ff2ecc90bdb0bb6ae17127111fd21ffb0758e12538ff55ea502"
+            "url": "https://www.sqlite.org/2026/sqlite-tools-win-arm64-3550000.zip",
+            "hash": "dc60af97fc2ce758519a5a41fae033078e32270dba915da2f01454d3b5cada83"
         },
         "64bit": {
-            "url": "https://www.sqlite.org/2026/sqlite-tools-win-x64-3530100.zip",
-            "hash": "bcc88a2f9ebcf3d90b7a95337cc96bd492b1633f741bbdbff0525d1806098fc2"
+            "url": "https://www.sqlite.org/2026/sqlite-tools-win-x64-3550000.zip",
+            "hash": "dc37d68b0009281e489531dbd76b078161e5d002a08056ec4f79e6e31542ebfe"
         }
     },
     "bin": [
         "sqlite3.exe",
         "sqldiff.exe",
-        "sqlite3_analyzer.exe",
         "sqlite3_rsync.exe"
     ],
     "checkver": {

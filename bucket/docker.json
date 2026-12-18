@@ -1,12 +1,12 @@
 {
-    "version": "29.5.2",
+    "version": "29.10.2",
     "description": "Docker CLI & Docker Engine for Windows containers. Docker is an open platform for developing, shipping, and running applications.",
     "homepage": "https://docs.docker.com/engine",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://download.docker.com/win/static/stable/x86_64/docker-29.5.2.zip",
-            "hash": "9917bd9ef6126dde803055022cbac93b0e7cbb02889a590b39b3558b60a72cbc"
+            "url": "https://download.docker.com/win/static/stable/x86_64/docker-29.10.2.zip",
+            "hash": "3438bfa948dbdc580c02d2f8679589a3ff18876192ee5ec999275b27a67b54bf"
         }
     },
     "extract_dir": "docker",

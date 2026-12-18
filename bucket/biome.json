@@ -1,16 +1,16 @@
 {
-    "version": "2.4.15",
+    "version": "2.6.11",
     "description": "Formatter, linter, bundler, and more for JavaScript, TypeScript, JSON, HTML, Markdown, and CSS.",
     "homepage": "https://biomejs.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.4.15/biome-win32-x64.exe#/biome.exe",
-            "hash": "a77a61537dfc6f923b5b1fc912bc2e0ed46a83c3303ca973695d7f4f8351c71e"
+            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.11/biome-win32-x64.exe#/biome.exe",
+            "hash": "e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07"
         },
         "arm64": {
-            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.4.15/biome-win32-arm64.exe#/biome.exe",
-            "hash": "52f859229094fb75198f3649036b38b4f6aae48b4040c5dec8d1f29a905c69f6"
+            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.11/biome-win32-arm64.exe#/biome.exe",
+            "hash": "ff540c335813319ad8e1b6f060b29aada0868199ba3f2d4ccc8a0f348289a186"
         }
     },
     "bin": "biome.exe",

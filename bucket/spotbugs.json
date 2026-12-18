@@ -1,14 +1,14 @@
 {
-    "version": "4.9.7",
+    "version": "4.10.5",
     "description": "Static analysis tool for Java",
     "homepage": "https://spotbugs.github.io/",
     "license": "LGPL-2.1-only",
     "suggest": {
         "JDK": "java/openjdk"
     },
-    "url": "https://repo.maven.apache.org/maven2/com/github/spotbugs/spotbugs/4.9.7/spotbugs-4.9.7.zip",
-    "hash": "aa5d06e17b820910aa71a52518c78f38282ee098918ad15036f0aab12ae3c3a5",
-    "extract_dir": "spotbugs-4.9.7",
+    "url": "https://github.com/spotbugs/spotbugs/releases/download/4.10.5/spotbugs-4.10.5.zip",
+    "hash": "f8eb9cf4ac8e1b29b3e29567541eef3f30b3bf49ff3880670a7963092cd8a859",
+    "extract_dir": "spotbugs-4.10.5",
     "bin": "bin\\spotbugs.bat",
     "shortcuts": [
         [
@@ -20,11 +20,10 @@
     ],
     "persist": "plugin",
     "checkver": {
-        "url": "https://spotbugs.readthedocs.io/en/stable/installing.html",
-        "regex": "spotbugs ([\\d.]+) documentation"
+        "github": "https://github.com/spotbugs/spotbugs"
     },
     "autoupdate": {
-        "url": "https://repo.maven.apache.org/maven2/com/github/spotbugs/spotbugs/$version/spotbugs-$version.zip",
+        "url": "https://github.com/spotbugs/spotbugs/releases/download/$version/spotbugs-$version.zip",
         "extract_dir": "spotbugs-$version"
     }
 }

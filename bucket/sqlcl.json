@@ -1,5 +1,5 @@
 {
-    "version": "26.1.2.132.1334",
+    "version": "26.3.2.330.1443",
     "description": "Oracle SQL Developer Command Line (SQLcl)",
     "homepage": "https://www.oracle.com/database/sqldeveloper/technologies/sqlcl",
     "license": {
@@ -9,8 +9,8 @@
     "suggest": {
         "JRE": "java/oraclejdk"
     },
-    "url": "https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-26.1.2.132.1334.zip",
-    "hash": "46acb619eac04c70ed9b0d50eb9638237d302f35f59dc358d357d01f1ebb0756",
+    "url": "https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-26.3.2.330.1443.zip",
+    "hash": "3b808a192e86b1bba07c9d80c7378c555c6150f72cfe65a7ec3403a873e5bf69",
     "extract_dir": "sqlcl",
     "bin": "bin\\sql.exe",
     "checkver": {

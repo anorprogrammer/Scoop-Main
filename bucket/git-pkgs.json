@@ -1,16 +1,16 @@
 {
-    "version": "0.16.2",
+    "version": "0.22.0",
     "description": "Git subcommand for tracking package dependencies across git history. Analyzes your repository to show when dependencies were added, modified, or removed, who made those changes, and why.",
     "homepage": "https://git-pkgs.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/git-pkgs/git-pkgs/releases/download/v0.16.2/git-pkgs_0.16.2_windows_amd64.tar.gz",
-            "hash": "476c7f6cece204488366d18c5a337434885a6c5279c6b871f23196914035ba0e"
+            "url": "https://github.com/git-pkgs/git-pkgs/releases/download/v0.22.0/git-pkgs_0.22.0_windows_amd64.tar.gz",
+            "hash": "a3799f31b2e2a380bdbc3aba1aff5bfe1fa68296c5173207888bfabb33fc97b3"
         },
         "arm64": {
-            "url": "https://github.com/git-pkgs/git-pkgs/releases/download/v0.16.2/git-pkgs_0.16.2_windows_arm64.tar.gz",
-            "hash": "dfef8f893a0c87c96344372ff782fa745a7bda0b907f2880df96b167d19a4dc3"
+            "url": "https://github.com/git-pkgs/git-pkgs/releases/download/v0.22.0/git-pkgs_0.22.0_windows_arm64.tar.gz",
+            "hash": "0a1c2d0c4c5f91f8f5bee8ee01ec757449a6e48266b9daf6eeb0f77130e05ec5"
         }
     },
     "bin": "git-pkgs.exe",

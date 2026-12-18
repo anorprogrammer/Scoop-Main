@@ -1,20 +1,26 @@
 {
-    "version": "2.10.1",
+    "version": "2.12.0",
     "description": "Saves complete web pages as a single HTML file.",
     "homepage": "https://github.com/Y2Z/monolith",
-    "license": "Unlicense",
+    "license": "0BSD",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Y2Z/monolith/releases/download/v2.10.1/monolith.exe",
-            "hash": "9bb3517ceb8be62e9e3570a08b13e7c5dcac85fbe79494130a208cf9342bb1d2"
+            "url": "https://github.com/Y2Z/monolith/releases/download/v2.12.0/monolith-cli.exe",
+            "hash": "ed21a1062e3c07f4bed05e4bfccaa872aa2a36ac07aa0eb0de807ea956953eed"
         }
     },
-    "bin": "monolith.exe",
+    "bin": [
+        "monolith-cli.exe",
+        [
+            "monolith-cli.exe",
+            "monolith"
+        ]
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Y2Z/monolith/releases/download/v$version/monolith.exe"
+                "url": "https://github.com/Y2Z/monolith/releases/download/v$version/monolith-cli.exe"
             }
         }
     }

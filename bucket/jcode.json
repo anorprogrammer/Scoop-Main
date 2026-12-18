@@ -1,21 +1,25 @@
 {
-    "version": "0.13.0",
+    "version": "1.10.0",
     "description": "Coding Agent Harness.",
-    "homepage": "https://github.com/1jehuang/jcode",
+    "homepage": "https://jcode.sh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/1jehuang/jcode/releases/download/v0.13.0/jcode-windows-x86_64.tar.gz",
-            "hash": "835c7279842d411fdb1f3aee54a61ea5f4bf02bba02c32acab52883a1182fd53"
+            "url": "https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-x86_64.tar.gz",
+            "hash": "41a26bb887d31c7da4174c8b5bc88bca6010888559af2fbf60515b86973de3d7"
         },
         "arm64": {
-            "url": "https://github.com/1jehuang/jcode/releases/download/v0.13.0/jcode-windows-aarch64.tar.gz",
-            "hash": "e28c0159619d8061a6f08e94e10ef8f5421f04d4ec5ccc0a9e54251fd209c954"
+            "url": "https://github.com/1jehuang/jcode/releases/download/v1.10.0/jcode-windows-aarch64.tar.gz",
+            "hash": "f6e1ee938de71c50c01af1ded6c3a9a3bf61c9e3e0b571bddf2c94f2a0cb034d"
         }
     },
     "pre_install": "Get-ChildItem -Path \"$dir\\jcode-windows-*.exe\" | Select-Object -First 1 | Rename-Item -NewName 'jcode.exe'",
     "bin": "jcode.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://api.github.com/repos/1jehuang/jcode/releases",
+        "jsonpath": "$[?(@.prerelease == false)].assets[?(@.name =~ /Windows/i)].browser_download_url",
+        "regex": "(?i)download/v?([\\d.]+)/"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

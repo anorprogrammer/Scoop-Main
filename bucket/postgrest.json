@@ -1,5 +1,5 @@
 {
-    "version": "14.12",
+    "version": "16.8",
     "description": "REST API for any Postgres database",
     "homepage": "https://postgrest.org",
     "license": "MIT",
@@ -9,8 +9,8 @@
     "depends": "psqlodbc",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PostgREST/postgrest/releases/download/v14.12/postgrest-v14.12-windows-x86-64.zip",
-            "hash": "0265772defae0fc24615ccb1e5a40c3f81d59f8f2fbc57ab20ac8e1d1aa7d0a3"
+            "url": "https://github.com/PostgREST/postgrest/releases/download/v16.8/postgrest-v16.8-windows-x86-64.zip",
+            "hash": "e78d098287053bd4cdc81158a96028f45257210a2509e4f47828c22ac648e750"
         }
     },
     "bin": "postgrest.exe",

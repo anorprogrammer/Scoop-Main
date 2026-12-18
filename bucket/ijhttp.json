@@ -1,5 +1,5 @@
 {
-    "version": "253.28294.334",
+    "version": "263.7307.353",
     "description": "Allows to run HTTP requests from a terminal, without the IDE, or include HTTP request testing in a CI workflow.",
     "homepage": "https://www.jetbrains.com/help/idea/http-client-cli.html",
     "suggest": {
@@ -8,8 +8,8 @@
     "license": {
         "identifier": "Freeware"
     },
-    "url": "https://download.jetbrains.com/resources/intellij/http-client/253.28294.334/intellij-http-client.zip",
-    "hash": "65cce0e911f93dfe88c9933b37264f8a883081782a38fe3177691769d2ad4145",
+    "url": "https://download.jetbrains.com/resources/intellij/http-client/263.7307.353/intellij-http-client.zip",
+    "hash": "7194c0409cd1b748eaabaaa46f11dcef0f366d03fb9175fe8556a86a91fd22a4",
     "extract_dir": "ijhttp",
     "bin": "ijhttp.bat",
     "checkver": {

@@ -1,16 +1,16 @@
 {
-    "version": "7.1.2",
+    "version": "7.2.6",
     "description": "Fast, lightweight, distributed source control management system designed for easy and efficient handling of very large distributed projects.",
     "homepage": "https://www.mercurial-scm.org/",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://www.mercurial-scm.org/release/windows/Mercurial-7.1.2-x64.exe",
-            "hash": "22219ca17a3e6b67eb4678d470de010bf66478b7d4861ea5e29f3cd31585eb25"
+            "url": "https://www.mercurial-scm.org/release/windows/Mercurial-7.2.6-x64.exe",
+            "hash": "c4238314635544209cf0190e9c73674adca29f9769b8669c2fcf7b83feac1a2d"
         },
         "32bit": {
-            "url": "https://www.mercurial-scm.org/release/windows/Mercurial-7.1.2-x86.exe",
-            "hash": "af023d07202115351cb18a9b644577c01b293c95897d1fb065c924749c659333"
+            "url": "https://www.mercurial-scm.org/release/windows/Mercurial-7.2.6-x86.exe",
+            "hash": "3e851068ac1dcbdadaf326b67a5197e4fa416872d32d656f15670c080e383b10"
         }
     },
     "innosetup": true,

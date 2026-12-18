@@ -1,18 +1,12 @@
 {
-    "version": "2.8.0",
+    "version": "3.0.6",
     "description": "A command line tool to download album covers without manual intervention.",
     "homepage": "https://github.com/desbma/sacad",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/desbma/sacad/releases/download/2.8.0/sacad_win64.7z",
-            "hash": "64e8ba4c06b09961c6f5e2c4248eb6ea1cb622ad38fece5391afabba64faa7dd",
-            "extract_dir": "sacad-win64"
-        },
-        "32bit": {
-            "url": "https://github.com/desbma/sacad/releases/download/2.8.0/sacad_win32.7z",
-            "hash": "3e4665daaede414141b9f5bec5a3617893e039e554115256a27f99b64da71898",
-            "extract_dir": "sacad-win32"
+            "url": "https://github.com/desbma/sacad/releases/download/3.0.6/sacad_3.0.6_windows_x86_64.zip",
+            "hash": "cd0c693aa046bc5dd63df83ed744ac9ff8c16a9676712eb35d70ce2fbee57bf9"
         }
     },
     "bin": [
@@ -23,10 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/desbma/sacad/releases/download/$version/sacad_win64.7z"
-            },
-            "32bit": {
-                "url": "https://github.com/desbma/sacad/releases/download/$version/sacad_win32.7z"
+                "url": "https://github.com/desbma/sacad/releases/download/$version/sacad_$version_windows_x86_64.zip"
             }
         }
     }

@@ -1,20 +1,31 @@
 {
-    "version": "2.13",
+    "version": "2.16",
     "description": "OpenSSL based Authenticode signing for PE/MSI/Java CAB files",
     "homepage": "https://github.com/mtrojnar/osslsigncode",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mtrojnar/osslsigncode/releases/download/2.13/osslsigncode-2.13-windows-x64-mingw.zip",
-            "hash": "c6d3ec8f383a6ed204503a9d4445788f2d3e71da87f3604c42e40167ad9ceb8e"
+            "url": "https://github.com/mtrojnar/osslsigncode/releases/download/2.16/osslsigncode-2.16-windows-amd64.zip",
+            "hash": "125903750deb7b633c57a81fe3c6ae945a271c30e382b9413a2af4e4d6248ee3",
+            "extract_dir": "osslsigncode-2.16-windows-amd64"
+        },
+        "arm64": {
+            "url": "https://github.com/mtrojnar/osslsigncode/releases/download/2.16/osslsigncode-2.16-windows-arm64.zip",
+            "hash": "effc51f7f637937198c9abd3c02ba49433a79d30274b4a77c4830c0efc8470f4",
+            "extract_dir": "osslsigncode-2.16-windows-arm64"
         }
     },
-    "bin": "bin\\osslsigncode.exe",
+    "bin": "osslsigncode.exe",
     "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/mtrojnar/osslsigncode/releases/download/$version/osslsigncode-$version-windows-x64-mingw.zip"
+                "url": "https://github.com/mtrojnar/osslsigncode/releases/download/$version/osslsigncode-$version-windows-amd64.zip",
+                "extract_dir": "osslsigncode-$version-windows-amd64"
+            },
+            "arm64": {
+                "url": "https://github.com/mtrojnar/osslsigncode/releases/download/$version/osslsigncode-$version-windows-arm64.zip",
+                "extract_dir": "osslsigncode-$version-windows-arm64"
             }
         }
     }

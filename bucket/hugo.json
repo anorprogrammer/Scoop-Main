@@ -1,16 +1,16 @@
 {
-    "version": "0.162.0",
+    "version": "0.172.3",
     "description": "Speedy and flexible static site generator (without Sass/SCSS support)",
     "homepage": "https://gohugo.io",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gohugoio/hugo/releases/download/v0.162.0/hugo_0.162.0_windows-amd64.zip",
-            "hash": "a4f5488950e646cc8f6e2ecfadf5695a1429b10cecb66bedd614c11c9aa39b91"
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_windows-amd64.zip",
+            "hash": "93acad50b61426b30fbf09c39033a17f263696076d5c3103ab573473dd123b20"
         },
         "arm64": {
-            "url": "https://github.com/gohugoio/hugo/releases/download/v0.162.0/hugo_0.162.0_windows-arm64.zip",
-            "hash": "212c94412f19c90d46743343a7694a097c72e6635aa6c404b3cd23b24ff5db96"
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_windows-arm64.zip",
+            "hash": "bc6b9fa24e539bafc7c0188ab5642068c44238b5deb72d920445f319c7664873"
         }
     },
     "bin": "hugo.exe",

@@ -1,0 +1,40 @@
+{
+    "version": "271.3588.0",
+    "description": "Official Kotlin language server based on IntelliJ IDEA.",
+    "homepage": "https://github.com/Kotlin/kotlin-lsp",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://download.jetbrains.com/language-server/kotlin-server/271.3588.0/kotlin-server-271.3588.0.win.zip",
+            "hash": "ef08ed2c0453e34a99214e6f1185de300c83a11971ad232762cad745f37f46ec"
+        },
+        "arm64": {
+            "url": "https://download.jetbrains.com/language-server/kotlin-server/271.3588.0/kotlin-server-271.3588.0-aarch64.win.zip",
+            "hash": "854479efc0dca4b79812f44259fce14933346f990cb1187e8edc3ed914590fdd"
+        }
+    },
+    "bin": [
+        [
+            "bin\\intellij-server.exe",
+            "kotlin-lsp"
+        ]
+    ],
+    "checkver": {
+        "github": "https://api.github.com/repos/Kotlin/kotlin-lsp/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "kotlin-lsp/v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://download.jetbrains.com/language-server/kotlin-server/$version/kotlin-server-$version.win.zip"
+            },
+            "arm64": {
+                "url": "https://download.jetbrains.com/language-server/kotlin-server/$version/kotlin-server-$version-aarch64.win.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}

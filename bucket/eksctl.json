@@ -1,29 +1,29 @@
 {
-    "version": "0.226.0",
+    "version": "0.234.0",
     "description": "A simple CLI tool for creating clusters on EKS - Amazon’s new managed Kubernetes service for EC2.",
     "homepage": "https://eksctl.io",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/weaveworks/eksctl/releases/download/v0.226.0/eksctl_Windows_amd64.zip",
-            "hash": "a648f83d2380ce51c60e9ebaca5bb853d99b94b40cf08f99a17c8d5bd0b21bd1"
+            "url": "https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_amd64.zip",
+            "hash": "cbb99d8451fe0bb1287505276cada91c40ac2dfb213989d071f914d8251e75d1"
         },
         "arm64": {
-            "url": "https://github.com/weaveworks/eksctl/releases/download/v0.226.0/eksctl_Windows_arm64.zip",
-            "hash": "ab38ab1192096b2b76f883a40e89a60b848c27a8ab557c7411bcb17e90594c6f"
+            "url": "https://github.com/eksctl-io/eksctl/releases/download/v0.234.0/eksctl_Windows_arm64.zip",
+            "hash": "e369cf746a8d8fac73e0fdd38339163d005c4adcd04a7284f3877160d0bc113c"
         }
     },
     "bin": "eksctl.exe",
     "checkver": {
-        "github": "https://github.com/weaveworks/eksctl"
+        "github": "https://github.com/eksctl-io/eksctl"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/weaveworks/eksctl/releases/download/v$version/eksctl_Windows_amd64.zip"
+                "url": "https://github.com/eksctl-io/eksctl/releases/download/v$version/eksctl_Windows_amd64.zip"
             },
             "arm64": {
-                "url": "https://github.com/weaveworks/eksctl/releases/download/v$version/eksctl_Windows_arm64.zip"
+                "url": "https://github.com/eksctl-io/eksctl/releases/download/v$version/eksctl_Windows_arm64.zip"
             }
         },
         "hash": {

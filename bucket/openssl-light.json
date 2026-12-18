@@ -1,20 +1,20 @@
 {
     "homepage": "https://slproweb.com/products/Win32OpenSSL.html",
-    "version": "4.0.0",
+    "version": "4.1.1",
     "license": "Apache-2.0",
     "description": "TLS/SSL toolkit (Light)",
     "architecture": {
         "64bit": {
-            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_0_0.exe",
-            "hash": "539588b195f660e7fb32f2ed11e9d0c729ce71c975f89cc7f74b3b6e80e45f9e"
+            "url": "https://slproweb.com/download/Win64OpenSSL_Light-4_1_1.exe",
+            "hash": "8622028041d7ce39cf60da276a0601c383d2efae2e16d2631f053952c12f25a6"
         },
         "32bit": {
-            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_0_0.exe",
-            "hash": "c14d48976d8b9e724a0d8237281f4248f96dee0c56b4194f1b4365ca20ebe30d"
+            "url": "https://slproweb.com/download/Win32OpenSSL_Light-4_1_1.exe",
+            "hash": "8616a2bce36a3e7c3df885ae82a6d47f417e24a28deac4e238d4549f1b305277"
         },
         "arm64": {
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_0_0.exe",
-            "hash": "aee7e5541e0b00f94c8342e86a46eaec27325019e81dfe593f6b7d073a69625f"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL_Light-4_1_1.exe",
+            "hash": "21d06270956589e1f0cdb91ad2b199b978d97c3dab887c3fd538b8aa72f342d6"
         }
     },
     "depends": "innounp",

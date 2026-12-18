@@ -1,20 +1,20 @@
 {
-    "version": "3.3.4",
+    "version": "3.4.0",
     "description": "Terminal multiplexer for Windows - tmux alternative for PowerShell and Windows Terminal",
     "homepage": "https://psmux.pages.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/psmux/psmux/releases/download/v3.3.4/psmux-v3.3.4-windows-x64.zip",
-            "hash": "d00d69b393cf919cb4e56d845d0614d2c7d85083ccec5b0db2be60fbd42ae799"
+            "url": "https://github.com/psmux/psmux/releases/download/v3.4.0/psmux-v3.4.0-windows-x64.zip",
+            "hash": "a66b6be7c13c6fa0dc3660a267b9e34eaa91a4eb7f07fbd55a0468018bd0f721"
         },
         "32bit": {
-            "url": "https://github.com/psmux/psmux/releases/download/v3.3.4/psmux-v3.3.4-windows-x86.zip",
-            "hash": "bc70135d54e97186f58dc2768a1dc4c84b6fb1bf7bf4cf506e3df6b4cdd0bff1"
+            "url": "https://github.com/psmux/psmux/releases/download/v3.4.0/psmux-v3.4.0-windows-x86.zip",
+            "hash": "b1d5f037befaa4dca94280bf0559531d9bbbc2d03e66cbb4f47961f82a8fc0c1"
         },
         "arm64": {
-            "url": "https://github.com/psmux/psmux/releases/download/v3.3.4/psmux-v3.3.4-windows-arm64.zip",
-            "hash": "35a15181866855a9f62d996d217f2e0fea9690a7270988a7f324178d9a9cebd0"
+            "url": "https://github.com/psmux/psmux/releases/download/v3.4.0/psmux-v3.4.0-windows-arm64.zip",
+            "hash": "b123398e3b37408032bc268b4da6e7a6eab5b56461e0c3414914513a57a7a5cf"
         }
     },
     "bin": [

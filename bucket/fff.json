@@ -1,0 +1,36 @@
+{
+    "version": "0.12.1",
+    "description": "The fastest and the most accurate file search toolkit for AI agents, Neovim, Rust, C, and NodeJS.",
+    "homepage": "https://fff.dmtrkovalenko.dev",
+    "license": "MIT",
+    "suggest": {
+        "vcredist": "extras/vcredist2022"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/dmtrKovalenko/fff/releases/download/v0.12.1/fff-mcp-x86_64-pc-windows-msvc.exe#/fff-mcp.exe",
+            "hash": "e59f1778e0e7efc2acf237c97fcdcc12dd8757c44052c1cf9bfa28ad53745657"
+        },
+        "arm64": {
+            "url": "https://github.com/dmtrKovalenko/fff/releases/download/v0.12.1/fff-mcp-aarch64-pc-windows-msvc.exe#/fff-mcp.exe",
+            "hash": "9b2ae324bbd361012456e4371d8023a5ce6fc757f8e1b7a7731515556473a9bf"
+        }
+    },
+    "bin": "fff-mcp.exe",
+    "checkver": {
+        "github": "https://github.com/dmtrKovalenko/fff"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/dmtrKovalenko/fff/releases/download/v$version/fff-mcp-x86_64-pc-windows-msvc.exe#/fff-mcp.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/dmtrKovalenko/fff/releases/download/v$version/fff-mcp-aarch64-pc-windows-msvc.exe#/fff-mcp.exe"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}

@@ -1,20 +1,20 @@
 {
-    "version": "9.1",
+    "version": "9.3",
     "description": "Minimal Racket installation, without DrRacket/docs",
     "homepage": "https://racket-lang.org",
     "license": "LGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://mirror.racket-lang.org/installers/9.1/racket-minimal-9.1-x86_64-win32.exe#/dl.7z",
-            "hash": "b917f47b6dfd1efbc754e3d0510bcaaa4883b4d5419e20bb64be06c9caed9e33"
+            "url": "https://mirror.racket-lang.org/installers/9.3/racket-minimal-9.3-x86_64-win32.exe#/dl.7z",
+            "hash": "7f8212273192bcfd412c6cc16e7312b0a681d0ec547c52e71b40b4fc0257f210"
         },
         "32bit": {
-            "url": "https://mirror.racket-lang.org/installers/9.1/racket-minimal-9.1-i386-win32.exe#/dl.7z",
-            "hash": "0961dcebc34d199286318ffd81564ba5e8fa3d1a3d94a65e23b7c4b9ddb7c866"
+            "url": "https://mirror.racket-lang.org/installers/9.3/racket-minimal-9.3-i386-win32.exe#/dl.7z",
+            "hash": "7a25e443df0c484d3ec7231de9fa901906db08a6bf72a765a6eb4302cf8c0582"
         },
         "arm64": {
-            "url": "https://mirror.racket-lang.org/installers/9.1/racket-minimal-9.1-arm64-win32.exe#/dl.7z",
-            "hash": "6490c81a50a0c9783274d7e3c09f3ec8c8d4e0e7891ea7016b231320caaa3b22"
+            "url": "https://mirror.racket-lang.org/installers/9.3/racket-minimal-9.3-arm64-win32.exe#/dl.7z",
+            "hash": "38e86cb8597191d14fbfbbac35b457188a55318bdccb862a1ba3b7cc2a402e1d"
         }
     },
     "bin": [

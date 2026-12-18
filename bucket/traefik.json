@@ -1,21 +1,21 @@
 {
-    "version": "3.7.1",
+    "version": "3.8.3",
     "description": "HTTP reverse proxy and load balancer",
     "homepage": "https://traefik.io/",
     "license": "MIT",
     "notes": "Run with a configuration file 'traefik -c <yourconfig.toml>' or 'traefik --help' for all options.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/traefik/traefik/releases/download/v3.7.1/traefik_v3.7.1_windows_amd64.zip",
-            "hash": "0e67e8ee00d29415e3af20e48be3c40c9e445ce9c4cf604590c5bf10a4612934"
+            "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_windows_amd64.zip",
+            "hash": "2f364fbc860e38cecf189fae82c4fb52ba324330490241816267e93226a81d82"
         },
         "32bit": {
-            "url": "https://github.com/traefik/traefik/releases/download/v3.7.1/traefik_v3.7.1_windows_386.zip",
-            "hash": "ffee5cee62582bfaeff68ba2fe1ec1ebd8458e699f19e31ff90bd9b63d8002c1"
+            "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_windows_386.zip",
+            "hash": "d9f4a1a420becbd94e0e6627d844a80e4232ade6de9e2a061127542d1ecf9ed9"
         },
         "arm64": {
-            "url": "https://github.com/traefik/traefik/releases/download/v3.7.1/traefik_v3.7.1_windows_arm64.zip",
-            "hash": "932f8e561f5d1c10e3e59dbe148e4ace8d7703a7869f96c78549f057f4ed45fa"
+            "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_windows_arm64.zip",
+            "hash": "1a1697f759c11023cb2d35f2a2636a2737702f5e0590f2899889203a276306f1"
         }
     },
     "bin": "traefik.exe",

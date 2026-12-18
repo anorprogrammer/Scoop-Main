@@ -1,12 +1,16 @@
 {
-    "version": "1.14.2",
+    "version": "1.16.1",
     "description": "Generates Helm charts documentation as markdown files.",
     "homepage": "https://github.com/norwoodj/helm-docs",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/norwoodj/helm-docs/releases/download/v1.14.2/helm-docs_1.14.2_Windows_x86_64.tar.gz",
-            "hash": "3c54fd78d99e2769cf83a0faf12cf6cd4de1cac6ed7bee8d908a2c8fc23f538c"
+            "url": "https://github.com/norwoodj/helm-docs/releases/download/v1.16.1/helm-docs_1.16.1_Windows_x86_64.tar.gz",
+            "hash": "efa5e78900955186fceeffbf54a08f6f4b872466e289e5ed48a070ff1de1df14"
+        },
+        "arm64": {
+            "url": "https://github.com/norwoodj/helm-docs/releases/download/v1.16.1/helm-docs_1.16.1_Windows_arm64.tar.gz",
+            "hash": "6c10c5125f9c180dd7f4d0e00c52dc5713a223f74c296c157bcd17fa1a5f6af5"
         }
     },
     "bin": "helm-docs.exe",
@@ -15,6 +19,9 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/norwoodj/helm-docs/releases/download/v$version/helm-docs_$version_Windows_x86_64.tar.gz"
+            },
+            "arm64": {
+                "url": "https://github.com/norwoodj/helm-docs/releases/download/v$version/helm-docs_$version_Windows_arm64.tar.gz"
             }
         },
         "hash": {

@@ -1,16 +1,16 @@
 {
-    "version": "0.4.55",
+    "version": "0.5.37",
     "description": "Command line deployment/management client for fly.io services",
-    "homepage": "https://github.com/superfly/flyctl",
+    "homepage": "https://fly.io",
     "license": " Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/superfly/flyctl/releases/download/v0.4.55/flyctl_0.4.55_Windows_x86_64.zip",
-            "hash": "d01c08fdaf6fc3f17fba8c720ac67a7cc5a7c6dc7b1053427102c96d3a018e5c"
+            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.37/flyctl_0.5.37_Windows_x86_64.zip",
+            "hash": "322ab25b79355b0d0a95c2f550c76d6e587fa5a542a211ab3511429cef1a60c3"
         },
         "arm64": {
-            "url": "https://github.com/superfly/flyctl/releases/download/v0.4.55/flyctl_0.4.55_Windows_arm64.zip",
-            "hash": "6fd9c33397a237d00b570ee1af38282343c8de3c29d7eaf4d4b7ad124b33f6d2"
+            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.37/flyctl_0.5.37_Windows_arm64.zip",
+            "hash": "b1c69b7b465f00a9c293c4c2999eeaf8e38846265c2e384c03fe814323776ef7"
         }
     },
     "bin": [
@@ -20,7 +20,9 @@
             "fly"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/superfly/flyctl"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

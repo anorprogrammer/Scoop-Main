@@ -1,16 +1,16 @@
 {
-    "version": "0.45.0",
+    "version": "0.47.1",
     "description": "A CLI for interacting with Tekton - a cloud native CI/CD solution",
     "homepage": "https://github.com/tektoncd/cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tektoncd/cli/releases/download/v0.45.0/tkn_0.45.0_Windows_x86_64.zip",
-            "hash": "e5f77e637afa6488ff0bf33f0ed76c589940efdcc6c7f5ae35a4c24961398537"
+            "url": "https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_Windows_x86_64.zip",
+            "hash": "60ef0882223171695b06af7c08a0484296e4d739c7abf52686129c9d51dca66b"
         },
         "arm64": {
-            "url": "https://github.com/tektoncd/cli/releases/download/v0.45.0/tkn_0.45.0_Windows_aarch64.zip",
-            "hash": "0d14858490f0cea090978167b403e18693d90a5ea8bc9166730542cc170b14dd"
+            "url": "https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_Windows_aarch64.zip",
+            "hash": "7f8217a765e4b3e67805b2a9437de5e43d18ed022ce84e5ab94fcce612b911fa"
         }
     },
     "bin": "tkn.exe",

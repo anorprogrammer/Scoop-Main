@@ -1,15 +1,29 @@
 {
-    "version": "0.44.3",
+    "version": "0.46.1",
     "description": "A terminal workspace with batteries included",
     "homepage": "https://zellij.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zellij-org/zellij/releases/download/v0.44.3/zellij-x86_64-pc-windows-msvc.zip",
-            "hash": "45f25febb588d36f499232b3ba80a9edcde3b3a2a85bebb105a82457b0ca6aef"
+            "url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-pc-windows-msvc.zip",
+            "hash": "a2fe1b52ba8cd08d75a3a7ee8b9ecf66d8a8bbaf65ed6096a506f65a69a2c77b"
         }
     },
-    "bin": "zellij.exe",
+    "bin": [
+        "zellij.exe",
+        "zellij-terminal.exe"
+    ],
+    "shortcuts": [
+        [
+            "zellij-terminal.exe",
+            "Zellij Terminal"
+        ]
+    ],
+    "pre_uninstall": [
+        "if ($cmd -eq 'uninstall') {",
+        "    & \"$dir\\zellij.exe\" setup --uninstall-desktop-entry",
+        "}"
+    ],
     "checkver": {
         "github": "https://github.com/zellij-org/zellij"
     },

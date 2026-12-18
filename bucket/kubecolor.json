@@ -1,19 +1,19 @@
 {
-    "version": "0.6.0",
+    "version": "0.9.0",
     "description": "Wraps kubectl with colorful output",
-    "homepage": "https://github.com/kubecolor/kubecolor",
+    "homepage": "https://kubecolor.github.io",
     "license": "MIT",
     "suggest": {
         "kubectl": "kubectl"
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kubecolor/kubecolor/releases/download/v0.6.0/kubecolor_0.6.0_windows_amd64.zip",
-            "hash": "00828c48ddd123a5cade6da6c13d3a6e5499ed9ba49645aa59ec9b0ac6fe6150"
+            "url": "https://github.com/kubecolor/kubecolor/releases/download/v0.9.0/kubecolor_0.9.0_windows_amd64.zip",
+            "hash": "0a357d019d8cd070617bea75a678baa16063a7c0f646d0a436f11bcdda6fa0e4"
         },
         "arm64": {
-            "url": "https://github.com/kubecolor/kubecolor/releases/download/v0.6.0/kubecolor_0.6.0_windows_arm64.zip",
-            "hash": "4b88981e9dad7679bbb32d971389ea45ae0ad3a0738f78211fb4923ac73f76a4"
+            "url": "https://github.com/kubecolor/kubecolor/releases/download/v0.9.0/kubecolor_0.9.0_windows_arm64.zip",
+            "hash": "cb6a2b5107987bac5abe6bd7e9fdce2d5e4a52325fddee05f87dcd54ee7b3576"
         }
     },
     "bin": "kubecolor.exe",

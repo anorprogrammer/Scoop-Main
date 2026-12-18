@@ -1,16 +1,18 @@
 {
-    "version": "2026.3",
+    "version": "2026.9",
     "description": "The Lobster Programming Language",
-    "homepage": "https://github.com/aardappel/lobster",
+    "homepage": "https://strlen.com/lobster",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aardappel/lobster/releases/download/v2026.3/lobster_windows_release.zip",
-            "hash": "ae55c6500be4aea9e2e2b6913640ce45ebcaa97e71e384b1ce0edd5ec53dd2ea"
+            "url": "https://github.com/aardappel/lobster/releases/download/v2026.9/lobster_windows_release.zip",
+            "hash": "4d01ee653765fc70d257479caa5abeca7f4dbeda2af4a72598141754baf2b13b"
         }
     },
     "bin": "bin\\lobster.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/aardappel/lobster"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

@@ -1,12 +1,12 @@
 {
-    "version": "0.112.0",
+    "version": "0.124.0",
     "description": "A vulnerability scanner for container images and filesystems.",
     "homepage": "https://github.com/anchore/grype",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anchore/grype/releases/download/v0.112.0/grype_0.112.0_windows_amd64.zip",
-            "hash": "94ae49ced125fca7590fd35dfa96e36f68760cefff9a653c92fa8f6842777879"
+            "url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_windows_amd64.zip",
+            "hash": "e9d699622f579ee1b0d59b2bac2a1acdde839a47f7fe38226310c694c278bcbb"
         }
     },
     "bin": "grype.exe",
@@ -18,7 +18,7 @@
             }
         },
         "hash": {
-            "url": "https://github.com/anchore/grype/releases/download/v$version/grype_$version_checksums.txt"
+            "url": "$baseurl/grype_$version_checksums.txt"
         }
     }
 }

@@ -1,16 +1,16 @@
 {
-    "version": "2.5.0",
+    "version": "3.1.0",
     "description": "Automate and organize your workflows, no matter what technology you use",
-    "homepage": "http://ahoycli.com",
+    "homepage": "https://ahoy-cli.github.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v2.5.0/ahoy-bin-windows-amd64.exe#/ahoy.exe",
-            "hash": "7ffd270e848868be2dd5aff2ab4d8f55e0c99a08f3bbb6f590a91f8cd75c776d"
+            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v3.1.0/ahoy-bin-windows-amd64.exe#/ahoy.exe",
+            "hash": "f105c60ecfb5ff839072875889ef7b09d9ff65dd1923d331cb3b02f7f9dc8a6d"
         },
         "arm64": {
-            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v2.5.0/ahoy-bin-windows-arm64.exe#/ahoy.exe",
-            "hash": "9c85fb749de18a3d8ff7ca05f636924b2fdb0d04a9a1599f6fbbc94fd3f45e0a"
+            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v3.1.0/ahoy-bin-windows-arm64.exe#/ahoy.exe",
+            "hash": "8859c3f850c2932ca2b081bfb805a96a5dec51f1ecf6bf27f8f521fba1484c80"
         }
     },
     "bin": "ahoy.exe",

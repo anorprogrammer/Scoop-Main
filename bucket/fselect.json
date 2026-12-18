@@ -1,16 +1,18 @@
 {
-    "version": "0.10.0",
+    "version": "0.10.5",
     "description": "Find files with SQL-like queries",
-    "homepage": "https://github.com/jhspetersson/fselect",
+    "homepage": "https://fselect.rocks",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jhspetersson/fselect/releases/download/0.10.0/fselect-x86_64-win.zip",
-            "hash": "50ab5e6ff85ab643d13ec7e0d6469bf15c8ecb0d50e899fb50145569c48bcf96"
+            "url": "https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-win.zip",
+            "hash": "b63aa782084074a3957da195985ce2964d66326d45aab7e22875d83da745478e"
         }
     },
     "bin": "fselect.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/jhspetersson/fselect"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

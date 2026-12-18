@@ -1,16 +1,16 @@
 {
-    "version": "5.17.1",
+    "version": "5.23.0",
     "description": "Helps Symfony developers manage projects, from local code to remote infrastructure",
     "homepage": "https://symfony.com",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/symfony-cli/symfony-cli/releases/download/v5.17.1/symfony-cli_windows_amd64.zip",
-            "hash": "232a4e8c314804ed4fa59f957ab6764172d8d07e30cc3bfa6427e708b029f959"
+            "url": "https://github.com/symfony-cli/symfony-cli/releases/download/v5.23.0/symfony-cli_windows_amd64.zip",
+            "hash": "3cc050d31d66088d56a245e730d34cf344cf65d9bd6b7115def59b52a06ff6f5"
         },
         "32bit": {
-            "url": "https://github.com/symfony-cli/symfony-cli/releases/download/v5.17.1/symfony-cli_windows_386.zip",
-            "hash": "e77d987cc1c4fcac906e70ec1cadfac8c575c04ce1d52aaa4d9a21cd7f803c79"
+            "url": "https://github.com/symfony-cli/symfony-cli/releases/download/v5.23.0/symfony-cli_windows_386.zip",
+            "hash": "e1131f9a58122bb4aa1c6f14182e9200660d68a813e18c04e26215418250c8b9"
         }
     },
     "bin": "symfony.exe",
@@ -27,7 +27,7 @@
             }
         },
         "hash": {
-            "url": "https://github.com/symfony-cli/symfony-cli/releases/download/v$version/checksums.txt"
+            "url": "$baseurl/checksums.txt"
         }
     }
 }

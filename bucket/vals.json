@@ -1,16 +1,20 @@
 {
-    "version": "0.44.0",
+    "version": "0.53.0",
     "description": "Helm-like configuration values loader with support for various sources",
-    "homepage": "https://github.com/variantdev/vals",
+    "homepage": "https://github.com/helmfile/vals",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/variantdev/vals/releases/download/v0.44.0/vals_0.44.0_windows_amd64.tar.gz",
-            "hash": "bf2a0d2f9d7393d58951a355eac845b8e82215cdb423ad16621adf1ecad2d6a0"
+            "url": "https://github.com/helmfile/vals/releases/download/v0.53.0/vals_0.53.0_windows_amd64.tar.gz",
+            "hash": "9e2db47772e44ae0c4027b85932a7498c719afd2e9e35bd0541e4304f2a71015"
         },
         "32bit": {
-            "url": "https://github.com/variantdev/vals/releases/download/v0.44.0/vals_0.44.0_windows_386.tar.gz",
-            "hash": "00d54eeb9fc302d63be2f6bf04a09b7f9a995fd7fb04545060e76a13cb7e3db3"
+            "url": "https://github.com/helmfile/vals/releases/download/v0.53.0/vals_0.53.0_windows_386.tar.gz",
+            "hash": "e954ce3e931a746a3cc4057bca754987415aac84946643a5301f7d524ca1c235"
+        },
+        "arm64": {
+            "url": "https://github.com/helmfile/vals/releases/download/v0.53.0/vals_0.53.0_windows_arm64.tar.gz",
+            "hash": "ecb3927f6c43187f16013c96f2df0b28a39a0218d55ec37893b3e1e6ef7d399c"
         }
     },
     "bin": "vals.exe",
@@ -18,10 +22,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/variantdev/vals/releases/download/v$version/vals_$version_windows_amd64.tar.gz"
+                "url": "https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_amd64.tar.gz"
             },
             "32bit": {
-                "url": "https://github.com/variantdev/vals/releases/download/v$version/vals_$version_windows_386.tar.gz"
+                "url": "https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_386.tar.gz"
+            },
+            "arm64": {
+                "url": "https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_arm64.tar.gz"
             }
         }
     }

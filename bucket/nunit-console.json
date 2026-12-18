@@ -1,5 +1,5 @@
 {
-    "version": "3.20.1",
+    "version": "3.23.0",
     "description": "NUnit Console runner for NUnit, the most popular and widely used unit testing framework for .NET",
     "homepage": "https://nunit.org/",
     "license": "MIT",
@@ -13,20 +13,17 @@
             "nunit-extension-vs-project-loader"
         ]
     },
-    "url": "https://packages.chocolatey.org/nunit-console-runner.3.20.1.nupkg",
-    "hash": "3020911c61245511bc0ca3a274d9ba2c7d460f5451fa51cd030311e5fd540a15",
+    "url": "https://github.com/nunit/nunit-console/releases/download/3.23.0/nunit-console-runner.3.23.0.nupkg",
+    "hash": "0bc1bb56bafc530377b907437ea37f64a5d0047a5dab642399171d4760e32717",
     "extract_dir": "tools",
     "post_install": "New-Item -Path \"$dir\\nunit.scoop.addins\" -ItemType File -Value '../../nunit-extension-*/current/     # find extensions installed under scoop' | Out-Null",
     "bin": "nunit3-console.exe",
     "checkver": {
-        "url": "https://chocolatey.org/packages/nunit-console-runner",
-        "regex": "\\s+([\\d.]+)</title>"
+        "github": "https://api.github.com/repos/nunit/nunit-console/releases",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"(?:v|V)?([\\d.]+)\""
     },
     "autoupdate": {
-        "url": "https://packages.chocolatey.org/nunit-console-runner.$version.nupkg",
-        "hash": {
-            "url": "https://chocolatey.org/packages/nunit-console-runner",
-            "regex": "$sha256.*?$basename"
-        }
+        "url": "https://github.com/nunit/nunit-console/releases/download/$version/nunit-console-runner.$version.nupkg"
     }
 }

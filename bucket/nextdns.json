@@ -1,16 +1,16 @@
 {
-    "version": "1.47.2",
+    "version": "1.50.2",
     "description": "DNS53 to DNS-over-HTTPS (DoH) proxy with advanced capabilities to get the most out of the NextDNS service.",
     "homepage": "https://nextdns.io/cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nextdns/nextdns/releases/download/v1.47.2/nextdns_1.47.2_windows_amd64.zip",
-            "hash": "516e1cd5a15602ca0dc1a4e45e2652d064df07bf6b15f1cf76cb7c1629d728c6"
+            "url": "https://github.com/nextdns/nextdns/releases/download/v1.50.2/nextdns_1.50.2_windows_amd64.zip",
+            "hash": "d61256a76783489a63e6e575cd1a34776878f8b4c2a601178dc09a6e49aea490"
         },
         "32bit": {
-            "url": "https://github.com/nextdns/nextdns/releases/download/v1.47.2/nextdns_1.47.2_windows_386.zip",
-            "hash": "9fb0e3f2c660967352b532727a9e3589c8ebe6b445b1e32ea99d0b79e3296f96"
+            "url": "https://github.com/nextdns/nextdns/releases/download/v1.50.2/nextdns_1.50.2_windows_386.zip",
+            "hash": "be7aaadea76aebce0b77ed066e36b88c8d0ceb769e45f35ce8802c67cffe99b6"
         }
     },
     "bin": "nextdns.exe",

@@ -1,5 +1,5 @@
 {
-    "version": "26.01",
+    "version": "26.06",
     "description": "A multi-format file archiver with high compression ratios.",
     "homepage": "https://www.7-zip.org",
     "license": {
@@ -15,29 +15,31 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.01/7z2601-x64.msi",
-            "hash": "a47ea8dcf8bc08e6de474cae77c828e031fa22cb528f6095defffebf11cd02f2",
+            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi",
+            "hash": "6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f",
             "extract_dir": "Files\\7-Zip"
         },
         "32bit": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.01/7z2601.msi",
-            "hash": "9643110e10bd0f2f31afa30d904da77f91161b95cc9b744d2f58c9167e23c1a7",
+            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.msi",
+            "hash": "1b3694f6f1449fb5ee98cbdae5b3dcce4a86e7f4929e8543dc28b89b55b89187",
             "extract_dir": "Files\\7-Zip"
         },
         "arm64": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.01/7z2601-arm64.exe",
-            "hash": "1fecf4e3407950939c8ffcc3e42e3039821997dea155301c75369474e5f15175",
+            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
+            "hash": "036a00d478ef81f4b4b85fb37b0f934d558341f3f51aa7d36d2a26454740e625",
             "pre_install": [
                 "$7zr = Join-Path $env:TMP '7zr.exe'",
                 "Invoke-WebRequest -Uri \"https://github.com/ip7z/7zip/releases/download/$version/7zr.exe\" -OutFile $7zr",
                 "Invoke-ExternalCommand $7zr @('x', \"$dir\\$fname\", \"-o$dir\", '-y') | Out-Null",
-                "Remove-Item \"$dir\\Uninstall.exe\", \"$dir\\*-arm64.exe\", $7zr"
+                "Remove-Item \"$dir\\Uninstall.exe\", \"$dir\\*-arm64.exe\"",
+                "Start-Sleep -Milliseconds 500",
+                "Remove-Item $7zr -ErrorAction SilentlyContinue"
             ]
         }
     },
     "post_install": [
         "$7zip_dir = $dir -replace '\\\\', '\\\\'",
-        "Get-ChildItem -Path \"$bucketsdir\\$bucket\\scripts\\7-zip\" -Filter '*.reg' -File | ForEach-Object {",
+        "Get-ChildItem -Path \"$bucketsdir\\main\\scripts\\7-zip\" -Filter '*.reg' -File | ForEach-Object {",
         "    $content = Get-Content -Path $_.FullName -Encoding utf8",
         "    if ($global) { $content = $content -replace 'HKEY_CURRENT_USER(?=.+Classes)', 'HKEY_LOCAL_MACHINE' }",
         "    $content -replace '{{7zip_dir}}', $7zip_dir | Set-Content -Path \"$dir\\$($_.Name)\" -Encoding unicode",

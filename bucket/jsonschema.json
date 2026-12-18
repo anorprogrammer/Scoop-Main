@@ -1,19 +1,17 @@
 {
-    "version": "15.6.3",
+    "version": "17.3.3",
     "description": "JSON Schema formatting, linting, testing, bundling and more for local development and CI/CD pipelines.",
     "homepage": "https://github.com/sourcemeta/jsonschema",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sourcemeta/jsonschema/releases/download/v15.6.3/jsonschema-15.6.3-windows-x86_64.zip",
-            "hash": "f9322c678ad15374763ac9539ad9b6fc8839ef520293e5bc6aa923bcb543fbd3",
-            "extract_dir": "jsonschema-15.6.3-windows-x86_64"
+            "url": "https://github.com/sourcemeta/jsonschema/releases/download/v17.3.3/jsonschema-17.3.3-windows-x86_64.zip",
+            "hash": "0811b2a09bd1eae6260d1f3e9b2427c8115c04e32a274ebe311ae899d786b535",
+            "extract_dir": "jsonschema-17.3.3-windows-x86_64"
         }
     },
     "bin": "bin\\jsonschema.exe",
-    "checkver": {
-        "github": "https://github.com/sourcemeta/jsonschema"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {

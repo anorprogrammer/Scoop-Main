@@ -1,32 +1,32 @@
 {
-    "version": "2.1.1774896198-1",
+    "version": "2.1.1795877850-1",
     "description": "Just-In-Time Compiler (JIT) for the Lua programming language.",
     "homepage": "https://luajit.org/luajit.html",
     "license": "MIT",
     "architecture": {
-        "64bit": {
-            "url": "https://mirror.msys2.org/mingw/mingw64/mingw-w64-x86_64-luajit-2.1.1774896198-1-any.pkg.tar.zst",
-            "hash": "b07e480610d4ae8af0e2066c11615742c666aa82d60e493798c746aab5773bdc",
-            "extract_dir": "mingw64"
+        "arm64": {
+            "url": "https://mirror.msys2.org/mingw/clangarm64/mingw-w64-clang-aarch64-luajit-2.1.1795877850-1-any.pkg.tar.zst",
+            "hash": "c6d76ca896cf49b012cbcb16a827bfaaae542fd0115e863b55e9d3b110dc7609",
+            "extract_dir": "clangarm64"
         },
-        "32bit": {
-            "url": "https://mirror.msys2.org/mingw/mingw32/mingw-w64-i686-luajit-2.1.1774896198-1-any.pkg.tar.zst",
-            "hash": "2f1efcd986ab76d72256f58a54dab132b6530d7eed75ebbee1988f1c697aa230",
-            "extract_dir": "mingw32"
+        "64bit": {
+            "url": "https://mirror.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-luajit-2.1.1795877850-1-any.pkg.tar.zst",
+            "hash": "d39d2fafa63744e0efba2162030a713eeadc33c11d2f252bd79178d1aae5907b",
+            "extract_dir": "ucrt64"
         }
     },
     "bin": "bin\\luajit.exe",
     "checkver": {
-        "url": "https://packages.msys2.org/api/search?query=mingw-w64-x86_64-luajit&qtype=binpkg",
+        "url": "https://packages.msys2.org/api/search?query=mingw-w64-ucrt-x86_64-luajit&qtype=binpkg",
         "jsonpath": "$.results.exact.version"
     },
     "autoupdate": {
         "architecture": {
-            "64bit": {
-                "url": "https://mirror.msys2.org/mingw/mingw64/mingw-w64-x86_64-luajit-$version-any.pkg.tar.zst"
+            "arm64": {
+                "url": "https://mirror.msys2.org/mingw/clangarm64/mingw-w64-clang-aarch64-luajit-$version-any.pkg.tar.zst"
             },
-            "32bit": {
-                "url": "https://mirror.msys2.org/mingw/mingw32/mingw-w64-i686-luajit-$version-any.pkg.tar.zst"
+            "64bit": {
+                "url": "https://mirror.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-luajit-$version-any.pkg.tar.zst"
             }
         }
     }

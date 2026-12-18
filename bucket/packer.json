@@ -1,16 +1,16 @@
 {
-    "version": "1.15.3",
+    "version": "1.16.3",
     "description": "Automates the creation of any type of virtual machine image.",
     "homepage": "https://www.packer.io",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://releases.hashicorp.com/packer/1.15.3/packer_1.15.3_windows_amd64.zip",
-            "hash": "f0a256f13f8217070309f690e15ba76d53667f72da8efbcd33179d41c883ebdd"
+            "url": "https://releases.hashicorp.com/packer/1.16.3/packer_1.16.3_windows_amd64.zip",
+            "hash": "257bb1af9ff9771aaa5542ee764c439d0983b6e28d6ae2f6e0e3b586489bc108"
         },
         "32bit": {
-            "url": "https://releases.hashicorp.com/packer/1.15.3/packer_1.15.3_windows_386.zip",
-            "hash": "95422603cecbcb2afdb68e351d693f1d4c8de3a58de10674cb6864d9a041dd9d"
+            "url": "https://releases.hashicorp.com/packer/1.16.3/packer_1.16.3_windows_386.zip",
+            "hash": "c20b58c0d3c35c896a61ee5320850904fccfe89cf1902a95aef6acb551a611da"
         }
     },
     "bin": "packer.exe",

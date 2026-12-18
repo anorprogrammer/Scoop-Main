@@ -1,12 +1,12 @@
 {
-    "version": "4.2.1",
+    "version": "4.5.0",
     "description": "A CLI tool for managing your installations of the Lean theorem prover.",
     "homepage": "https://github.com/leanprover/elan",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leanprover/elan/releases/download/v4.2.1/elan-x86_64-pc-windows-msvc.zip",
-            "hash": "ad4befa57060933d65464bca4eca34c334f714000b5969c49309755682541dc1"
+            "url": "https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-pc-windows-msvc.zip",
+            "hash": "299606d5465efeb44be5601366c4867e668ca0bad96cf3d4e25654f8e271853c"
         }
     },
     "installer": {

@@ -1,20 +1,22 @@
 {
-    "version": "1.13.0",
+    "version": "1.15.0",
     "description": "A tool for analyzing the dependencies in compiled Golang binaries.",
-    "homepage": "https://github.com/Zxilly/go-size-analyzer",
+    "homepage": "https://gsa.zxilly.dev/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.13.0/go-size-analyzer_1.13.0_windows_amd64.zip",
-            "hash": "13138f1760454d00bd137bbc3a94302d118fc060d3b192ea3b06fa6cf988f1ea"
+            "url": "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.15.0/go-size-analyzer_1.15.0_windows_amd64.zip",
+            "hash": "0b277e63046a40ed85e2920c8ff8753ef1f1e719949d31c0b8cfd4e21ec28b15"
         },
         "arm64": {
-            "url": "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.13.0/go-size-analyzer_1.13.0_windows_arm64.zip",
-            "hash": "d346e16ff79c0fc924553d24285b4a6df56f762cb663890da17018c44907fe06"
+            "url": "https://github.com/Zxilly/go-size-analyzer/releases/download/v1.15.0/go-size-analyzer_1.15.0_windows_arm64.zip",
+            "hash": "707a15bcb58f6a931f91a6f7375fb3221f68ec1a3b988f2c3963219c86da5b0b"
         }
     },
     "bin": "gsa.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/Zxilly/go-size-analyzer"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

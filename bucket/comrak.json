@@ -1,5 +1,5 @@
 {
-    "version": "0.52.0",
+    "version": "1.4.0",
     "description": "A Rust-based CommonMark + GFM compatible Markdown parser and renderer.",
     "homepage": "https://comrak.ee",
     "license": {
@@ -11,17 +11,19 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kivikakk/comrak/releases/download/v0.52.0/comrak-0.52.0-x86_64-pc-windows-msvc.exe#/comrak.exe",
-            "hash": "0389fa7f2ae7fffdb732fee86f4d2eeda69e8ab20830f35f5099cca9b6455d25"
+            "url": "https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-pc-windows-msvc.exe#/comrak.exe",
+            "hash": "caa0be6da5ed1da8f51577f27602f4b879c2555498554421ab414d7e9453a2c3"
         },
         "arm64": {
-            "url": "https://github.com/kivikakk/comrak/releases/download/v0.52.0/comrak-0.52.0-aarch64-pc-windows-msvc.exe#/comrak.exe",
-            "hash": "d4fe28bb8f711238cb4e51a0d5458562e4320a2a32371a13f9cd3171202e339f"
+            "url": "https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-pc-windows-msvc.exe#/comrak.exe",
+            "hash": "e92b1cf9ce176386f2001afb3d84560da09a9bc36438c4cab0dbfa5f354723fe"
         }
     },
     "bin": "comrak.exe",
     "checkver": {
-        "github": "https://github.com/kivikakk/comrak"
+        "github": "https://api.github.com/repos/kivikakk/comrak/releases",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"(?:v|V)?(\\d+(?:\\.\\d+)+)\""
     },
     "autoupdate": {
         "architecture": {

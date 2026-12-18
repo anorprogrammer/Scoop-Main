@@ -1,16 +1,16 @@
 {
-    "version": "0.62.1",
+    "version": "0.66.0",
     "description": "A Terraform linter focused on possible errors, best practices, etc.",
     "homepage": "https://github.com/terraform-linters/tflint",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/terraform-linters/tflint/releases/download/v0.62.1/tflint_windows_amd64.zip",
-            "hash": "bef472fd62dcbdb616bbdf67800f1bcf8db64598529c09610154686555180edd"
+            "url": "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_windows_amd64.zip",
+            "hash": "e3acd1d89c735ce6e09108c9277f26076ebeb385c1f77a73c1cbf1826ed626a7"
         },
         "32bit": {
-            "url": "https://github.com/terraform-linters/tflint/releases/download/v0.62.1/tflint_windows_386.zip",
-            "hash": "47a0ada2060a6bcda9c2f40419bd82795a2bd4e2855832298f14ad2b7a0fe536"
+            "url": "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_windows_386.zip",
+            "hash": "0ffffe98b8ff1b093822f724617abc30be247f205ecb38f94e6799f829518727"
         }
     },
     "bin": "tflint.exe",

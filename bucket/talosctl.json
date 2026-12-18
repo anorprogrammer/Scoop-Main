@@ -1,12 +1,16 @@
 {
-    "version": "1.13.3",
+    "version": "1.14.8",
     "description": "CLI for out-of-band management of Kubernetes nodes created by Talos",
     "homepage": "https://talos.dev",
     "license": " MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/siderolabs/talos/releases/download/v1.13.3/talosctl-windows-amd64.exe#/talosctl.exe",
-            "hash": "22d2c65571cb023b16ece5ef58e14f8e5e6f1e35927f8db8271b35ce22eb6c96"
+            "url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-amd64.exe#/talosctl.exe",
+            "hash": "25f704550b5a9a6c9c3af279b38cfbdca93795a9cc0d227aa82528fdf2ec5f3e"
+        },
+        "arm64": {
+            "url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-arm64.exe#/talosctl.exe",
+            "hash": "7bf201422d725fe8292feef7f0156b3da000a16f61037313a96ceb67faf5185b"
         }
     },
     "bin": "talosctl.exe",
@@ -17,6 +21,9 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/siderolabs/talos/releases/download/v$version/talosctl-windows-amd64.exe#/talosctl.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/siderolabs/talos/releases/download/v$version/talosctl-windows-arm64.exe#/talosctl.exe"
             }
         },
         "hash": {

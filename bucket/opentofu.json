@@ -1,16 +1,16 @@
 {
-    "version": "1.12.0",
+    "version": "1.13.12",
     "description": "An OSS tool for building, changing, and versioning infrastructure safely and efficiently. OpenTofu can manage existing and popular service providers as well as custom in-house solutions.",
     "homepage": "https://opentofu.org/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/opentofu/opentofu/releases/download/v1.12.0/tofu_1.12.0_windows_amd64.zip",
-            "hash": "7253abf6ce9c0e88e0cc188c5c883e02353b6c5ffcf2125e6c307348ca223df0"
+            "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip",
+            "hash": "94cda459f6162a50fe1885dfc56ef38fd5407bccc61eea54bad82259d8397489"
         },
         "32bit": {
-            "url": "https://github.com/opentofu/opentofu/releases/download/v1.12.0/tofu_1.12.0_windows_386.zip",
-            "hash": "30be3a5f017bee124183bf9c493c1f0509f181cd73aae1518cf7b5fb3b6eab50"
+            "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip",
+            "hash": "e50239362bb97170fe7faa69237fa8517bc88be349ed7fdf6d8fd47deee4382d"
         }
     },
     "bin": "tofu.exe",

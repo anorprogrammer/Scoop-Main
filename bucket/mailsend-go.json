@@ -1,19 +1,21 @@
 {
-    "version": "1.0.10",
+    "version": "1.0.15",
     "description": "A multi-platform command line tool to send mail via SMTP protocol.",
     "homepage": "https://github.com/muquit/mailsend-go",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/muquit/mailsend-go/releases/download/v1.0.10/mailsend-go_1.0.10_windows-64bit.zip",
-            "hash": "07f884229dd98b2268ab128c8a8ed894c071f4a51f2d2c3e35a788214848201e"
+            "url": "https://github.com/muquit/mailsend-go/releases/download/v1.0.15/mailsend-go-v1.0.15-windows-amd64.d.zip",
+            "hash": "b44f9722f1c988034aa9cdcbeb8f2a8a9aadefe7875087da617d3bcaeb59e189",
+            "extract_dir": "mailsend-go-v1.0.15-windows-amd64.d"
         },
         "32bit": {
-            "url": "https://github.com/muquit/mailsend-go/releases/download/v1.0.10/mailsend-go_1.0.10_windows-32bit.zip",
-            "hash": "4e4d4566f995cc203aa7d79c356a7c64b2f7aa4c766fd1b4521ca9abb4cff386"
+            "url": "https://github.com/muquit/mailsend-go/releases/download/v1.0.15/mailsend-go-v1.0.15-windows-386.d.zip",
+            "hash": "111a3e8fa2dfc520b5bd222b509a0a92c10784225393d51613ad1c603745237a",
+            "extract_dir": "mailsend-go-v1.0.15-windows-386.d"
         }
     },
-    "extract_dir": "mailsend-go-dir",
+    "pre_install": "Move-Item \"$dir\\mailsend-go*.exe\" \"$dir\\mailsend-go.exe\"",
     "bin": [
         "mailsend-go.exe",
         [
@@ -25,14 +27,16 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/muquit/mailsend-go/releases/download/v$version/mailsend-go_$version_windows-64bit.zip"
+                "url": "https://github.com/muquit/mailsend-go/releases/download/v$version/mailsend-go-v$version-windows-amd64.d.zip",
+                "extract_dir": "mailsend-go-v$version-windows-amd64.d"
             },
             "32bit": {
-                "url": "https://github.com/muquit/mailsend-go/releases/download/v$version/mailsend-go_$version_windows-32bit.zip"
+                "url": "https://github.com/muquit/mailsend-go/releases/download/v$version/mailsend-go-v$version-windows-386.d.zip",
+                "extract_dir": "mailsend-go-v$version-windows-386.d"
             }
         },
         "hash": {
-            "url": "$baseurl/mailsend-go_$version_checksums.txt"
+            "url": "$baseurl/mailsend-go-v$version-checksums.txt"
         }
     }
 }

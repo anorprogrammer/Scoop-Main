@@ -1,20 +1,22 @@
 {
-    "version": "39.2.0",
+    "version": "40.0.2",
     "description": "Terminal JSON viewer",
-    "homepage": "https://github.com/antonmedv/fx",
+    "homepage": "https://fx.wtf",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/antonmedv/fx/releases/download/39.2.0/fx_windows_amd64.exe#/fx.exe",
-            "hash": "00fbddd7bd67f747a51aecc0a5bafcc695a21dfae7b912684510722c8e2d6d22"
+            "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_amd64.exe#/fx.exe",
+            "hash": "9bd2715d51cbbb478720f060a04fc0501ca5a66e24782652ff423aa86735fe06"
         },
         "arm64": {
-            "url": "https://github.com/antonmedv/fx/releases/download/39.2.0/fx_windows_arm64.exe#/fx.exe",
-            "hash": "10d4e3ab80b2d28ee9335979384192fb643bf1e868e3f0c29e59f77dd5ae4766"
+            "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_arm64.exe#/fx.exe",
+            "hash": "43f0b5d98fe78843734d483c0f604953a22616e021530540a4ca2925be933c40"
         }
     },
     "bin": "fx.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/antonmedv/fx"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

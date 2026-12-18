@@ -1,16 +1,16 @@
 {
-    "version": "0.38.6",
+    "version": "0.39.1",
     "description": "Terraform Language Server",
     "homepage": "https://github.com/hashicorp/terraform-ls",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://releases.hashicorp.com/terraform-ls/0.38.6/terraform-ls_0.38.6_windows_amd64.zip",
-            "hash": "8dcc3a23a8166f5942575d64f6ff5467f6d501fa72bff89941b8cbaeb5ee3de2"
+            "url": "https://releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_windows_amd64.zip",
+            "hash": "bb8523b2e109c2ad719dbf6245c4be035386e322cb44e8f01c74b1caa4680efb"
         },
         "arm64": {
-            "url": "https://releases.hashicorp.com/terraform-ls/0.38.6/terraform-ls_0.38.6_windows_arm64.zip",
-            "hash": "c51a8bcf3ba9e2842007cbf4b6126e4d9f92e29bd44190de4e3b6c7366042420"
+            "url": "https://releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_windows_arm64.zip",
+            "hash": "0b6fe711414f29eeaaa09509fcb073e1f3269705e2de87a8b8ce7e77bc43fb6c"
         }
     },
     "bin": "terraform-ls.exe",
@@ -18,17 +18,14 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://releases.hashicorp.com/terraform-ls/$version/terraform-ls_$version_windows_amd64.zip",
-                "hash": {
-                    "url": "https://releases.hashicorp.com/terraform-ls/$version/terraform-ls_$version_SHA256SUMS"
-                }
+                "url": "https://releases.hashicorp.com/terraform-ls/$version/terraform-ls_$version_windows_amd64.zip"
             },
             "arm64": {
-                "url": "https://releases.hashicorp.com/terraform-ls/$version/terraform-ls_$version_windows_arm64.zip",
-                "hash": {
-                    "url": "https://releases.hashicorp.com/terraform-ls/$version/terraform-ls_$version_SHA256SUMS"
-                }
+                "url": "https://releases.hashicorp.com/terraform-ls/$version/terraform-ls_$version_windows_arm64.zip"
             }
+        },
+        "hash": {
+            "url": "$baseurl/terraform-ls_$version_SHA256SUMS"
         }
     }
 }

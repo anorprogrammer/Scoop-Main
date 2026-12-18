@@ -1,24 +1,29 @@
 {
-    "version": "0.55.0",
+    "version": "0.64.0",
     "description": "Collect, transform, & route all observability data.",
     "homepage": "https://vector.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://packages.timber.io/vector/0.55.0/vector-0.55.0-x86_64-pc-windows-msvc.zip",
-            "hash": "7032c5a7d205a69e6d7a3b127d83eee3df3edea5548330f02fab54b12b0fc10d"
+            "url": "https://github.com/vectordotdev/vector/releases/download/v0.64.0/vector-0.64.0-x86_64-pc-windows-msvc.zip",
+            "hash": "2f15d4b588d7e829bcfca3c3a249ad99051dea35e334f7a60e3b11f2c1905639"
         }
     },
     "bin": "bin\\vector.exe",
     "persist": "config",
     "checkver": {
-        "github": "https://github.com/timberio/vector"
+        "github": "https://api.github.com/repos/vectordotdev/vector/releases",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"v([\\d.]+)\""
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://packages.timber.io/vector/$version/vector-$version-x86_64-pc-windows-msvc.zip"
+                "url": "https://github.com/vectordotdev/vector/releases/download/v$version/vector-$version-x86_64-pc-windows-msvc.zip"
             }
+        },
+        "hash": {
+            "url": "$baseurl/vector-$version-SHA256SUMS"
         }
     }
 }

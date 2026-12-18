@@ -1,5 +1,5 @@
 {
-    "version": "3.53.1",
+    "version": "3.55.0",
     "description": "Precompiled DLLs for SQLite, a small, fast, self-contained, high-reliability and full-featured SQL database engine",
     "homepage": "https://www.sqlite.org/",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "arm64": {
-            "url": "https://www.sqlite.org/2026/sqlite-dll-win-arm64-3530100.zip",
-            "hash": "40ad0e2beeb17294f6c24964433b7b48135c60d551db99408187bdecbac8aa94"
+            "url": "https://www.sqlite.org/2026/sqlite-dll-win-arm64-3550000.zip",
+            "hash": "d8efcd03a9307bfffa1073484436bdab49c2f16d8c5c0a0f0d4c1cbdd6c45ae3"
         },
         "32bit": {
-            "url": "https://www.sqlite.org/2026/sqlite-dll-win-x86-3530100.zip",
-            "hash": "8968dcf378a9888f593fab4d3454f77a5ed6a0c37f68a2c731eaeeb5a6d639cf"
+            "url": "https://www.sqlite.org/2026/sqlite-dll-win-x86-3550000.zip",
+            "hash": "21ab280aafeb868b02778d38254ddd942bee70c2129d744604e13ec4e0b59ef0"
         },
         "64bit": {
-            "url": "https://www.sqlite.org/2026/sqlite-dll-win-x64-3530100.zip",
-            "hash": "24bf0618a0a415c8a5c1bf646a19673cd5131fb920902a707659f375600917cd"
+            "url": "https://www.sqlite.org/2026/sqlite-dll-win-x64-3550000.zip",
+            "hash": "7a33322371a02704554eace07eeb93d05f424533bd58ca4208c982d944e5e046"
         }
     },
     "checkver": {

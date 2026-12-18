@@ -1,0 +1,30 @@
+{
+    "version": "0.25.4",
+    "description": "A portable DNS resolver in a single binary.",
+    "homepage": "https://numa.rs",
+    "license": "MIT",
+    "notes": "User data is stored in '$Env:PROGRAMDATA\\numa', and is not persisted by Scoop.",
+    "suggest": {
+        "vcredist": "extras/vcredist2022"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/razvandimescu/numa/releases/download/v0.25.4/numa-windows-x86_64.zip",
+            "hash": "5541fb591e414953b8183c1d0ead780f0066a9866dc8f2490f524a9af03560af"
+        }
+    },
+    "bin": "numa.exe",
+    "checkver": {
+        "github": "https://github.com/razvandimescu/numa"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/razvandimescu/numa/releases/download/v$version/numa-windows-x86_64.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}

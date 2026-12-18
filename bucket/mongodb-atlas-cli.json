@@ -1,12 +1,12 @@
 {
-    "version": "1.55.0",
+    "version": "1.60.3",
     "description": "Command line interface for MongoDB Atlas",
     "homepage": "https://www.mongodb.com/docs/atlas/cli/stable/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://fastdl.mongodb.org/mongocli/mongodb-atlas-cli_1.55.0_windows_x86_64.zip",
-            "hash": "1f63277cdaa2f43187f40b159cd969008b97a8b1e50a93160f2f6c5c53d1a0d9"
+            "url": "https://fastdl.mongodb.org/mongocli/mongodb-atlas-cli_1.60.3_windows_x86_64.zip",
+            "hash": "397194b034123c427bd828cae2f1f2eb61b5a9b7c0da73f3644a13def6dedca1"
         }
     },
     "extract_dir": "bin",

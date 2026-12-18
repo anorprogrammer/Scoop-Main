@@ -1,15 +1,19 @@
 {
-    "version": "129",
+    "version": "134.a",
     "description": "Compiler infrastructure and toolchain library for WebAssembly",
     "homepage": "https://github.com/WebAssembly/binaryen",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WebAssembly/binaryen/releases/download/version_129/binaryen-version_129-x86_64-windows.tar.gz",
-            "hash": "1405d2f51377859ccf5fcd2c59c0a8c5756373e691ca0eeb5219f646b743e3aa"
+            "url": "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-x86_64-windows.tar.gz",
+            "hash": "ef0abc38c2ff255e767709ee8796597bfb728f3eb5715eed9041b6398ac7ed16"
+        },
+        "arm64": {
+            "url": "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-arm64-windows.tar.gz",
+            "hash": "f623aa770cf721a94c1894ba1f856585551a3187425151ffbefd4faea9e0d5f1"
         }
     },
-    "extract_dir": "binaryen-version_129",
+    "extract_dir": "binaryen-version_134.a",
     "bin": [
         "bin\\wasm2js.exe",
         "bin\\wasm-as.exe",
@@ -25,16 +29,19 @@
     ],
     "checkver": {
         "github": "https://github.com/WebAssembly/binaryen",
-        "regex": "version_(\\d+)"
+        "regex": "version_(\\d+(?:\\.a)?)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/WebAssembly/binaryen/releases/download/version_$version/binaryen-version_$version-x86_64-windows.tar.gz",
-                "hash": {
-                    "url": "$url.sha256"
-                }
+                "url": "https://github.com/WebAssembly/binaryen/releases/download/version_$version/binaryen-version_$version-x86_64-windows.tar.gz"
+            },
+            "arm64": {
+                "url": "https://github.com/WebAssembly/binaryen/releases/download/version_$version/binaryen-version_$version-arm64-windows.tar.gz"
             }
+        },
+        "hash": {
+            "url": "$url.sha256"
         },
         "extract_dir": "binaryen-version_$version"
     }

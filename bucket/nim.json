@@ -1,5 +1,5 @@
 {
-    "version": "2.2.10",
+    "version": "2.4.4",
     "description": "A statically typed compiled systems programming language, which combines successful concepts from mature languages like Python, Ada and Modula.",
     "homepage": "https://nim-lang.org/",
     "license": "MIT",
@@ -8,15 +8,15 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://nim-lang.org/download/nim-2.2.10_x64.zip",
-            "hash": "fe0686a9b298e5b13d0a983df37e002a8c6320f8b16cc45a51d15cf4046a109f"
+            "url": "https://nim-lang.org/download/nim-2.4.4_x64.zip",
+            "hash": "72e44ea4d7e8f93211aa5e4e3f339eda1404f0d557691cf1934aac89e99909ea"
         },
         "32bit": {
-            "url": "https://nim-lang.org/download/nim-2.2.10_x32.zip",
-            "hash": "fce1b5b6b93e52313c8a5105c0ff1ca00f28081a3f45198185b1838cffb1ccb3"
+            "url": "https://nim-lang.org/download/nim-2.4.4_x32.zip",
+            "hash": "221dad6392245fc16ee7b1c4988eed72c4adb303f01c33fa9fa4bf34ed303938"
         }
     },
-    "extract_dir": "nim-2.2.10",
+    "extract_dir": "nim-2.4.4",
     "post_install": [
         "# Copy Nimble package",
         "Copy-Item -Recurse \"$dir\\dist\\nimble\\src\\nimblepkg\" \"$dir\\bin\""

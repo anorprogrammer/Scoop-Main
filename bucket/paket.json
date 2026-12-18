@@ -1,10 +1,10 @@
 {
-    "version": "10.3.1",
+    "version": "12.0.2",
     "description": "Dependency manager for .NET with support for NuGet and Git repositories",
     "homepage": "https://fsprojects.github.io/Paket/",
     "license": "MIT",
-    "url": "https://github.com/fsprojects/Paket/releases/download/10.3.1/paket.exe",
-    "hash": "54dcf13d3c059bf909fdf8f9bdcfab188ce4b7451d28d304e88c0b28c62c2840",
+    "url": "https://github.com/fsprojects/Paket/releases/download/12.0.2/paket.exe",
+    "hash": "dea3d1a2b09c3e1a6574998e228b930d7b372fd46e7463a68837d7af8880f5c9",
     "bin": "paket.exe",
     "checkver": {
         "github": "https://github.com/fsprojects/Paket"
@@ -12,7 +12,7 @@
     "autoupdate": {
         "url": "https://github.com/fsprojects/Paket/releases/download/$version/paket.exe",
         "hash": {
-            "url": "$baseurl/paket-sha256.txt"
+            "url": "$urlNoExt-sha256.txt"
         }
     }
 }

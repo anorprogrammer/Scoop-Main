@@ -1,5 +1,5 @@
 {
-    "version": "1.5.2",
+    "version": "1.7.8",
     "description": "An open source git extension that tracks AI-generated code in your repositories, linking every AI-written line to the agent, model, and transcripts that generated it.",
     "homepage": "https://usegitai.com",
     "license": "Apache-2.0",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/git-ai-project/git-ai/releases/download/v1.5.2/git-ai-windows-x64.exe#/git-ai.exe",
-            "hash": "36ecec02557e1f7fb13d7f46fe4ea2e13b1242f3198a46ca6f186accf06606f8"
+            "url": "https://github.com/git-ai-project/git-ai/releases/download/v1.7.8/git-ai-windows-x64.exe#/git-ai.exe",
+            "hash": "18571148ee242ec13853a89e0572916f8c6257260c342c66fd88e9d5e2e49ed3"
         },
         "arm64": {
-            "url": "https://github.com/git-ai-project/git-ai/releases/download/v1.5.2/git-ai-windows-arm64.exe#/git-ai.exe",
-            "hash": "6e3782c43b57133cc7684e311dfa0fb91bba323e5812beea761abce16fb258c7"
+            "url": "https://github.com/git-ai-project/git-ai/releases/download/v1.7.8/git-ai-windows-arm64.exe#/git-ai.exe",
+            "hash": "80987bd2a4148dc3185e26330d42f57f83d64c9535217861e65fcb853689322a"
         }
     },
     "bin": "git-ai.exe",

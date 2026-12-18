@@ -1,5 +1,5 @@
 {
-    "version": "1.16.0",
+    "version": "1.25.0",
     "description": "A malware samples pattern matching tool, re-incarnation of YARA.",
     "homepage": "https://virustotal.github.io/yara-x/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.16.0/yara-x-v1.16.0-x86_64-pc-windows-msvc.zip",
-            "hash": "3e688c655335211f76e3d83e60e37dd871ec3feba9e6ba1bbce29efce0b372b5"
+            "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.25.0/yara-x-v1.25.0-x86_64-pc-windows-msvc.zip",
+            "hash": "9798c3bcb81652df005f00b9b72e92732c998e925a2973dbd2558ad6f5ccc0ea"
         }
     },
     "bin": "yr.exe",

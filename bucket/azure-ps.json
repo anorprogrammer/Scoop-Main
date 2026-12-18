@@ -1,16 +1,16 @@
 {
-    "version": "15.6.1.40772",
+    "version": "17.1.0.41426",
     "description": "PowerShell cmdlets for developers and administrators to develop, deploy and manage Microsoft Azure applications.",
     "homepage": "https://aka.ms/azpsdocs",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Azure/azure-powershell/releases/download/v15.6.1-May2026/Az-Cmdlets-15.6.1.40772-x64.msi",
-            "hash": "dcd55932dee87ac15982952acbc4888eed1f15fc3fa6848dc55d14c97a08f86b"
+            "url": "https://github.com/Azure/azure-powershell/releases/download/v17.1.0-December2026/Az-Cmdlets-17.1.0.41426-x64.msi",
+            "hash": "374cf91660a0e72c7a87a86f2ec062be84f6148e7eeced1f24e604ec8cc4a2b8"
         },
         "32bit": {
-            "url": "https://github.com/Azure/azure-powershell/releases/download/v15.6.1-May2026/Az-Cmdlets-15.6.1.40772-x86.msi",
-            "hash": "f39a76491c77c6cafc928b5eacee033d2f4a14f00e48d583e2f38207035edc02"
+            "url": "https://github.com/Azure/azure-powershell/releases/download/v17.1.0-December2026/Az-Cmdlets-17.1.0.41426-x86.msi",
+            "hash": "5dfb14d7269fde08c0adfbca75c7f02c119086ccd90302834c3c68cd8c66879c"
         }
     },
     "extract_dir": "WindowsPowerShell\\Modules",

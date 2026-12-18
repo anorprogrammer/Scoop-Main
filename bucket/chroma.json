@@ -1,20 +1,28 @@
 {
-    "version": "2.25.0",
+    "version": "3.1.1",
     "description": "A general purpose syntax highlighter in pure Go",
     "homepage": "https://github.com/alecthomas/chroma",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alecthomas/chroma/releases/download/v2.25.0/chroma-2.25.0-windows-amd64.tar.gz",
-            "hash": "23c8761ed0859f13755e74ed10dea9b9cc08be2836b0f6c44d4819952006c500"
+            "url": "https://github.com/alecthomas/chroma/releases/download/v3.1.1/chroma-3.1.1-windows-amd64.tar.gz",
+            "hash": "3bd0c21b09a769adc21e8b5bf553b46a2b93b08314b81ef1386849eaa3dcbd75"
         },
         "32bit": {
-            "url": "https://github.com/alecthomas/chroma/releases/download/v2.25.0/chroma-2.25.0-windows-386.tar.gz",
-            "hash": "0c7a569e8dfcf2df1e21f4d7e20d8b52e9f87ce92b0fa51c6159e771a2fd149a"
+            "url": "https://github.com/alecthomas/chroma/releases/download/v3.1.1/chroma-3.1.1-windows-386.tar.gz",
+            "hash": "7759892562e1be6d36cbe7ef0049783eb5a9ca273b4dcef52d48acb2cfc66570"
+        },
+        "arm64": {
+            "url": "https://github.com/alecthomas/chroma/releases/download/v3.1.1/chroma-3.1.1-windows-arm64.tar.gz",
+            "hash": "44f56b242c5cc7c8ee9d6c38b3b8136de3d982097bc451b134615971b4d57395"
         }
     },
     "bin": "chroma.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://api.github.com/repos/alecthomas/chroma/releases",
+        "jsonpath": "$[*].tag_name",
+        "regex": "\"(?:v|V)?([\\d.]+)\""
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
@@ -22,6 +30,9 @@
             },
             "32bit": {
                 "url": "https://github.com/alecthomas/chroma/releases/download/v$version/chroma-$version-windows-386.tar.gz"
+            },
+            "arm64": {
+                "url": "https://github.com/alecthomas/chroma/releases/download/v$version/chroma-$version-windows-arm64.tar.gz"
             }
         },
         "hash": {

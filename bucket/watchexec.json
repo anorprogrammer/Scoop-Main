@@ -1,25 +1,36 @@
 {
-    "version": "2.5.1",
+    "version": "2.9.1",
     "description": "Execute commands in response to file modifications",
-    "homepage": "https://github.com/watchexec/watchexec",
+    "homepage": "https://watchexec.github.io",
     "license": "Apache-2.0",
     "suggest": {
-        "vcredist": "extras/vcredist2005"
+        "vcredist": "extras/vcredist2022"
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/watchexec/watchexec/releases/download/v2.5.1/watchexec-2.5.1-x86_64-pc-windows-msvc.zip",
-            "hash": "aa448c2704ca1a37ce0f1fc75381d9a411946dd293cf6236293f549426a577f7",
-            "extract_dir": "watchexec-2.5.1-x86_64-pc-windows-msvc"
+            "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip",
+            "hash": "859e5fc095ee7d1aa7d0880576d63d91396b665aac570f1a9658cb401b44eb22",
+            "extract_dir": "watchexec-2.9.1-x86_64-pc-windows-msvc"
+        },
+        "arm64": {
+            "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip",
+            "hash": "4baf63e1e432dd753c33e0a332830ddf325f7be7973af2244f8b92fba1e8d861",
+            "extract_dir": "watchexec-2.9.1-aarch64-pc-windows-msvc"
         }
     },
     "bin": "watchexec.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/watchexec/watchexec"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
                 "url": "https://github.com/watchexec/watchexec/releases/download/v$version/watchexec-$version-x86_64-pc-windows-msvc.zip",
                 "extract_dir": "watchexec-$version-x86_64-pc-windows-msvc"
+            },
+            "arm64": {
+                "url": "https://github.com/watchexec/watchexec/releases/download/v$version/watchexec-$version-aarch64-pc-windows-msvc.zip",
+                "extract_dir": "watchexec-$version-aarch64-pc-windows-msvc"
             }
         }
     }

@@ -1,12 +1,20 @@
 {
-    "version": "0.13.3",
+    "version": "0.14.4",
     "description": "A painless self-hosted Git service",
     "homepage": "https://gogs.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://dl.gogs.io/0.13.3/gogs_0.13.3_windows_amd64_mws.zip",
-            "hash": "3762bb04fe810f98e55084f779915063b85ded64f371c64ed1443c0765f05689"
+            "url": "https://dl.gogs.io/0.14.4/gogs_v0.14.4_windows_amd64_mws.zip",
+            "hash": "890d761e10d9de9aebb5ec998dde5722cce2efd1f75e93ef68d580bd36bcd33b"
+        },
+        "32bit": {
+            "url": "https://dl.gogs.io/0.14.4/gogs_v0.14.4_windows_386_mws.zip",
+            "hash": "4a80f22f274ac48eb77a565a5fcd10b9da60fc044968585e06cc80812facaae5"
+        },
+        "arm64": {
+            "url": "https://dl.gogs.io/0.14.4/gogs_v0.14.4_windows_arm64_mws.zip",
+            "hash": "2d5a4a6cf994916aee9529763969628f0c08cd1efb9dff023f6329d705f6915e"
         }
     },
     "extract_dir": "gogs",
@@ -37,13 +45,19 @@
     ],
     "checkver": {
         "url": "https://dl.gogs.io",
-        "regex": "href=\"([\\d.]+)/",
+        "regex": "href=\"(?:\\./)?(\\d+(?:\\.\\d+)+)/",
         "reverse": true
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://dl.gogs.io/$version/gogs_$version_windows_amd64_mws.zip"
+                "url": "https://dl.gogs.io/$version/gogs_v$version_windows_amd64_mws.zip"
+            },
+            "32bit": {
+                "url": "https://dl.gogs.io/$version/gogs_v$version_windows_386_mws.zip"
+            },
+            "arm64": {
+                "url": "https://dl.gogs.io/$version/gogs_v$version_windows_arm64_mws.zip"
             }
         },
         "hash": {

@@ -1,23 +1,25 @@
 {
-    "version": "1.44.0",
+    "version": "1.52.0",
     "description": "Kimi CLI is your next CLI agent.",
-    "homepage": "https://github.com/MoonshotAI/kimi-cli/",
+    "homepage": "https://moonshotai.github.io/kimi-code/en/guides/migration",
     "license": "Apache-2.0",
+    "notes": [
+        "Kimi CLI is no longer maintained and is being archived.",
+        "It has been replaced by Kimi Code CLI (available via `main/kimi-code` in Scoop).",
+        "For migration instructions, please refer to: https://moonshotai.github.io/kimi-code/en/guides/migration.html."
+    ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.44.0/kimi-1.44.0-x86_64-pc-windows-msvc-onedir.zip",
-            "hash": "2ffebb4f0644a7c13c5d3e156a3123f2339b60f2fdaad6bf4f5cfff0eed84965"
+            "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-x86_64-pc-windows-msvc-onedir.zip",
+            "hash": "7c424b7ce9a2918091c1d37738c90b410d766107de7e46039922e7ffd5c3d09a"
         },
         "arm64": {
-            "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.44.0/kimi-1.44.0-aarch64-pc-windows-msvc-onedir.zip",
-            "hash": "214ee01a5780a26c1cfe5a923f7e500d5c611830e142884dfba639c03be6ef53"
+            "url": "https://github.com/MoonshotAI/kimi-cli/releases/download/1.52.0/kimi-1.52.0-aarch64-pc-windows-msvc-onedir.zip",
+            "hash": "cb727cafd48e1b5dc4ab80614dd95b24df46e57d2241f4f017362a53ca8b1c3a"
         }
     },
     "extract_dir": "kimi",
     "bin": "kimi.exe",
-    "checkver": {
-        "github": "https://github.com/MoonshotAI/kimi-cli"
-    },
     "autoupdate": {
         "architecture": {
             "64bit": {

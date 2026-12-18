@@ -1,5 +1,5 @@
 {
-    "version": "10.0.300",
+    "version": "11.0.101",
     "description": ".NET is a free, cross-platform, open source developer platform for building many different types of applications.",
     "homepage": "https://www.microsoft.com/net/",
     "license": "MIT",
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.300/dotnet-sdk-10.0.300-win-x64.zip",
-            "hash": "sha512:32446eddffc5a485f58f9d79cdab3a1a9adab4adc2ef0e4c787cfbb2465020d50beaadc54d40f0850e2e0089edd09864d12d6c19c526319819d57a4c00d38518"
+            "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-win-x64.zip",
+            "hash": "sha512:990af75124d50732a6a9455cef83ed6bdccb47e46a0aec558cddebcc7767efb7e2d84e1464dbf14f9343d00fbbee24ab43d3a82be0752e0736103a6be73d788f"
         },
         "32bit": {
-            "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.300/dotnet-sdk-10.0.300-win-x86.zip",
-            "hash": "sha512:70359a08d4ddf51ac32f920af2b8ee6ad81b1e54ccd51062832f7e0c462c69c0fad7de492f8504c315b660c961b5f720550c0a27b7b1542933fb4215361d7efd"
+            "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-win-x86.zip",
+            "hash": "sha512:a34538329ee2c17146e413fe0bc58f9d26a36cee8c9f448d81a9b75105142e0d62ee2281fe6b706299bdfcc7e1550f9f8df5d784914869c3ded9d36782be204a"
         },
         "arm64": {
-            "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.300/dotnet-sdk-10.0.300-win-arm64.zip",
-            "hash": "sha512:86a6ab513ba16b6dfbe8497c5eb8ee9791819c6a0d8dfffc8eee6c7d6387718f9e486010da24c354e1f4be5f99286e78a799848ee806a67b8b9fec6e4bf773cd"
+            "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-win-arm64.zip",
+            "hash": "sha512:96d4f5033fc831f31e65d4cf8440f420419a905b9e493c6deb474e9011b8a7a80ed67a171a655c1ab5529f62f700c870937938609ca1e8ca7c9fa44b0980e9d4"
         }
     },
     "env_add_path": ".",

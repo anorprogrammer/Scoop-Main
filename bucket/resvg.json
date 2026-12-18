@@ -1,12 +1,16 @@
 {
-    "version": "0.47.0",
+    "version": "0.51.0",
     "description": "An SVG rendering library.",
-    "homepage": "https://github.com/RazrFalcon/resvg",
-    "license": "MPL-2.0",
+    "homepage": "https://github.com/linebender/resvg",
+    "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RazrFalcon/resvg/releases/download/v0.47.0/resvg-win64.zip",
-            "hash": "5684e59ceaa53ce720b49efb441b0918ae99d04e8ce3f6f753664524592d67f1"
+            "url": "https://github.com/linebender/resvg/releases/download/v0.51.0/resvg-win-x86_64.zip",
+            "hash": "a8cf69ee6452141d1014db2474de27bdcbcc7c2c3f0985c30006282bce580762"
+        },
+        "arm64": {
+            "url": "https://github.com/linebender/resvg/releases/download/v0.51.0/resvg-win-aarch64.zip",
+            "hash": "78814927982412274e0f26367a29c7e725cdf2c8c7da67dfb969bc8208172a41"
         }
     },
     "bin": "resvg.exe",
@@ -14,7 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/RazrFalcon/resvg/releases/download/v$version/resvg-win64.zip"
+                "url": "https://github.com/linebender/resvg/releases/download/v$version/resvg-win-x86_64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/linebender/resvg/releases/download/v$version/resvg-win-aarch64.zip"
             }
         }
     }

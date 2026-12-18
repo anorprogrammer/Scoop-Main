@@ -1,20 +1,16 @@
 {
-    "version": "3.7.2",
+    "version": "3.7.11",
     "description": "Command-line tool for querying and exploring logs in Grafana Loki.",
     "homepage": "https://grafana.com/docs/loki/latest/query/logcli/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/grafana/loki/releases/download/v3.7.2/logcli-windows-amd64.exe.zip",
-            "hash": "b39f15e19bc31f6f84843813520998109fa34455dfe36a55b3be9f4c41f87a61"
+            "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-windows-amd64.exe.zip",
+            "hash": "d413fffb9f7bf9103dc96b18bfb7899fdbb34ba4f7d8d761c7208bde00871a4b"
         }
     },
-    "bin": [
-        [
-            "logcli-windows-amd64.exe",
-            "logcli"
-        ]
-    ],
+    "pre_install": "Get-ChildItem -LiteralPath $dir -Filter 'logcli-*.exe' -File | Select-Object -First 1 | Rename-Item -NewName 'logcli.exe'",
+    "bin": "logcli.exe",
     "checkver": {
         "github": "https://github.com/grafana/loki"
     },
@@ -25,7 +21,7 @@
             }
         },
         "hash": {
-            "url": "https://github.com/grafana/loki/releases/download/v$version/SHA256SUMS"
+            "url": "$baseurl/SHA256SUMS"
         }
     }
 }

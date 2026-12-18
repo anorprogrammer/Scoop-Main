@@ -1,5 +1,5 @@
 {
-    "version": "2026.1.2",
+    "version": "2026.3.2",
     "description": "JetBrains dotMemory Command Line Tools for profiling .NET memory usage from the command line.",
     "homepage": "https://www.jetbrains.com/dotmemory/download/#section=commandline",
     "license": {
@@ -8,12 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://download.jetbrains.com/resharper/dotUltimate.2026.1.2/JetBrains.dotMemory.Console.windows-x64.2026.1.2.zip",
-            "hash": "e490405baada923e4f4663aa0b14217a388927f2bd4fcf0232285e6666089d47"
+            "url": "https://download.jetbrains.com/resharper/dotUltimate.2026.3.2/JetBrains.dotMemory.Console.windows-x64.2026.3.2.zip",
+            "hash": "77ece8e9bd12457a4bc00ca73822191139c9299020a9d2a33bf94e6d4407e91e"
         },
         "32bit": {
-            "url": "https://download.jetbrains.com/resharper/dotUltimate.2026.1.2/JetBrains.dotMemory.Console.windows-x86.2026.1.2.zip",
-            "hash": "038bc1a3118112af6e507817b5aab2e365f84a23624634668a939641ebb4af35"
+            "url": "https://download.jetbrains.com/resharper/dotUltimate.2026.3.2/JetBrains.dotMemory.Console.windows-x86.2026.3.2.zip",
+            "hash": "947acc6553aabd177a53636021214bad948304abaacf67837faf4a29c68be3f1"
+        },
+        "arm64": {
+            "url": "https://download.jetbrains.com/resharper/dotUltimate.2026.3.2/JetBrains.dotMemory.Console.windows-arm64.2026.3.2.zip",
+            "hash": "edbd310988bf4e6031bcb6f3a4cb972396803fba2bcaa34e09b6be3675a2eab7"
         }
     },
     "bin": "dotMemory.exe",
@@ -28,6 +32,9 @@
             },
             "32bit": {
                 "url": "https://download.jetbrains.com/resharper/dotUltimate.$version/JetBrains.dotMemory.Console.windows-x86.$version.zip"
+            },
+            "arm64": {
+                "url": "https://download.jetbrains.com/resharper/dotUltimate.$version/JetBrains.dotMemory.Console.windows-arm64.$version.zip"
             }
         },
         "hash": {

@@ -1,24 +1,26 @@
 {
-    "version": "2.24.13",
+    "version": "2.25.0",
     "description": "Go minifiers for web formats",
-    "homepage": "https://github.com/tdewolff/minify",
+    "homepage": "https://go.tacodewolff.nl/minify",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tdewolff/minify/releases/download/v2.24.13/minify_windows_amd64.zip",
-            "hash": "3e534953648244fb9b9988545db0e7684204a2d0ef6d4c9a9a1213439f2e0a8c"
+            "url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/minify_windows_amd64.zip",
+            "hash": "d3b396dbe32c9bd26c55c396c20c3bb49f5e070408f7a679c9309151d342a22d"
         }
     },
     "bin": "minify.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/tdewolff/minify"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/tdewolff/minify/releases/download/v$version/minify_windows_amd64.zip",
-                "hash": {
-                    "url": "$baseurl/checksums.txt"
-                }
+                "url": "https://github.com/tdewolff/minify/releases/download/v$version/minify_windows_amd64.zip"
             }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
         }
     }
 }

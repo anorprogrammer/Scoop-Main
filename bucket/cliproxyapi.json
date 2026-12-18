@@ -1,0 +1,50 @@
+{
+    "version": "8.1.31",
+    "description": "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Grok Build as an OpenAI/Gemini/Claude/Codex compatible API service.",
+    "homepage": "https://help.router-for.me",
+    "license": "MIT",
+    "notes": [
+        "cli-proxy-api shim use \"$persist_dir\\config.yaml\" as the default config file.",
+        "To use a different config file, please run:",
+        "\"$dir\\cli-proxy-api.exe\" --config <NEW_CONFIG_FILE>"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.31/CLIProxyAPI_8.1.31_windows_amd64.zip",
+            "hash": "08425d64d599b34d6e2ad15dff17372aa5e95189bd20758205dc6fea7e317650"
+        },
+        "arm64": {
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.31/CLIProxyAPI_8.1.31_windows_aarch64.zip",
+            "hash": "2772ddadac184bb8dc902676203f96b5b4a2742fe473b564265bbf4270440493"
+        }
+    },
+    "pre_install": [
+        "if (-not (Test-Path -Path \"$persist_dir\\config.yaml\")) {",
+        "    Copy-Item -Path \"$dir\\config.example.yaml\" -Destination \"$dir\\config.yaml\"",
+        "}"
+    ],
+    "bin": [
+        [
+            "cli-proxy-api.exe",
+            "cli-proxy-api",
+            "--config \"$persist_dir\\config.yaml\""
+        ]
+    ],
+    "persist": "config.yaml",
+    "checkver": {
+        "github": "https://github.com/router-for-me/CLIProxyAPI"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v$version/CLIProxyAPI_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v$version/CLIProxyAPI_$version_windows_aarch64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}

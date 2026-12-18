@@ -1,17 +1,17 @@
 {
-    "version": "2.2.1",
+    "version": "3.4.0",
     "description": "The Grammar Checker for Developers",
-    "homepage": "https://github.com/Automattic/harper",
+    "homepage": "https://writewithharper.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/Automattic/harper/releases/download/v2.2.1/harper-ls-x86_64-pc-windows-msvc.zip",
-                "https://github.com/Automattic/harper/releases/download/v2.2.1/harper-cli-x86_64-pc-windows-msvc.zip"
+                "https://github.com/Automattic/harper/releases/download/v3.4.0/harper-ls-x86_64-pc-windows-msvc.zip",
+                "https://github.com/Automattic/harper/releases/download/v3.4.0/harper-cli-x86_64-pc-windows-msvc.zip"
             ],
             "hash": [
-                "b8732c2569109c0845f97a332640939bc6e82c15a27fdfb67438ea13209ca1bf",
-                "54df8070ecb379fceb4877e889c2bae72e25e2ff6557dfce1b72a2f3eba5b1f1"
+                "07b1eed553827cc98483b7fc15da018ee76bd357b977ab04f3c07d9de820ede9",
+                "116503f6ceef1cb7d562dfe46da9313109e9d66c0227f36330c3482cde11e1e3"
             ]
         }
     },

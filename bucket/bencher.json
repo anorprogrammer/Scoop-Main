@@ -1,0 +1,39 @@
+{
+    "version": "0.6.20",
+    "description": "A continuous benchmarking tool that tracks benchmark results over time and catches performance regressions in CI.",
+    "homepage": "https://bencher.dev",
+    "license": {
+        "identifier": "Proprietary|Apache-2.0|MIT",
+        "url": "https://github.com/bencherdev/bencher/blob/main/LICENSE.md"
+    },
+    "suggest": {
+        "vcredist": "extras/vcredist2022"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bencherdev/bencher/releases/download/v0.6.20/bencher-v0.6.20-windows-x86-64.exe#/bencher.exe",
+            "hash": "e5db243e2f81e4ffb53ed4c3dfc866fbec9af362be8bd46e356b66842f50eca9"
+        },
+        "arm64": {
+            "url": "https://github.com/bencherdev/bencher/releases/download/v0.6.20/bencher-v0.6.20-windows-arm-64.exe#/bencher.exe",
+            "hash": "881da0b4c6bc80126f49a613931266cd51c56272cf97d9623eb103070cc9161e"
+        }
+    },
+    "bin": "bencher.exe",
+    "checkver": {
+        "github": "https://github.com/bencherdev/bencher"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/bencherdev/bencher/releases/download/v$version/bencher-v$version-windows-x86-64.exe#/bencher.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/bencherdev/bencher/releases/download/v$version/bencher-v$version-windows-arm-64.exe#/bencher.exe"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}

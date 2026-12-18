@@ -1,26 +1,26 @@
 {
-    "version": "0.65.3",
+    "version": "0.66.3",
     "description": "A simple deployment tool focused on the concept of Kubernetes application",
     "homepage": "https://carvel.dev/kapp/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.65.3/kapp-windows-amd64.exe#/kapp.exe",
-            "hash": "3092f5050d30460d857e836bb9454aa84aed83db6532947ec2395b61501f2124"
+            "url": "https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-windows-amd64.exe#/kapp.exe",
+            "hash": "4331be7cab44e0b8497ee51e45f859ea4460da26685d8031417c8af9ef83a761"
         }
     },
     "bin": "kapp.exe",
     "checkver": {
-        "github": "https://github.com/vmware-tanzu/carvel-kapp"
+        "github": "https://github.com/carvel-dev/kapp"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/vmware-tanzu/carvel-kapp/releases/download/v$version/kapp-windows-amd64.exe#/kapp.exe"
+                "url": "https://github.com/carvel-dev/kapp/releases/download/v$version/kapp-windows-amd64.exe#/kapp.exe"
             }
         },
         "hash": {
-            "url": "https://github.com/vmware-tanzu/carvel-kapp/releases/tag/v$version",
+            "url": "https://github.com/carvel-dev/kapp/releases/tag/v$version",
             "regex": "$sha256\\s+(\\./)?$basename"
         }
     }

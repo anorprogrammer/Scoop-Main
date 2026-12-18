@@ -1,0 +1,26 @@
+{
+    "version": "1.7.0",
+    "description": "An open source CDC command-line tool and library that offers Postgres replication support with DDL changes to any provided target.",
+    "homepage": "https://xata.io/documentation/opensource/pgstream/overview",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/xataio/pgstream/releases/download/v1.7.0/pgstream.win.amd64.exe#/pgstream.exe",
+            "hash": "18605c1a5a4a67bd5297386767a663f1b4c107b4c5dbd9eb4257a811eb462449"
+        }
+    },
+    "bin": "pgstream.exe",
+    "checkver": {
+        "github": "https://github.com/xataio/pgstream"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/xataio/pgstream/releases/download/v$version/pgstream.win.amd64.exe#/pgstream.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/pgstream_$version_checksums.txt"
+        }
+    }
+}

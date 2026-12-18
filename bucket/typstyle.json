@@ -1,23 +1,25 @@
 {
-    "version": "0.14.4",
+    "version": "0.15.4",
     "description": "Beautiful and reliable typst code formatter.",
-    "homepage": "https://github.com/typstyle-rs/typstyle",
+    "homepage": "https://typstyle-rs.github.io/typstyle/",
     "license": "Apache-2.0",
     "suggest": {
         "vcredist": "extras/vcredist2022"
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/typstyle-rs/typstyle/releases/download/v0.14.4/typstyle-x86_64-pc-windows-msvc.exe#/typstyle.exe",
-            "hash": "b16aebaed0aa296ef3e055d611f1e917f5849d3eb0f953bbcaa6f09f0503fb5b"
+            "url": "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-x86_64-pc-windows-msvc.exe#/typstyle.exe",
+            "hash": "e88855a78f2fc4582f0fa23a186c022d585657a718179024860e15f25586da3b"
         },
         "arm64": {
-            "url": "https://github.com/typstyle-rs/typstyle/releases/download/v0.14.4/typstyle-aarch64-pc-windows-msvc.exe#/typstyle.exe",
-            "hash": "ca06bd83033703d5069ecc50a83b053909a921a226407e65cdaa80bb34d00d06"
+            "url": "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-aarch64-pc-windows-msvc.exe#/typstyle.exe",
+            "hash": "0146afd762120815318dbed01e577585a14577c0dd176a01caf93ced49aa17dc"
         }
     },
     "bin": "typstyle.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/typstyle-rs/typstyle"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

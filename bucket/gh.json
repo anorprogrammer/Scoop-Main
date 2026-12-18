@@ -1,20 +1,20 @@
 {
-    "version": "2.92.0",
+    "version": "2.108.0",
     "description": "Official GitHub CLI",
     "homepage": "https://cli.github.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_windows_amd64.zip",
-            "hash": "b6a8df3c8c6b9c80f290906387673bc4d272840f3789c5650e0e4e6e75522785"
+            "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.zip",
+            "hash": "fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7"
         },
         "32bit": {
-            "url": "https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_windows_386.zip",
-            "hash": "61beecc32f0febb3526891773739a737b73d50f560018b1ecaac973eacaa21c2"
+            "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_386.zip",
+            "hash": "98b271472aad678952b86dae3dc9a564b0f9699e1d9d43f48977e35c8407f47d"
         },
         "arm64": {
-            "url": "https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_windows_arm64.zip",
-            "hash": "fa4da50182f6d37a0555b4b48e828c57b1b23cbbd1a7e3a9ce6b65513f13836c"
+            "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_arm64.zip",
+            "hash": "b5c83ab9c836e89ebbe779902495565903b9eddf98688c7bf4af8898693c087e"
         }
     },
     "bin": "bin\\gh.exe",

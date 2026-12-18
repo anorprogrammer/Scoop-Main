@@ -1,5 +1,5 @@
 {
-    "version": "2.1.16",
+    "version": "2.1.22",
     "description": "A flexible DNS proxy, with support for encrypted DNS protocols",
     "homepage": "https://dnscrypt.info",
     "license": "ISC",
@@ -10,13 +10,13 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.16/dnscrypt-proxy-win64-2.1.16.zip",
-            "hash": "4373c380b0e261d6d511b299fb4edce99f13d0d86a7db7e2ee4cad0fa1ce0078",
+            "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.22/dnscrypt-proxy-win64-2.1.22.zip",
+            "hash": "6b2146a4e0311c3772147a88d47fc5c0e9d029d497cc551c15a0f1547c013878",
             "extract_dir": "win64"
         },
         "32bit": {
-            "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.16/dnscrypt-proxy-win32-2.1.16.zip",
-            "hash": "a0cf64511d52b02abecd44ff8946547ec8550f98a8f6639af1b337f4c4978234",
+            "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.1.22/dnscrypt-proxy-win32-2.1.22.zip",
+            "hash": "59507165f6949ea5af447297cdd3cf73a2d3991d654be1510ce7f3181566b4f6",
             "extract_dir": "win32"
         }
     },

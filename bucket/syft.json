@@ -1,12 +1,16 @@
 {
-    "version": "1.44.0",
+    "version": "1.58.0",
     "description": "A CLI tool and Go library for generating a Software Bill of Materials (SBOM) from container images and filesystems.",
     "homepage": "https://github.com/anchore/syft",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anchore/syft/releases/download/v1.44.0/syft_1.44.0_windows_amd64.zip",
-            "hash": "195e786eb84ec145854f20528992e86637c77d1968731dfe6ce850c90e28f47a"
+            "url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_amd64.zip",
+            "hash": "ded1dc54ffa38b527ec49d075ae3725ed1b772582c0388a848cfdaebbae73d5f"
+        },
+        "arm64": {
+            "url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_arm64.zip",
+            "hash": "3e22ca65ced65243dcad2002f8e2b80b705aa8666c80d22fde418c83fe179254"
         }
     },
     "bin": "syft.exe",
@@ -15,10 +19,13 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/anchore/syft/releases/download/v$version/syft_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/anchore/syft/releases/download/v$version/syft_$version_windows_arm64.zip"
             }
         },
         "hash": {
-            "url": "https://github.com/anchore/syft/releases/download/v$version/syft_$version_checksums.txt"
+            "url": "$baseurl/syft_$version_checksums.txt"
         }
     }
 }

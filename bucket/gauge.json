@@ -1,16 +1,16 @@
 {
-    "version": "1.6.31",
+    "version": "1.6.44",
     "description": "Test automation tool",
     "homepage": "https://gauge.org",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/getgauge/gauge/releases/download/v1.6.31/gauge-1.6.31-windows.x86_64.zip",
-            "hash": "fd27677102c337896662e5b6f4a04a53a8b32b3ee12637f47b0c0ebcaa43394d"
+            "url": "https://github.com/getgauge/gauge/releases/download/v1.6.44/gauge-1.6.44-windows.x86_64.zip",
+            "hash": "132000f1f1e67f9a03c8fb6a25bcf9456cbb1b929ae5c205aaa88287b8b6c262"
         },
         "32bit": {
-            "url": "https://github.com/getgauge/gauge/releases/download/v1.6.31/gauge-1.6.31-windows.x86.zip",
-            "hash": "1c52d0743f9429b92ce5af821404992055e3f9c73aed60279b5455fae76bcddb"
+            "url": "https://github.com/getgauge/gauge/releases/download/v1.6.44/gauge-1.6.44-windows.x86.zip",
+            "hash": "b143b30952e4d0ffc29bfc86a193a44a9333704d9c083f3d658040de1d869e3d"
         }
     },
     "bin": "gauge.exe",

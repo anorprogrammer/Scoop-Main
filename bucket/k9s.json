@@ -1,16 +1,16 @@
 {
-    "version": "0.50.18",
+    "version": "0.60.0",
     "description": "Kubernetes Clusters manager",
-    "homepage": "https://github.com/derailed/k9s",
+    "homepage": "https://k9scli.io",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/derailed/k9s/releases/download/v0.50.18/k9s_Windows_amd64.zip",
-            "hash": "9d4e8672c4e55c04cb137475062bc88da7fc0878e04d53df181196449600da16"
+            "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip",
+            "hash": "054cf1ccfb98971d7518ebe35006b1f61cf3e08cab16a7f82ee69d2cff01e226"
         },
         "arm64": {
-            "url": "https://github.com/derailed/k9s/releases/download/v0.50.18/k9s_Windows_arm64.zip",
-            "hash": "005bd1a54a52c914eb6cbf29403b572ab48e4345f0cb86614873ff56b9e80b0c"
+            "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip",
+            "hash": "da9f2eb499226185d6b65680dcf6cb87b01d777510ac34e555e45727b6a2897f"
         }
     },
     "bin": "k9s.exe",
@@ -18,7 +18,9 @@
         "K9S_CONFIG_DIR": "$persist_dir/config",
         "K9S_LOGS_DIR": "$persist_dir/logs"
     },
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/derailed/k9s"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

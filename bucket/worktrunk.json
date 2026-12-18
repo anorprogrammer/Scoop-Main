@@ -1,15 +1,23 @@
 {
-    "version": "0.53.0",
+    "version": "0.85.1",
     "description": "A CLI for Git worktree management, designed for parallel AI agent workflows.",
     "homepage": "https://worktrunk.dev",
     "license": "MIT|Apache-2.0",
+    "notes": [
+        "On Windows, \"wt\" defaults to Windows Terminal's command.",
+        "To use \"wt\" directly, you may need to disable Windows Terminal's alias (Settings -> Apps -> Advanced app settings -> App execution aliases -> \"Terminal\"/\"Terminal Preview\").",
+        "For more information, see: https://github.com/max-sixty/worktrunk/blob/main/README.md#install"
+    ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.53.0/worktrunk-x86_64-pc-windows-msvc.zip",
-            "hash": "d33e0647d523b027e8df9370391bfc4e696dbd2bc7e89b4cbcd1d6607445cf36"
+            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-pc-windows-msvc.zip",
+            "hash": "eca646c420de77942c64680aeb66a361ef70304530bf853ae573f7ba5a46c893"
         }
     },
-    "bin": "git-wt.exe",
+    "bin": [
+        "git-wt.exe",
+        "wt.exe"
+    ],
     "checkver": {
         "github": "https://github.com/max-sixty/worktrunk"
     },

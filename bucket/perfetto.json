@@ -1,12 +1,12 @@
 {
-    "version": "55.3",
+    "version": "59.1",
     "homepage": "https://perfetto.dev/",
     "description": "A production-grade open-source stack for performance instrumentation and trace analysis.",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/google/perfetto/releases/download/v55.3/windows-amd64.zip",
-            "hash": "e14f9fad47020670642e543bc2e58d9aedad8592322dda94ed1cda52f5954ea9",
+            "url": "https://github.com/google/perfetto/releases/download/v59.1/windows-amd64.zip",
+            "hash": "f7ce9e3f43cb2c0c0525e79861054aa1a50a800bb88023b990d767247c80ac88",
             "extract_dir": "windows-amd64"
         }
     },

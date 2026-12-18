@@ -1,5 +1,5 @@
 {
-    "version": "1.95.0",
+    "version": "1.100.1",
     "description": "A language empowering everyone to build reliable and efficient software. (MSVC toolchain)",
     "homepage": "https://www.rust-lang.org",
     "license": "MIT|Apache-2.0",
@@ -13,16 +13,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://static.rust-lang.org/dist/rust-1.95.0-x86_64-pc-windows-msvc.msi",
-            "hash": "08d228850565cfe421da6faeac029fb1f0c8341219d0dd9490d42a8355aa0703"
-        },
-        "32bit": {
-            "url": "https://static.rust-lang.org/dist/rust-1.95.0-i686-pc-windows-msvc.msi",
-            "hash": "afcc1bbf9283b92f82590f42e7a87bf4f455381e51c760f524848055ac789e79"
+            "url": "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-pc-windows-msvc.msi",
+            "hash": "0470355c6c0c6a557097866e1a2756dc155d442048eae60732b3cd4b55bfb197"
         },
         "arm64": {
-            "url": "https://static.rust-lang.org/dist/rust-1.95.0-aarch64-pc-windows-msvc.msi",
-            "hash": "2381cc9d9d0bb0b403332ed59039e31cb86cb61cbd6c92934c2f7c439a1fef5f"
+            "url": "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-pc-windows-msvc.msi",
+            "hash": "7aec952131ec82f2c5dd2b16f1127375878fc4c8134f551310b1712de6c1e562"
         }
     },
     "extract_dir": "Rust",
@@ -36,9 +32,6 @@
         "architecture": {
             "64bit": {
                 "url": "https://static.rust-lang.org/dist/rust-$version-x86_64-pc-windows-msvc.msi"
-            },
-            "32bit": {
-                "url": "https://static.rust-lang.org/dist/rust-$version-i686-pc-windows-msvc.msi"
             },
             "arm64": {
                 "url": "https://static.rust-lang.org/dist/rust-$version-aarch64-pc-windows-msvc.msi"

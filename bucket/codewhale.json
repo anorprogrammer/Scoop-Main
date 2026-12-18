@@ -1,34 +1,37 @@
 {
-    "version": "0.8.45",
-    "description": "Coding agent for DeepSeek models that runs in your terminal.",
-    "homepage": "https://deepseek-tui.com/en",
+    "version": "0.10.5",
+    "description": "Open-source coding agent for your terminal (Formerly known as DeepSeek-TUI).",
+    "homepage": "https://codewhale.net",
     "license": "MIT",
     "suggest": {
         "vcredist": "extras/vcredist2022"
     },
     "architecture": {
         "64bit": {
-            "url": [
-                "https://github.com/Hmbown/CodeWhale/releases/download/v0.8.45/codewhale-tui-windows-x64.exe#/codewhale-tui.exe",
-                "https://github.com/Hmbown/CodeWhale/releases/download/v0.8.45/codewhale-windows-x64.exe#/codewhale.exe"
-            ],
-            "hash": [
-                "c1d163721e89650f732303119e843c7e24ca23455a2b92e00c242f454b8e0140",
-                "8e4b6121c80963e9927e6b519d1332aaae94d97b2f4e199b07f11cd36288dadd"
-            ]
+            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-x64-portable.zip",
+            "hash": "f54a5d88ec3cedbe91131aaf1106db2b0f1e3b547859349cd0dcb87a7449b2ec",
+            "extract_dir": "codewhale-windows-x64-portable"
+        },
+        "arm64": {
+            "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-arm64-portable.zip",
+            "hash": "54c78b0c8f613bcff69295d41ac4253ecd83fff33ad927dfead5b4425c509942",
+            "extract_dir": "codewhale-windows-arm64-portable"
         }
     },
-    "bin": "codewhale.exe",
+    "bin": [
+        "codew.exe",
+        "codewhale.exe"
+    ],
     "checkver": {
-        "github": "https://github.com/Hmbown/CodeWhale"
+        "github": "https://github.com/codewhale-hq/Codewhale"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": [
-                    "https://github.com/Hmbown/CodeWhale/releases/download/v$version/codewhale-tui-windows-x64.exe#/codewhale-tui.exe",
-                    "https://github.com/Hmbown/CodeWhale/releases/download/v$version/codewhale-windows-x64.exe#/codewhale.exe"
-                ]
+                "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v$version/codewhale-windows-x64-portable.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/codewhale-hq/Codewhale/releases/download/v$version/codewhale-windows-arm64-portable.zip"
             }
         },
         "hash": {

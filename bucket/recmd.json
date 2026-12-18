@@ -1,17 +1,28 @@
 {
-    "version": "2026.5.0",
+    "version": "2026.11.0",
     "description": "Command-line Registry tool for searching, multi-hive support, plugins, and more.",
     "homepage": "https://ericzimmerman.github.io",
     "license": "MIT",
-    "url": "https://download.ericzimmermanstools.com/net9/RECmd.zip",
-    "hash": "6f97cee65de76c2c96f72baf78592b346c657de13d3c2390bfda1b4582f0e540",
+    "suggest": {
+        ".NET Desktop Runtime 10.0": "versions/windowsdesktop-runtime-10.0"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://download.ericzimmermanstools.com/net/RECmd.zip",
+            "hash": "415d9aa9256d57ac5fa227e4e36f9f71fc674f7fbfadc5ce42c896bbd9c2d631"
+        }
+    },
     "extract_dir": "RECmd",
     "bin": "RECmd.exe",
     "checkver": {
-        "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/index.md",
+        "url": "https://raw.githubusercontent.com/EricZimmerman/ericzimmerman.github.io/master/docs/index.md",
         "regex": "RECmd \\| \\[([\\d.]+)\\]"
     },
     "autoupdate": {
-        "url": "https://download.ericzimmermanstools.com/net9/RECmd.zip"
+        "architecture": {
+            "64bit": {
+                "url": "https://download.ericzimmermanstools.com/net/RECmd.zip"
+            }
+        }
     }
 }

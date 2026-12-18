@@ -1,5 +1,5 @@
 {
-    "version": "26.2.0",
+    "version": "25.4.24",
     "description": "The SQL database for global cloud services",
     "homepage": "https://www.cockroachlabs.com/",
     "license": {
@@ -8,15 +8,15 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://binaries.cockroachdb.com/cockroach-v26.2.0.windows-6.2-amd64.zip",
-            "hash": "596721d964283b6b833b721c510472ae3af0a58d1bd60540f197ef05a25948e8",
-            "extract_dir": "cockroach-v26.2.0.windows-6.2-amd64"
+            "url": "https://binaries.cockroachdb.com/cockroach-v25.4.24.windows-6.2-amd64.zip",
+            "hash": "266f8cf1f032dc1324932d3ed070bf2824679a116fc5e45a41ffe69a50f3f05d",
+            "extract_dir": "cockroach-v25.4.24.windows-6.2-amd64"
         }
     },
     "bin": "cockroach.exe",
     "checkver": {
-        "url": "https://www.cockroachlabs.com/docs/stable/install-cockroachdb.html",
-        "regex": "\"version-name\">v([\\d.]+)<"
+        "url": "https://github.com/cockroachdb/cockroach/tags",
+        "regex": "releases/tag/v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
@@ -24,6 +24,9 @@
                 "url": "https://binaries.cockroachdb.com/cockroach-v$version.windows-6.2-amd64.zip",
                 "extract_dir": "cockroach-v$version.windows-6.2-amd64"
             }
+        },
+        "hash": {
+            "url": "$url.sha256sum"
         }
     }
 }

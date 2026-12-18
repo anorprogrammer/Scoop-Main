@@ -1,32 +1,24 @@
 {
-    "version": "3.21",
+    "version": "3.22.1",
     "description": "Tool for measuring the maximum achievable bandwidth on IP networks",
     "homepage": "https://iperf.fr/",
     "license": "BSD-3-Clause",
     "notes": "The last 32bit version was 3.5 which is available in the Versions bucket",
     "architecture": {
         "64bit": {
-            "url": "https://files.budman.pw/iperf3.21_64.zip",
-            "hash": "3dcc2ed47b59fb709f4d5a9da132afcf28d503ab5e2fdce270e8b7989745d986",
-            "extract_dir": "iperf3.21"
+            "url": "https://github.com/ar51an/iperf3-win-builds/releases/download/3.22.1/iperf-3.22.1-win64.zip",
+            "hash": "e6e4121d5bff91d13a07dc84c7cadf222cca93a5adcec3df21a03ca384604962"
         }
     },
     "bin": "iperf3.exe",
     "checkver": {
-        "url": "https://files.budman.pw/",
-        "regex": "iperf([\\d.]+)",
-        "reverse": true
+        "github": "https://github.com/ar51an/iperf3-win-builds"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://files.budman.pw/iperf$version_64.zip",
-                "extract_dir": "iperf$version"
+                "url": "https://github.com/ar51an/iperf3-win-builds/releases/download/$version/iperf-$version-win64.zip"
             }
-        },
-        "hash": {
-            "url": "https://files.budman.pw/?info=$basename",
-            "regex": "sha256\":\"$sha256"
         }
     }
 }

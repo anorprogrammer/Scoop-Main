@@ -1,0 +1,37 @@
+{
+    "version": "1.6.1",
+    "description": "A command line interface to the Atlassian Teamwork Graph and Cloud services.",
+    "homepage": "https://developer.atlassian.com/platform/teamwork-graph/twg-cli/",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://www.atlassian.com/legal/atlassian-customer-agreement"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://teamwork-graph.atlassian.com/cli/twg-windows-x64-v1.6.1.exe#/twg.exe",
+            "hash": "f5d1f675ec0cfcdaf11921ae96f3c039e8449e5921f8a1d725c0042fa83c659b"
+        },
+        "arm64": {
+            "url": "https://teamwork-graph.atlassian.com/cli/twg-windows-arm64-v1.6.1.exe#/twg.exe",
+            "hash": "a41334025c59000c12e8d560436f9be4eebf5e1f93bd5f8b7d3dca54191dca28"
+        }
+    },
+    "bin": "twg.exe",
+    "checkver": {
+        "url": "https://teamwork-graph.atlassian.com/cli/manifest.json",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://teamwork-graph.atlassian.com/cli/twg-windows-x64-v$version.exe#/twg.exe"
+            },
+            "arm64": {
+                "url": "https://teamwork-graph.atlassian.com/cli/twg-windows-arm64-v$version.exe#/twg.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS-v$version"
+        }
+    }
+}

@@ -1,20 +1,20 @@
 {
-    "version": "4.0.0",
+    "version": "4.1.1",
     "description": "TLS/SSL toolkit",
     "homepage": "https://slproweb.com/products/Win32OpenSSL.html",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://slproweb.com/download/Win64OpenSSL-4_0_0.exe",
-            "hash": "90238e6480fc84e0d0c813bd744295b4e3e6fd2ec3770dbb153448e550359de7"
+            "url": "https://slproweb.com/download/Win64OpenSSL-4_1_1.exe",
+            "hash": "e3a54837735bdab319ab46de7a3473dca6ad1d8efcec12065b48034557ee6f79"
         },
         "32bit": {
-            "url": "https://slproweb.com/download/Win32OpenSSL-4_0_0.exe",
-            "hash": "017b180ee89720988572644ce5778c22352f6103416062257ca7ba0191496bee"
+            "url": "https://slproweb.com/download/Win32OpenSSL-4_1_1.exe",
+            "hash": "13d2c36c323ff6b6f096ab52862dd8ec221b384a52c148216dcbfa39b4022955"
         },
         "arm64": {
-            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_0_0.exe",
-            "hash": "c88235e2fd6ec8b2a5d87dd4e5a42a59da90a74027ba6d7138f641c5dc508505"
+            "url": "https://slproweb.com/download/Win64ARMOpenSSL-4_1_1.exe",
+            "hash": "dd5c4cfd54935e93b4f5f17c1aab3fa174c42bf71580dcf8d8dbafc08c55d57d"
         }
     },
     "pre_install": [

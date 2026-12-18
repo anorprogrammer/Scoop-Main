@@ -1,23 +1,22 @@
 {
-    "version": "1.17.3",
+    "version": "1.17.11",
     "description": "Official Go implementation of the Ethereum protocol",
     "homepage": "https://geth.ethereum.org",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gethstore.blob.core.windows.net/builds/geth-alltools-windows-amd64-1.17.3-117e067f.zip",
-            "hash": "md5:d8f445b88e5dd4b7ad593df38bdff421",
-            "extract_dir": "geth-alltools-windows-amd64-1.17.3-117e067f"
+            "url": "https://gethstore.blob.core.windows.net/builds/geth-alltools-windows-amd64-1.17.11-8f1cb155.zip",
+            "hash": "md5:f579c79fdff8486bfdcea15b0178cdc1",
+            "extract_dir": "geth-alltools-windows-amd64-1.17.11-8f1cb155"
         },
         "32bit": {
-            "url": "https://gethstore.blob.core.windows.net/builds/geth-alltools-windows-386-1.17.3-117e067f.zip",
-            "hash": "md5:dd32ed926659c9c3a432cb34aab2506f",
-            "extract_dir": "geth-alltools-windows-386-1.17.3-117e067f"
+            "url": "https://gethstore.blob.core.windows.net/builds/geth-alltools-windows-386-1.17.11-8f1cb155.zip",
+            "hash": "md5:6748a5632f3dc9666dea4d395563076a",
+            "extract_dir": "geth-alltools-windows-386-1.17.11-8f1cb155"
         }
     },
     "bin": [
         "abigen.exe",
-        "clef.exe",
         "evm.exe",
         "geth.exe",
         "rlpdump.exe"
@@ -38,7 +37,7 @@
             }
         },
         "hash": {
-            "url": "https://gethstore.blob.core.windows.net/builds?restype=container&comp=list&maxresults=5&prefix=$basename",
+            "url": "$baseurl?restype=container&comp=list&maxresults=5&prefix=$basename",
             "regex": "$basename.*?Content-MD5>$base64<"
         }
     }

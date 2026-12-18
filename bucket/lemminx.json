@@ -1,15 +1,15 @@
 {
-    "version": "0.29.2",
+    "version": "0.31.0",
     "description": "LeMMinX is a language server for XML and XSD files",
-    "homepage": "https://github.com/eclipse/lemminx",
+    "homepage": "https://github.com/eclipse-lemminx/lemminx",
     "license": "EPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/redhat-developer/vscode-xml/releases/download/0.29.2/lemminx-win32.zip",
-            "hash": "3acc10086d0b231ac16345122c1299c409cd635dc1bada54351dddec3e122724"
+            "url": "https://github.com/redhat-developer/vscode-xml/releases/download/0.31.0/lemminx-win32.zip",
+            "hash": "9a97e21c7eac2362f01a18b3ca535561149f9cd92616d06863f533ee791ee244"
         }
     },
-    "pre_install": "Rename-Item  \"$dir\\lemminx-win32.exe\" \"$dir\\lemminx.exe\"",
+    "pre_install": "Get-ChildItem -LiteralPath $dir -Filter 'lemminx-*.exe' -File | Select-Object -First 1 | Rename-Item -NewName 'lemminx.exe'",
     "bin": "lemminx.exe",
     "checkver": {
         "github": "https://github.com/redhat-developer/vscode-xml"

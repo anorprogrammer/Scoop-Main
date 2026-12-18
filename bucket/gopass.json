@@ -1,16 +1,16 @@
 {
-    "version": "1.16.1",
+    "version": "1.17.8",
     "description": "The slightly more awesome standard unix password manager for teams",
     "homepage": "https://www.gopass.pw/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gopasspw/gopass/releases/download/v1.16.1/gopass-1.16.1-windows-amd64.zip",
-            "hash": "b4a164d3ab89ae732831f3d5cdd2d39fc967c54ad963d281a575b147d8fb20b6"
+            "url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-windows-amd64.zip",
+            "hash": "e4118157d7f6d1041144ed9488b8b38119cc7d0d3acf72367f4e409dc0b0d89a"
         },
         "arm64": {
-            "url": "https://github.com/gopasspw/gopass/releases/download/v1.16.1/gopass-1.16.1-windows-arm64.zip",
-            "hash": "7f604444a217c07fa6dcc53faefebc856124d291031f21d4271ff0ef89bd0bc0"
+            "url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-windows-arm64.zip",
+            "hash": "faac6e74aeff7ef5784e989b9602feac83cb3751e9c51c0dc9321fcc7b64c318"
         }
     },
     "bin": "gopass.exe",

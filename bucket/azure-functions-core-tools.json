@@ -1,21 +1,21 @@
 {
     "##": "Rename download file because 7-Zip can't decompress it as zip file.",
-    "version": "4.10.0",
+    "version": "4.17.0",
     "description": "Command line tools for Azure Functions",
     "homepage": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-run-local",
     "license": "MIT",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/Azure/azure-functions-core-tools/releases/download/4.10.0/Azure.Functions.Cli.win-x86.4.10.0.zip#/dl.7z",
-            "hash": "7f2bdb4e06bf5b1ae329f3a6f09fbca9a727732095fcc277f8b72feb4b46b296"
+            "url": "https://github.com/Azure/azure-functions-core-tools/releases/download/4.17.0/Azure.Functions.Cli.win-x86.4.17.0.zip#/dl.7z",
+            "hash": "3491f1524944da1c0a61546eb25f510ea9e7d0fd87065819b89d6a1e82945034"
         },
         "64bit": {
-            "url": "https://github.com/Azure/azure-functions-core-tools/releases/download/4.10.0/Azure.Functions.Cli.win-x64.4.10.0.zip#/dl.7z",
-            "hash": "1da1fd359de8f2c07caf82da925832069cbfdbcc370ce8b0ef88cd4ec9769607"
+            "url": "https://github.com/Azure/azure-functions-core-tools/releases/download/4.17.0/Azure.Functions.Cli.win-x64.4.17.0.zip#/dl.7z",
+            "hash": "ef359eabe676d72544d3a729949697266f4fc63a9fd5681093eb09199c9f339b"
         },
         "arm64": {
-            "url": "https://github.com/Azure/azure-functions-core-tools/releases/download/4.10.0/Azure.Functions.Cli.win-arm64.4.10.0.zip#/dl.7z",
-            "hash": "c313c96cedcff978523fd809c150064d35746ac6389f010a834fb77b1408d01e"
+            "url": "https://github.com/Azure/azure-functions-core-tools/releases/download/4.17.0/Azure.Functions.Cli.win-arm64.4.17.0.zip#/dl.7z",
+            "hash": "b08f2175990e5c6cc52508ae0dfe39aa6315751151b43b908e6e435a54477699"
         }
     },
     "bin": "func.exe",

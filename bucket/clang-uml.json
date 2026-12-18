@@ -1,0 +1,25 @@
+{
+    "version": "0.7.0",
+    "description": "Customizable automatic UML diagram generator for C++ based on Clang.",
+    "homepage": "https://github.com/bkryza/clang-uml",
+    "license": "Apache-2.0",
+    "suggest": {
+        "vcredist": "extras/vcredist2022"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bkryza/clang-uml/releases/download/0.7.0/clang-uml-0.7.0-win64.exe#/dl.7z",
+            "hash": "43fa528160c4b0ccf01f68eddb44502e5dedc22c0a8f90e35dce6ac6a06b648d"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Force -Recurse",
+    "bin": "bin\\clang-uml.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/bkryza/clang-uml/releases/download/$version/clang-uml-$version-win64.exe#/dl.7z"
+            }
+        }
+    }
+}

@@ -1,16 +1,16 @@
 {
-    "version": "1.26.2",
+    "version": "28.5.0",
     "description": "A painless self-hosted Git service",
     "homepage": "https://gitea.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://dl.gitea.com/gitea/1.26.2/gitea-1.26.2-windows-4.0-amd64.exe.xz",
-            "hash": "c0f192c791b30e5c31ef15a9cd31bd5a7aa5f224afb89ee946fed23076cc647d"
+            "url": "https://dl.gitea.com/gitea/28.5.0/gitea-28.5.0-windows-amd64.exe.xz",
+            "hash": "09dee9bec370953a9ddda787e1430f4c5f3abd271419af056317fdc8ee26da80"
         },
-        "32bit": {
-            "url": "https://dl.gitea.com/gitea/1.26.2/gitea-1.26.2-windows-4.0-386.exe.xz",
-            "hash": "435dab9798c3ebcd9d8e5bdf4ace78c924c6859580fa7781a0f438aaa2b65af0"
+        "arm64": {
+            "url": "https://dl.gitea.com/gitea/28.5.0/gitea-28.5.0-windows-arm64.exe.xz",
+            "hash": "8c44c164ff96560ff1d2d7e84cfa081c6f3ff1c0e1dc6157c8947416b97c9d92"
         }
     },
     "installer": {
@@ -46,10 +46,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://dl.gitea.com/gitea/$version/gitea-$version-windows-4.0-amd64.exe.xz"
+                "url": "https://dl.gitea.com/gitea/$version/gitea-$version-windows-amd64.exe.xz"
             },
-            "32bit": {
-                "url": "https://dl.gitea.com/gitea/$version/gitea-$version-windows-4.0-386.exe.xz"
+            "arm64": {
+                "url": "https://dl.gitea.com/gitea/$version/gitea-$version-windows-arm64.exe.xz"
             }
         },
         "hash": {

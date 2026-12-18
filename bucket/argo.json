@@ -1,25 +1,24 @@
 {
-    "version": "4.0.5",
+    "version": "4.1.7",
     "description": "Workflow engine for orchestrating parallel jobs on Kubernetes",
-    "homepage": "https://github.com/argoproj/argo-workflows",
+    "homepage": "https://argo-workflows.readthedocs.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/argoproj/argo-workflows/releases/download/v4.0.5/argo-windows-amd64.exe.gz",
-            "hash": "3d44201192e2e02c341cd8325b9a4f3e49f99e605ca618ecbf1bcb56f872bc05"
+            "url": "https://github.com/argoproj/argo-workflows/releases/download/v4.1.7/argo-windows-amd64.exe.gz",
+            "hash": "a1efa78043848b232f43960efb0e24cb816696e08bd58b2989c0480e01bf9d59"
         }
     },
-    "pre_install": "Rename-Item $dir\\argo-windows-amd64.exe $dir\\argo.exe",
+    "pre_install": "Get-ChildItem -LiteralPath $dir -Filter 'argo-*.exe' -File | Select-Object -First 1 | Rename-Item -NewName 'argo.exe'",
     "bin": "argo.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/argoproj/argo-workflows"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
                 "url": "https://github.com/argoproj/argo-workflows/releases/download/v$version/argo-windows-amd64.exe.gz"
             }
-        },
-        "hash": {
-            "url": "$url.sha256"
         }
     }
 }

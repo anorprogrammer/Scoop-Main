@@ -1,27 +1,27 @@
 {
-    "version": "17.11.1",
+    "version": "18.0.5",
     "description": "Free database schema discovery and comprehension tool",
     "homepage": "https://www.schemacrawler.com/",
     "license": "EPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v17.11.1/SchemaCrawler-17.11.1.msi",
-            "hash": "36544c9a6dbaec95cedf4451a6d25a1792d67b87f6b9cc9dbdbf7387fa23bc80"
+            "url": "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v18.0.5/SchemaCrawler-18.0.5.msi",
+            "hash": "1b6f85f6c571ec9501e7dc0016336816f5abbcfdd78a67639ae4b946c1020a56"
         }
     },
     "extract_dir": "SchemaCrawler",
     "bin": "SchemaCrawler.exe",
     "checkver": {
-        "github": "https://github.com/schemacrawler/SchemaCrawler"
+        "github": "https://github.com/schemacrawler/SchemaCrawler-Installers"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v$version/SchemaCrawler-$version.msi",
-                "hash": {
-                    "url": "$url.SHA256"
-                }
+                "url": "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v$version/SchemaCrawler-$version.msi"
             }
+        },
+        "hash": {
+            "url": "$baseurl/checksums_sha256.txt"
         }
     }
 }

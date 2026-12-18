@@ -1,12 +1,16 @@
 {
-    "version": "1.10.1",
+    "version": "1.21.0",
     "description": "Force.com CLI tool",
     "homepage": "https://force-cli.herokuapp.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ForceCLI/force/releases/download/v1.10.1/force_windows_amd64.zip",
-            "hash": "a20cccbba29360d56e96ec25885703876173acc516ca87811a56a90676605cfc"
+            "url": "https://github.com/ForceCLI/force/releases/download/v1.21.0/force_windows_amd64_v1.21.0.zip",
+            "hash": "70ce39f2ba2987d33cd627d5f3df599bcc42fe6ea8d90c6946356c317ea1bd72"
+        },
+        "arm64": {
+            "url": "https://github.com/ForceCLI/force/releases/download/v1.21.0/force_windows_arm64_v1.21.0.zip",
+            "hash": "f17b5d2f16e57e87ad1285eb225adb99378fe7ce6199918d7fd8e1b730c58e48"
         }
     },
     "bin": "force.exe",
@@ -16,8 +20,14 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/ForceCLI/force/releases/download/v$version/force_windows_amd64.zip"
+                "url": "https://github.com/ForceCLI/force/releases/download/v$version/force_windows_amd64_v$version.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/ForceCLI/force/releases/download/v$version/force_windows_arm64_v$version.zip"
             }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS-v$version"
         }
     }
 }

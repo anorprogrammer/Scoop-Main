@@ -1,0 +1,34 @@
+{
+    "version": "1.0.112",
+    "description": "An extensible coding agent that can be used interactively, in scripts, or through the Agent Client Protocol",
+    "homepage": "https://x.ai/cli",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://x.ai/legal/terms-of-service"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://x.ai/cli/grok-1.0.112-windows-x86_64.exe#/grok.exe",
+            "hash": "9cd389579967435c9275ce39557fdd8d90bb297cc80e994468b01b5b3f0acb3f"
+        },
+        "arm64": {
+            "url": "https://x.ai/cli/grok-1.0.112-windows-aarch64.exe#/grok.exe",
+            "hash": "5fc439b9422fc204349e21acd1374923e5c9798d5e06cae0ce238dbb8bbdddaf"
+        }
+    },
+    "bin": "grok.exe",
+    "checkver": {
+        "url": "https://x.ai/cli/stable",
+        "regex": "([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://x.ai/cli/grok-$version-windows-x86_64.exe#/grok.exe"
+            },
+            "arm64": {
+                "url": "https://x.ai/cli/grok-$version-windows-aarch64.exe#/grok.exe"
+            }
+        }
+    }
+}

@@ -1,20 +1,20 @@
 {
-    "version": "0.11.0",
+    "version": "0.14.0",
     "description": "A git diff pager based on delta but with a file tree.",
     "homepage": "https://github.com/dlvhdr/diffnav",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dlvhdr/diffnav/releases/download/v0.11.0/diffnav_Windows_x86_64.zip",
-            "hash": "cd246c70f90e1346ec363f5819b9d9259112ce13c216f2aeebe7795f66288732"
+            "url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_x86_64.zip",
+            "hash": "4ff73926de387da9726962f540cf19f3008e9201230e9094972993fb567afe92"
         },
         "32bit": {
-            "url": "https://github.com/dlvhdr/diffnav/releases/download/v0.11.0/diffnav_Windows_i386.zip",
-            "hash": "e24700a1936ae875e252abcadb466f9228f299271e27047c81e57ffe93bf9d59"
+            "url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_i386.zip",
+            "hash": "c1876e39f831207af6e6418ac2a0653a6022d3ed61a1128e0428d6180b1fbf55"
         },
         "arm64": {
-            "url": "https://github.com/dlvhdr/diffnav/releases/download/v0.11.0/diffnav_Windows_arm64.zip",
-            "hash": "24ceb39f6df1032ba8711c367ce124cbe82444d4d6c4b1ea1c6caf1db9964f7e"
+            "url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_arm64.zip",
+            "hash": "09dc7b82e5159f6f7f68ef1db90bfdd7564acb9ef9bbbc3cd46b852a4949415f"
         }
     },
     "bin": "diffnav.exe",

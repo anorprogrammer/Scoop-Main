@@ -1,20 +1,22 @@
 {
-    "version": "3.95.3",
+    "version": "3.100.2",
     "description": "Find leaked credentials",
-    "homepage": "https://github.com/trufflesecurity/trufflehog",
+    "homepage": "https://trufflesecurity.com",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.95.3/trufflehog_3.95.3_windows_amd64.tar.gz",
-            "hash": "d13aa1c4e3654d873fb929ecd1215608dfcac2e83d60b86b510d34a7183cc34d"
+            "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_windows_amd64.tar.gz",
+            "hash": "f36a5a58cb39741ada5f0d972a947a1efc5c9574bde2e0a6b4e4de609eee3e6c"
         },
         "arm64": {
-            "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.95.3/trufflehog_3.95.3_windows_arm64.tar.gz",
-            "hash": "03d8f249c63e59220a9f81d3d7af86fc8e51ba7d5558d346fa12ad056ef79010"
+            "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_windows_arm64.tar.gz",
+            "hash": "cbf2b19eecc334aa4de536a50ba182d85cdbffade2421e1b8e1d65d378c1aa63"
         }
     },
     "bin": "trufflehog.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/trufflesecurity/trufflehog"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

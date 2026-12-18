@@ -1,12 +1,12 @@
 {
-    "version": "3.1.0",
+    "version": "3.2.1",
     "description": "Perceptual video quality assessment based on multi-method fusion.",
     "homepage": "https://github.com/Netflix/vmaf",
     "license": "BSD-2-Clause-Patent",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Netflix/vmaf/releases/download/v3.1.0/vmaf.exe",
-            "hash": "d8098b400aeedb1e1246fe8055ac626a11bdada278800a8145956d1fa81a2de6"
+            "url": "https://github.com/Netflix/vmaf/releases/download/v3.2.1/vmaf.exe",
+            "hash": "62d3a34f60edce516a97c5eed670f66bea903999d1139c1696fdb6ab22988217"
         }
     },
     "bin": "vmaf.exe",

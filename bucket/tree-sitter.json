@@ -1,20 +1,20 @@
 {
-    "version": "0.26.9",
+    "version": "0.27.3",
     "description": "An incremental parsing system for programming tools",
     "homepage": "https://tree-sitter.github.io/tree-sitter/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tree-sitter/tree-sitter/releases/download/v0.26.9/tree-sitter-windows-x64.gz",
-            "hash": "dbb5309fcc76eaeb4ec358fcb72ac2eae5cd653e12967246cc63f84038d16cd8"
+            "url": "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-x64.gz",
+            "hash": "a4f2bfb505eb1eb0bbf77fcc18201208f29eda3302c33d0177e19e990e2efbf6"
         },
         "32bit": {
-            "url": "https://github.com/tree-sitter/tree-sitter/releases/download/v0.26.9/tree-sitter-windows-x86.gz",
-            "hash": "154b0fe47b3ca1345b39a4caf7c5fc504f0c63b669cbe6959c19d7dd3786403f"
+            "url": "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-x86.gz",
+            "hash": "608a8548c4d039ee6b09574dc481457565aee8c56f21f24a98be754a20cfa111"
         },
         "arm64": {
-            "url": "https://github.com/tree-sitter/tree-sitter/releases/download/v0.26.9/tree-sitter-windows-arm64.gz",
-            "hash": "77422e257649158b91296d340d8430b7a0b469df41734efc9b261f1a16a33e95"
+            "url": "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-arm64.gz",
+            "hash": "97c3da7a3039136e4e92c22dc1c3bf1a1dc6739e5b0cfe45b28ed623241df589"
         }
     },
     "bin": "tree-sitter.exe",

@@ -1,0 +1,36 @@
+{
+    "version": "0.8.0",
+    "description": "Desktop Android leak auditor that maps app permissions and APK endpoints to data flows and generates rollback-safe remediations over adb.",
+    "homepage": "https://verlintas.dev/noir/",
+    "license": "MIT",
+    "depends": "adb",
+    "suggest": {
+        "jadx": "extras/jadx"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Verlintas/NOIR/releases/download/v0.8.0/noir-v0.8.0-Windows-portable.zip",
+            "hash": "237e42c7e2e6a021fa5ee09be9b8566ab13deac7c413f913c2482205e59dc9cc"
+        }
+    },
+    "bin": [
+        [
+            "Start NOIR.bat",
+            "noir"
+        ]
+    ],
+    "persist": "noir-out",
+    "checkver": {
+        "github": "https://github.com/Verlintas/NOIR"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Verlintas/NOIR/releases/download/v$version/noir-v$version-Windows-portable.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}

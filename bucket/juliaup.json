@@ -1,17 +1,17 @@
 {
-    "version": "1.20.1",
+    "version": "1.24.0",
     "description": "Julia installer and version multiplexer",
     "homepage": "https://github.com/JuliaLang/juliaup",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://julialang-s3.julialang.org/juliaup/winmsi/Julia-v1.20.1-x64.msi",
-            "hash": "2bb0bd468dd61f9a6f4659bc68f52271a7523ce594148a0a08e74da5b0c4c095",
+            "url": "https://julialang-s3.julialang.org/juliaup/winmsi/Julia-v1.24.0-x64.msi",
+            "hash": "01c35266d3a3679b0529dc68ca0cb03dcfe25821ca0c60fddbfc666a0fe0a72b",
             "extract_dir": "PFiles64\\Julia"
         },
         "32bit": {
-            "url": "https://julialang-s3.julialang.org/juliaup/winmsi/Julia-v1.20.1-x86.msi",
-            "hash": "6bd448b01f92d63eedf9b05fde6f4728d4a264fa1138976e760f4999c9a1ae62",
+            "url": "https://julialang-s3.julialang.org/juliaup/winmsi/Julia-v1.24.0-x86.msi",
+            "hash": "742d115c17cd0d76e58b633027a98c40c6a73498840ec94be43ad354cb68f18f",
             "extract_dir": "PFiles\\Julia"
         }
     },

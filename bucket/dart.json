@@ -1,16 +1,20 @@
 {
-    "version": "3.12.1",
+    "version": "3.14.4",
     "description": "SDK for the Dart programming language",
     "homepage": "https://dart.dev/",
     "license": "BSD-3-Clause",
-    "extract_dir": "dart-sdk",
-    "env_add_path": "bin",
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.1/sdk/dartsdk-windows-x64-release.zip",
-            "hash": "c7af2bfc518ee1c429d5c4c5914588d35efa3aae16650b0b10b5805dc9f22269"
+            "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.4/sdk/dartsdk-windows-x64-release.zip",
+            "hash": "b57628aae2e7c0a98c158365fab4d1dd48be9c1000aae15913d3d577c7bee7f2"
+        },
+        "arm64": {
+            "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.4/sdk/dartsdk-windows-arm64-release.zip",
+            "hash": "94bf1dd3d54be1e47aa2338faa0779aef8d332810fac03c2461b051d2b9332a3"
         }
     },
+    "extract_dir": "dart-sdk",
+    "env_add_path": "bin",
     "checkver": {
         "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/latest/VERSION",
         "jsonpath": "$.version"
@@ -19,6 +23,9 @@
         "architecture": {
             "64bit": {
                 "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/$version/sdk/dartsdk-windows-x64-release.zip"
+            },
+            "arm64": {
+                "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/$version/sdk/dartsdk-windows-arm64-release.zip"
             }
         },
         "hash": {

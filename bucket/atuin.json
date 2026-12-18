@@ -1,12 +1,12 @@
 {
-    "version": "18.16.1",
+    "version": "18.28.0",
     "description": "Shell history tool featuring advanced context-aware search, along with secure sync and backup.",
     "homepage": "https://atuin.sh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/atuinsh/atuin/releases/download/v18.16.1/atuin-x86_64-pc-windows-msvc.zip",
-            "hash": "ffebcc8fcb530b79a6096e0a04a7926beda021d68e066cd1c76b423b4e4f7281"
+            "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.zip",
+            "hash": "5b1a9e2f726201a734c462a812f41c50525dacda4750c39635816777e68d5ab0"
         }
     },
     "bin": "atuin.exe",

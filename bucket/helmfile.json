@@ -1,24 +1,26 @@
 {
-    "version": "1.5.2",
+    "version": "1.9.0",
     "description": "Command line interface to deploy Kubernetes Helm Charts.",
-    "homepage": "https://github.com/helmfile/helmfile",
+    "homepage": "https://helmfile.readthedocs.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/helmfile/helmfile/releases/download/v1.5.2/helmfile_1.5.2_windows_amd64.tar.gz",
-            "hash": "e2d6e467bb9e1d993b3056678ec8a5ab5b9aa5d1b13855eda37959a13c176830"
+            "url": "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_amd64.tar.gz",
+            "hash": "433ea893f7f15a7a773b42d4c59e213fecc72ce8e422621b6a995a7a960f354d"
         },
         "32bit": {
-            "url": "https://github.com/helmfile/helmfile/releases/download/v1.5.2/helmfile_1.5.2_windows_386.tar.gz",
-            "hash": "4ce38c00fa11e5dfd809c8a0f757e1bb27fd5acc359f8707aaea9e706b486702"
+            "url": "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_386.tar.gz",
+            "hash": "fef5860bd5b8ac10399488e8d93cc971f0eac1ad8c483ca8474e732dac1211b5"
         },
         "arm64": {
-            "url": "https://github.com/helmfile/helmfile/releases/download/v1.5.2/helmfile_1.5.2_windows_arm64.tar.gz",
-            "hash": "676db0c003b5608780388c0de0b43bac478f0c321d87089239d32b6856cf1b20"
+            "url": "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_arm64.tar.gz",
+            "hash": "f0b845e9f82ce1e2e5b13d9e065b02f9ab9c70085d41f33e3ac4f7b7618b6ff9"
         }
     },
     "bin": "helmfile.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/helmfile/helmfile"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

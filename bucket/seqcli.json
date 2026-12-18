@@ -1,22 +1,33 @@
 {
-    "version": "2025.2.02473",
+    "version": "2026.2.02708",
     "description": "Seq command-line client",
-    "homepage": "https://github.com/datalust/seqcli",
+    "homepage": "https://datalust.co/seq",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/datalust/seqcli/releases/download/v2025.2.02473/seqcli-2025.2.02473-win-x64.zip",
-            "hash": "c4db9cbe113775f69e3bed01b0de6c6f73040034004a1d0de14bf573258f1f68",
-            "extract_dir": "seqcli-2025.2.02473-win-x64"
+            "url": "https://github.com/datalust/seqcli/releases/download/v2026.2.02708/seqcli-2026.2.02708-win-x64.zip",
+            "hash": "d977649d907fc8a95fa9697ad704415394f197bead456f7c5cc06f4a6d5c8ffc",
+            "extract_dir": "seqcli-2026.2.02708-win-x64"
+        },
+        "arm64": {
+            "url": "https://github.com/datalust/seqcli/releases/download/v2026.2.02708/seqcli-2026.2.02708-win-arm64.zip",
+            "hash": "2c09c3f76bd5b1590d4764c00f1c5c27fabda03fe3002af6972e59dd67f0abd9",
+            "extract_dir": "seqcli-2026.2.02708-win-arm64"
         }
     },
     "bin": "seqcli.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/datalust/seqcli"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
                 "url": "https://github.com/datalust/seqcli/releases/download/v$version/seqcli-$version-win-x64.zip",
                 "extract_dir": "seqcli-$version-win-x64"
+            },
+            "arm64": {
+                "url": "https://github.com/datalust/seqcli/releases/download/v$version/seqcli-$version-win-arm64.zip",
+                "extract_dir": "seqcli-$version-win-arm64"
             }
         }
     }

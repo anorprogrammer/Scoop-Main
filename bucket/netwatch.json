@@ -1,15 +1,16 @@
 {
-    "version": "0.21.5",
+    "version": "1.0.2",
     "description": "Real-time network diagnostics TUI — like htop for your network. Built with Rust + ratatui.",
-    "homepage": "https://github.com/matthart1983/netwatch",
+    "homepage": "https://netwatchlabs.com",
     "license": "MIT",
+    "notes": "netwatch requires Npcap and will not start without it. Install it from https://npcap.com/#download with the default options.",
     "suggest": {
         "vcredist": "extras/vcredist2022"
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/matthart1983/netwatch/releases/download/v0.21.5/netwatch-windows-x86_64.exe.zip",
-            "hash": "05ce6873d236a3f37d4de550bb40dd72c077e3dc862c4624da7570a7df281058",
+            "url": "https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-windows-x86_64.exe.zip",
+            "hash": "21cee6ea2cca7c04151d6bbe779696acd7a0865d3fc458c55c6bc7f8f45b51e7",
             "bin": [
                 [
                     "netwatch-windows-x86_64.exe",
@@ -18,7 +19,9 @@
             ]
         }
     },
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/matthart1983/netwatch"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

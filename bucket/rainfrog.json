@@ -1,5 +1,5 @@
 {
-    "version": "0.3.18",
+    "version": "0.4.7",
     "description": "Database tool for the terminal",
     "homepage": "https://github.com/achristmascarl/rainfrog",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/achristmascarl/rainfrog/releases/download/v0.3.18/rainfrog-v0.3.18-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "03d45b80ec3180cba71c697ecdc4ade01fc3f65f0ec6736d13a65283fd078fc6"
+            "url": "https://github.com/achristmascarl/rainfrog/releases/download/v0.4.7/rainfrog-v0.4.7-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "9b50e029621dfefd6eaf68a8e6f1c8ed9a94ac424938e864a70f02051f169b26"
         }
     },
     "bin": "rainfrog.exe",

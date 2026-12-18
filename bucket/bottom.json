@@ -1,16 +1,20 @@
 {
-    "version": "0.12.3",
+    "version": "0.15.0",
     "description": "Graphical process/system monitor",
     "homepage": "https://clementtsang.github.io/bottom/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ClementTsang/bottom/releases/download/0.12.3/bottom_x86_64-pc-windows-msvc.zip",
-            "hash": "567879fd7210f8a692cd2657b41eda43c7713bef74dd025b240247accdda14fb"
+            "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_x86_64-pc-windows-msvc.zip",
+            "hash": "aeff72e355116516d2583f34348e31f60c5899e394a08eeda79a2bdb361e27bd"
         },
         "32bit": {
-            "url": "https://github.com/ClementTsang/bottom/releases/download/0.12.3/bottom_i686-pc-windows-msvc.zip",
-            "hash": "08cc5d92bf1a6ff41b7d67c3c31405822386b0bc97699a2058c2d549e13b3b37"
+            "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_i686-pc-windows-msvc.zip",
+            "hash": "700c43ef60748ff16a78038cb0ef4bb1a936b069325137ab8b7ac95d2e922ffa"
+        },
+        "arm64": {
+            "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_aarch64-pc-windows-msvc.zip",
+            "hash": "d59701b6c2791765cf1d88dbd21bfe21215ecde12575a1fd22cebf6560b4e5e1"
         }
     },
     "bin": "btm.exe",
@@ -24,6 +28,9 @@
             },
             "32bit": {
                 "url": "https://github.com/ClementTsang/bottom/releases/download/$version/bottom_i686-pc-windows-msvc.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/ClementTsang/bottom/releases/download/$version/bottom_aarch64-pc-windows-msvc.zip"
             }
         }
     }

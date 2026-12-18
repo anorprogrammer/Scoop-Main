@@ -1,20 +1,22 @@
 {
-    "version": "2.12.0",
+    "version": "2.15.0",
     "description": "A wrapper executable that can be used to host any executable as a Windows service",
-    "homepage": "https://github.com/winsw/winsw",
+    "homepage": "https://winsw.github.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/winsw/winsw/releases/download/v2.12.0/WinSW-x64.exe#/WinSW.exe",
-            "hash": "05b82d46ad331cc16bdc00de5c6332c1ef818df8ceefcd49c726553209b3a0da"
+            "url": "https://github.com/winsw/winsw/releases/download/v2.15.0/WinSW-x64.exe#/WinSW.exe",
+            "hash": "224bc2a25e9a7897cd465fa77e1e042d8fe317e48ab45c6f8ae1f15452f8f99a"
         },
         "32bit": {
-            "url": "https://github.com/winsw/winsw/releases/download/v2.12.0/WinSW-x86.exe#/WinSW.exe",
-            "hash": "0c21327463a43a61f2efb227ec4afd2467fde91618cc725148c1099001ca91ae"
+            "url": "https://github.com/winsw/winsw/releases/download/v2.15.0/WinSW-x86.exe#/WinSW.exe",
+            "hash": "6212539892e277c0290ce8a88e8b54f05428eb780070659ddfe7e592d59b264a"
         }
     },
     "bin": "WinSW.exe",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/winsw/winsw"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

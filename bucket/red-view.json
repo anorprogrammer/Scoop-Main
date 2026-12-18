@@ -1,13 +1,13 @@
 {
-    "version": "26may26",
+    "version": "10dec26",
     "description": "Programming language inspired by Rebol. GUI console version, includes view.",
     "homepage": "https://www.red-lang.org",
     "license": {
         "identifier": "BSD-3-Clause,BSL-1.0",
         "url": "https://github.com/red/red#license"
     },
-    "url": "https://static.red-lang.org/dl/auto/win/red-view-26may26-7cbd7d218.exe#/red-view.exe",
-    "hash": "6f24e19cb715e2f0ce78283330a995285b503282e98465124abe9d3ee58afd17",
+    "url": "https://static.red-lang.org/dl/auto/win/red-view-10dec26-88461c664.exe#/red-view.exe",
+    "hash": "c13ab1a585441efda65bcbe3de3e25c8986a2553fcd54f62e5f9f463f7b5132e",
     "bin": "red-view.exe",
     "checkver": {
         "url": "https://static.red-lang.org/dl/auto/win/history.html",
@@ -22,7 +22,7 @@
     "autoupdate": {
         "url": "https://static.red-lang.org/dl/auto/win/red-view-$version-$matchCommit.exe#/red-view.exe",
         "hash": {
-            "url": "http://static.red-lang.org/download.html",
+            "url": "https://static.red-lang.org/download.html",
             "regex": "$basename[\\s\\S]+?$sha256"
         }
     }

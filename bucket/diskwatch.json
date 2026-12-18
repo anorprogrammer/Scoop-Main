@@ -1,0 +1,25 @@
+{
+    "version": "0.7.3",
+    "description": "Single-host, read-only disk diagnostics TUI.",
+    "homepage": "https://github.com/matthart1983/diskwatch",
+    "license": "MIT",
+    "suggest": {
+        "vcredist": "extras/vcredist2022"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-windows-x86_64.tar.gz",
+            "hash": "05df34caafaa3b9c2e9fe08965981fbd0cd0024eb0d30888e301b890005a3314"
+        }
+    },
+    "pre_install": "Get-ChildItem -LiteralPath $dir -Filter 'diskwatch-*.exe' -File | Select-Object -First 1 | Rename-Item -NewName 'diskwatch.exe'",
+    "bin": "diskwatch.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/matthart1983/diskwatch/releases/download/v$version/diskwatch-windows-x86_64.tar.gz"
+            }
+        }
+    }
+}

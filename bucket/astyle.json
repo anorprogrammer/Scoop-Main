@@ -1,24 +1,24 @@
 {
-    "version": "3.6.10",
+    "version": "3.6.30",
     "description": "A Free, Fast, and Small Automatic Formatter for C, C++, C++/CLI, Objective-C, C#, and Java Source Code",
     "homepage": "https://astyle.sourceforge.net/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.sourceforge.net/project/astyle/astyle/astyle%203.6/astyle-3.6.10-x64.zip",
-            "hash": "sha1:efd552c019f3594bd3b9d1ee04d7ef8d5b79f6d6",
-            "extract_dir": "astyle-3.6.10-x64"
+            "url": "https://downloads.sourceforge.net/project/astyle/astyle/astyle%203.6/astyle-3.6.30-x64.zip",
+            "hash": "sha1:923aa2713b43adb4b13576d9d1008009ef072a11",
+            "extract_dir": "astyle-3.6.30-x64"
         },
         "32bit": {
-            "url": "https://downloads.sourceforge.net/project/astyle/astyle/astyle%203.6/astyle-3.6.10.zip",
-            "hash": "sha1:2ba6c3c0aac448657f0da8d6e3428bb5d3f0b2d6",
-            "extract_dir": "astyle-3.6.10"
+            "url": "https://downloads.sourceforge.net/project/astyle/astyle/astyle%203.6/astyle-3.6.30.zip",
+            "hash": "sha1:8764b0ab5f65afe240d519fff4a6719b42d22e48",
+            "extract_dir": "astyle-3.6.30"
         }
     },
     "bin": "astyle.exe",
     "checkver": {
-        "url": "https://astyle.sourceforge.net/notes.html",
-        "regex": "Artistic Style ([\\d.]+)"
+        "sourceforge": "astyle",
+        "regex": "astyle-([\\d.]+)(-x64)?\\.zip"
     },
     "autoupdate": {
         "architecture": {

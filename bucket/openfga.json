@@ -1,20 +1,20 @@
 {
-    "version": "0.7.15",
+    "version": "0.9.0",
     "description": "Relationship-based access control made fast, scalable, and easy to use",
     "homepage": "https://openfga.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openfga/cli/releases/download/v0.7.15/fga_0.7.15_windows_amd64.tar.gz",
-            "hash": "6b5eb36809a00e9615dad0fafa8b8870f4a383b3a13f9166d41637ff8c77f715"
+            "url": "https://github.com/openfga/cli/releases/download/v0.9.0/fga_0.9.0_windows_amd64.tar.gz",
+            "hash": "730a6e3aa1999fbd1d58aa5a59bfa9332285c6c597231c6cd8963c4c45f9be2c"
         },
         "32bit": {
-            "url": "https://github.com/openfga/cli/releases/download/v0.7.15/fga_0.7.15_windows_386.tar.gz",
-            "hash": "8b056cfc9edfd4d0348389a181ea59e3a3711701be8bc576861ec502ae795e7b"
+            "url": "https://github.com/openfga/cli/releases/download/v0.9.0/fga_0.9.0_windows_386.tar.gz",
+            "hash": "1e0bb7a4e14cbb696bd52ad9e6b00945b8ee1fd60456c3f16395cd035669c471"
         },
         "arm64": {
-            "url": "https://github.com/openfga/cli/releases/download/v0.7.15/fga_0.7.15_windows_arm64.tar.gz",
-            "hash": "f1ecc0e40264981daf57e6f12de47c2dd2c17256344cb1244a9c60583f6c39cc"
+            "url": "https://github.com/openfga/cli/releases/download/v0.9.0/fga_0.9.0_windows_arm64.tar.gz",
+            "hash": "d28d8ee3cc1dd97134833509db28a270131f9fbc3c455f65f951a2860daf589a"
         }
     },
     "bin": "fga.exe",

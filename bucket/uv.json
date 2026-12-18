@@ -1,5 +1,5 @@
 {
-    "version": "0.11.16",
+    "version": "0.14.0",
     "description": "An extremely fast Python package installer and resolver, written in Rust.",
     "homepage": "https://docs.astral.sh/uv/",
     "license": "Apache-2.0|MIT",
@@ -10,16 +10,16 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/astral-sh/uv/releases/download/0.11.16/uv-x86_64-pc-windows-msvc.zip",
-            "hash": "dd9d6d6554bfab265bfa98aa8e8a406c5c3a7b97582f93de1f4d48d9154a0395"
+            "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip",
+            "hash": "4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f"
         },
         "32bit": {
-            "url": "https://github.com/astral-sh/uv/releases/download/0.11.16/uv-i686-pc-windows-msvc.zip",
-            "hash": "7417090298bf202395b9b3d6eefb9230332d8d6c94a5616e531148a0b041c8e2"
+            "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-pc-windows-msvc.zip",
+            "hash": "47fc25bc672b9c1616e00fb3503ea22187c0d7503d1aab2d9b8d5c8db835844a"
         },
         "arm64": {
-            "url": "https://github.com/astral-sh/uv/releases/download/0.11.16/uv-aarch64-pc-windows-msvc.zip",
-            "hash": "e4f8e70eb21f0f4efd2eeb159ab289f9a16057d59881a4475758be4ce39bc8c5"
+            "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-pc-windows-msvc.zip",
+            "hash": "8499027486706f43a068b484e8ff22cc2eafe84d9207da46de848832544ff404"
         }
     },
     "installer": {
@@ -42,7 +42,6 @@
     ],
     "uninstaller": {
         "script": [
-            "$global = installed $app $true",
             "Remove-Path -Path \"$persist_dir\\tools\\shims\" -Global:$global -Force",
             "Remove-Path -Path \"$persist_dir\\python\\shims\" -Global:$global -Force"
         ]

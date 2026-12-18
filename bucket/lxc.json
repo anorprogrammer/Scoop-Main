@@ -1,12 +1,12 @@
 {
-    "version": "6.8.0",
+    "version": "6.10.0",
     "description": "LXD client",
     "homepage": "https://linuxcontainers.org/lxd",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://packages.chocolatey.org/lxc.6.8.0.nupkg",
-            "hash": "a79acc0e4ffc72d59d43c8df3f4fe552056febc208620dbd14853d4e2d7b3ca9"
+            "url": "https://packages.chocolatey.org/lxc.6.10.0.nupkg",
+            "hash": "9e1cf11dee035e7cd1190bf5005605390972504b34910be5a6ea1ead4f933b41"
         }
     },
     "extract_dir": "tools",
@@ -18,12 +18,12 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://packages.chocolatey.org/lxc.$version.nupkg",
-                "hash": {
-                    "url": "https://community.chocolatey.org/packages/lxc",
-                    "regex": "$sha256.*?$basename"
-                }
+                "url": "https://packages.chocolatey.org/lxc.$version.nupkg"
             }
+        },
+        "hash": {
+            "url": "https://community.chocolatey.org/packages/lxc",
+            "regex": "$sha256.*?$basename"
         }
     }
 }
